@@ -93,11 +93,7 @@
   ],
   [
     "workday",
-    "bmo"
-  ],
-  [
-    "workday",
-    "cibc"
+    "td"
   ],
   [
     "workday",
@@ -117,11 +113,19 @@
   ],
   [
     "workday",
+    "adobe"
+  ],
+  [
+    "workday",
     "qualcomm"
   ],
   [
     "workday",
     "morganstanley"
+  ],
+  [
+    "workday",
+    "statestreet"
   ],
   [
     "workday",

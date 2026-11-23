@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-22 19:00 UTC",
-  "count": 303,
+  "updated": "2026-11-23 23:10 UTC",
+  "count": 292,
   "jobs": [
     {
       "company": "acumatica",
@@ -251,6 +251,14 @@
       "posted": "2026-10-06"
     },
     {
+      "company": "bank of montreal",
+      "title": "Quantitative Trading Analyst Co-op",
+      "location": "Toronto, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/BMO-Capital-Markets-Quantitative-Trading-Analyst---12-16-Month-Co-op_R260029657",
+      "source": "community",
+      "posted": "2026-10-29"
+    },
+    {
       "company": "bibliocommons",
       "title": "Junior Full-Stack Engineer Intern",
       "location": "Canada",
@@ -292,51 +300,11 @@
     },
     {
       "company": "bmo",
-      "title": "BMO Capital Markets New Grad 2027 Investment Banking Analyst, Montreal",
-      "location": "MONTREAL, QC, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/BMO-Capital-Markets-New-Grad-2027-Investment-Banking-Analyst--Montreal_R260021146-1",
-      "source": "workday",
-      "posted": "Posted 5 Days Ago"
-    },
-    {
-      "company": "bmo",
-      "title": "BMO Capital Markets Quantitative Trading Analyst – 12–16 Month Co-op",
-      "location": "Toronto, ON, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/BMO-Capital-Markets-Quantitative-Trading-Analyst---12-16-Month-Co-op_R260029657",
-      "source": "workday",
-      "posted": "Posted 17 Days Ago"
-    },
-    {
-      "company": "bmo",
       "title": "First Nations / Inuit / Métis – Commercial Banking Intern, Summer 2027 (Co-op/Internship) - 4 months",
       "location": "Winnipeg, MB, CAN",
       "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Winnipeg-MB-CAN/First-Nations---Inuit---Mtis---Commercial-Banking-Intern--Summer-2027--Co-op-Internship----4-months_R260030526",
       "source": "workday",
-      "posted": "Posted 11 Days Ago"
-    },
-    {
-      "company": "bmo",
-      "title": "Private Wealth Administrative Assistant, Winter 2027 (Co-op/Internship) - 4 months",
-      "location": "Toronto, ON, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Private-Wealth-Administrative-Assistant--Winter-2027--Co-op-Internship----4-months_R260029087",
-      "source": "workday",
-      "posted": "Posted 2 Days Ago"
-    },
-    {
-      "company": "bmo",
-      "title": "Quantitative Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-      "location": "Toronto, ON, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097",
-      "source": "workday",
-      "posted": "Posted 9 Days Ago"
-    },
-    {
-      "company": "bmo",
-      "title": "R260025949 Portfolio Assistant, Winter 2027 (Co-op/Internship), Brossard - 4 months",
-      "location": "Brossard, QC, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Brossard-QC-CAN/R260025949-Portfolio-Assistant--Winter-2027--Co-op-Internship---Brossard---4-months_R260026726",
-      "source": "workday",
-      "posted": "Posted 5 Days Ago"
+      "posted": "Posted 19 Days Ago"
     },
     {
       "company": "bmo",
@@ -344,7 +312,7 @@
       "location": "Toronto, ON, CAN",
       "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Treasury---Payment-Solutions-Strategy-Internship--Summer-2027--4-months-_R260031382",
       "source": "workday",
-      "posted": "Posted 5 Days Ago"
+      "posted": "Posted 13 Days Ago"
     },
     {
       "company": "botpress technologies",
@@ -411,6 +379,14 @@
       "posted": "2026-11-13"
     },
     {
+      "company": "canadian tire corporation, limited",
+      "title": "Software Development Intern",
+      "location": "Toronto, Canada",
+      "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Software-Development-Student--4-Months----Winter-2027_JR168222",
+      "source": "community",
+      "posted": "2026-11-23"
+    },
+    {
       "company": "capital de recherche tower",
       "title": "Machine Learning Intern",
       "location": "Montreal, Canada",
@@ -452,35 +428,11 @@
     },
     {
       "company": "ciena",
-      "title": "AI & Automation Intern - GCN Services Business Operations",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI---Automation-Intern---GCN-Services-Business-Operations_R031664",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "AI/ML Layout Engineering Intern (Winter 2027)",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102",
-      "source": "workday",
-      "posted": "Posted 11 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "ASIC Engineer Intern",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/ASIC-Engineer-Intern_R031750",
-      "source": "workday",
-      "posted": "Posted 4 Days Ago"
-    },
-    {
-      "company": "ciena",
       "title": "Analog and Mixed-Signal Modelling Architect (Masters or PhD New Grad)",
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Analog-and-Mixed-Signal-Modelling-Architect--Masters-or-PhD-New-Grad-_R031915",
       "source": "workday",
-      "posted": "Posted 20 Days Ago"
+      "posted": "Posted 21 Days Ago"
     },
     {
       "company": "ciena",
@@ -488,7 +440,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
       "source": "workday",
-      "posted": "Posted 2 Days Ago"
+      "posted": "Posted 3 Days Ago"
     },
     {
       "company": "ciena",
@@ -508,19 +460,11 @@
     },
     {
       "company": "ciena",
-      "title": "Hardware (PCBA) Design and Verification Intern (Winter 2027 - 4 Months)",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware--PCBA--Design-and-Verification-Intern--Winter-2027---4-Months-_R031787",
-      "source": "workday",
-      "posted": "Posted 9 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Hardware Characterization Automation Co-op (Winter 2027)",
-      "location": "Ottawa",
+      "title": "Hardware Characterization Automation Co-op",
+      "location": "Ottawa, Canada",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Characterization-Automation-Co-op--Winter-2027-_R032014",
-      "source": "workday",
-      "posted": "Posted 24 Days Ago"
+      "source": "community",
+      "posted": "2026-10-29"
     },
     {
       "company": "ciena",
@@ -528,23 +472,15 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineer---New-Grad_R031914",
       "source": "workday",
-      "posted": "Posted 4 Days Ago"
+      "posted": "Posted 5 Days Ago"
     },
     {
       "company": "ciena",
-      "title": "Hardware Engineering Co-op (Winter 2027)",
+      "title": "Optical Engineer - New Grad",
       "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineering-Co-op--Winter-2027-_R032054",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146",
       "source": "workday",
-      "posted": "Posted 19 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Layout Design Co-op (Winter 2027)",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103",
-      "source": "workday",
-      "posted": "Posted 11 Days Ago"
+      "posted": "Posted Today"
     },
     {
       "company": "ciena",
@@ -552,7 +488,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
       "source": "workday",
-      "posted": "Posted 23 Days Ago"
+      "posted": "Posted 24 Days Ago"
     },
     {
       "company": "ciena",
@@ -560,7 +496,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006",
       "source": "workday",
-      "posted": "Posted 25 Days Ago"
+      "posted": "Posted 26 Days Ago"
     },
     {
       "company": "ciena",
@@ -573,10 +509,18 @@
     {
       "company": "ciena",
       "title": "Services Business Intelligence & Analytics Intern",
-      "location": "Montreal, Ottawa",
+      "location": "Montreal, QC, Canada, Ottawa, ON, Canada",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Montreal/Services-Business-Intelligence---Analytics-Intern_R031851",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
+      "source": "community",
+      "posted": "2026-10-19"
+    },
+    {
+      "company": "ciena",
+      "title": "Software Developer Co-op",
+      "location": "Quebec, Canada, Canada",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
+      "source": "community",
+      "posted": "2026-11-03"
     },
     {
       "company": "ciena",
@@ -584,23 +528,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118",
       "source": "workday",
-      "posted": "Posted 4 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Stagiaire en développement logiciel - Software developer Intern/Co-op",
-      "location": "Quebec, Remote-Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
-      "source": "workday",
-      "posted": "Posted 19 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Technical Solution Engineer (Intern), SE&I",
-      "location": "Ottawa, Montreal",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Technical-Solution-Engineer--Intern---SE-I_R032114",
-      "source": "workday",
-      "posted": "Posted 9 Days Ago"
+      "posted": "Posted 5 Days Ago"
     },
     {
       "company": "cisco",
@@ -617,6 +545,14 @@
       "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964",
       "source": "community",
       "posted": "2026-10-19"
+    },
+    {
+      "company": "citi",
+      "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027",
+      "location": "Mississauga Ontario Canada",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
+      "source": "workday",
+      "posted": "Posted 13 Days Ago"
     },
     {
       "company": "clio",
@@ -761,14 +697,6 @@
       "url": "https://jobs.ea.com/en_US/careers/SearchJobs",
       "source": "community",
       "posted": "2026-10-16"
-    },
-    {
-      "company": "electronic arts",
-      "title": "Software Engineer Intern, C++",
-      "location": "Vancouver, Canada",
-      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern-Summer-2027-8-months-UFC/216226",
-      "source": "community",
-      "posted": "2026-10-09"
     },
     {
       "company": "element fleet management",
@@ -980,11 +908,19 @@
     },
     {
       "company": "intel",
+      "title": "Compiler Engineering Graduate Intern",
+      "location": "Canada, Toronto",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
+      "company": "intel",
       "title": "Compiler Engineering Intern",
-      "location": "Toronto, ON",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/Compiler-Engineering-Intern_JR0287934",
-      "source": "community",
-      "posted": "2026-10-15"
+      "location": "Canada, Toronto",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Intern_JR0287934",
+      "source": "workday",
+      "posted": "Posted 3 Days Ago"
     },
     {
       "company": "john deere",
@@ -1276,6 +1212,14 @@
     },
     {
       "company": "mda",
+      "title": "Junior Security Administrator Intern",
+      "location": "Sainte-Anne-de-Bellevue, Canada",
+      "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=54bf87de-f095-42d3-8b77-cb1a740b0312",
+      "source": "community",
+      "posted": "2026-11-23"
+    },
+    {
+      "company": "mda",
       "title": "Software Engineering Intern",
       "location": "Brampton, Canada",
       "url": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/7667adcc-47ae-477a-9183-0d8ef8bc0748/OpportunityDetail?opportunityId=3521fa07-555d-4f43-bf27-218c543f008f",
@@ -1465,22 +1409,6 @@
       "url": "https://job-boards.greenhouse.io/waterloocoop/jobs/6180979004",
       "source": "community",
       "posted": "2026-11-03"
-    },
-    {
-      "company": "plusgrade",
-      "title": "Applied AI Engineer Intern",
-      "location": "Toronto, Canada",
-      "url": "https://plusgrade.wd10.myworkdayjobs.com/Plusgrade_External_Site/job/CAN---Toronto/Applied-AI-Engineer-Intern_JR100233",
-      "source": "community",
-      "posted": "2026-11-04"
-    },
-    {
-      "company": "plusgrade",
-      "title": "Applied AI Test Engineer Intern",
-      "location": "Toronto, Canada",
-      "url": "https://plusgrade.wd10.myworkdayjobs.com/Plusgrade_External_Site/job/CAN---Toronto/Applied-AI-Test-Engineer---Intern_JR100227",
-      "source": "community",
-      "posted": "2026-11-04"
     },
     {
       "company": "procogia",
@@ -1864,7 +1792,7 @@
       "location": "Vancouver, British Columbia, Canada",
       "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
       "source": "greenhouse",
-      "posted": "2026-11-22T02:34:08-05:00"
+      "posted": "2026-11-23T14:35:28-05:00"
     },
     {
       "company": "rodan energy solutions inc.",
@@ -2318,17 +2246,9 @@
       "company": "tower research capital",
       "title": "Machine Learning Intern",
       "location": "Montreal, QC",
-      "url": "https://tower-research.com/open-positions/?gh_jid=7077280",
+      "url": "http://tower-research.com/open-positions/",
       "source": "community",
       "posted": "2026-10-15"
-    },
-    {
-      "company": "tower research capital",
-      "title": "Software Developer Intern",
-      "location": "Montreal, Canada",
-      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
-      "source": "community",
-      "posted": "2026-09-17"
     },
     {
       "company": "trc companies",
@@ -2401,14 +2321,6 @@
       "url": "https://apply.workable.com/waterworth/j/D450C48C96",
       "source": "community",
       "posted": "2026-10-29"
-    },
-    {
-      "company": "workstream",
-      "title": "Full Stack Engineer Intern",
-      "location": "Vancouver, Canada",
-      "url": "https://job-boards.greenhouse.io/workstream/jobs/6265872004",
-      "source": "community",
-      "posted": "2026-11-19"
     },
     {
       "company": "xradar",
