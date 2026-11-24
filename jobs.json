@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23 23:10 UTC",
+  "updated": "2026-11-24 21:47 UTC",
   "count": 292,
   "jobs": [
     {
@@ -49,6 +49,22 @@
       "url": "https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Edmonton/Intern--Test-Automation--12-month-term-_JR100958",
       "source": "community",
       "posted": "2026-11-19"
+    },
+    {
+      "company": "altera",
+      "title": "AI Software Development Engineer Intern",
+      "location": "Toronto, Canada",
+      "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/AI-Software-Development-Engineer-Intern_R03487",
+      "source": "community",
+      "posted": "2026-11-24"
+    },
+    {
+      "company": "altera",
+      "title": "Embedded Solutions Intern",
+      "location": "Toronto, Canada",
+      "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
+      "source": "community",
+      "posted": "2026-11-24"
     },
     {
       "company": "altera",
@@ -225,14 +241,6 @@
       "url": "https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4739544005",
       "source": "community",
       "posted": "2026-10-14"
-    },
-    {
-      "company": "astera labs",
-      "title": "Firmware Engineer Intern",
-      "location": "Vancouver, Canada",
-      "url": "https://job-boards.greenhouse.io/asteraearlycareer2026/jobs/4609356005",
-      "source": "community",
-      "posted": "2026-10-28"
     },
     {
       "company": "astera labs",
@@ -835,30 +843,6 @@
       "posted": "2026-11-12"
     },
     {
-      "company": "global relay",
-      "title": "DevOps Co-op",
-      "location": "Halifax, Canada",
-      "url": "https://www.globalrelay.com/company/careers/jobs/?gh_jid=6241597004",
-      "source": "community",
-      "posted": "2026-11-03"
-    },
-    {
-      "company": "global relay",
-      "title": "Java Developer Co-op",
-      "location": "Halifax, Canada",
-      "url": "https://www.globalrelay.com/company/careers/jobs/?gh_jid=6241594004",
-      "source": "community",
-      "posted": "2026-11-03"
-    },
-    {
-      "company": "global relay",
-      "title": "Software Development Engineer in Test Co-op",
-      "location": "Vancouver, Canada",
-      "url": "https://www.globalrelay.com/company/careers/jobs/?gh_jid=6241598004",
-      "source": "community",
-      "posted": "2026-11-03"
-    },
-    {
       "company": "google",
       "title": "Student Researcher Intern",
       "location": "Waterloo, Canada, Toronto, Canada",
@@ -873,6 +857,14 @@
       "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043",
       "source": "community",
       "posted": "2026-10-20"
+    },
+    {
+      "company": "hitachi",
+      "title": "Data and Business Intelligence Analyst Intern",
+      "location": "Toronto, Canada",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Data-and-Business-Intelligence-Analyst--Intern_R0151457",
+      "source": "community",
+      "posted": "2026-11-24"
     },
     {
       "company": "hitachi",
@@ -908,19 +900,11 @@
     },
     {
       "company": "intel",
-      "title": "Compiler Engineering Graduate Intern",
-      "location": "Canada, Toronto",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
-      "company": "intel",
       "title": "Compiler Engineering Intern",
-      "location": "Canada, Toronto",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Intern_JR0287934",
-      "source": "workday",
-      "posted": "Posted 3 Days Ago"
+      "location": "Toronto, ON",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/Compiler-Engineering-Intern_JR0287934",
+      "source": "community",
+      "posted": "2026-10-15"
     },
     {
       "company": "john deere",
@@ -1321,6 +1305,14 @@
       "url": "https://recruiting.ultipro.ca/pas5000pason/jobboard/736c1025-c469-4ece-a487-4884545272a7/opportunitydetail?opportunityid=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8",
       "source": "community",
       "posted": "2026-11-14"
+    },
+    {
+      "company": "pcl construction",
+      "title": "Cybersecurity Intern",
+      "location": "Edmonton, Canada",
+      "url": "https://careers.pcl.com/job/Edmonton-Cybersecurity-Student-AB/1453411800",
+      "source": "community",
+      "posted": "2026-11-24"
     },
     {
       "company": "peripheral",
@@ -1792,7 +1784,7 @@
       "location": "Vancouver, British Columbia, Canada",
       "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
       "source": "greenhouse",
-      "posted": "2026-11-23T14:35:28-05:00"
+      "posted": "2026-11-24T14:35:33-05:00"
     },
     {
       "company": "rodan energy solutions inc.",
@@ -2091,6 +2083,14 @@
       "posted": "2026-10-29"
     },
     {
+      "company": "td",
+      "title": "Commercial Banking Intern / Co-Op",
+      "location": "211 19th Street Corporate, Saskatoon, Saskatchewan",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/211-19th-Street-Corporate-Saskatoon-Saskatchewan/Commercial-Banking-Intern---Co-Op_R_1520298",
+      "source": "workday",
+      "posted": "Posted Today"
+    },
+    {
       "company": "techinsights",
       "title": "QA Test Automation Co-op",
       "location": "Ottawa, Canada",
@@ -2161,14 +2161,6 @@
       "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Montreal/Stagiaire-en-dveloppement-outils---processus-outill_R0343987-1",
       "source": "community",
       "posted": "2026-10-23"
-    },
-    {
-      "company": "the semios group",
-      "title": "Software Developer Co-op",
-      "location": "Vancouver, Canada",
-      "url": "https://apply.workable.com/semios/j/4B5D1FB613",
-      "source": "community",
-      "posted": "2026-10-06"
     },
     {
       "company": "themis intelligence",
@@ -2246,9 +2238,17 @@
       "company": "tower research capital",
       "title": "Machine Learning Intern",
       "location": "Montreal, QC",
-      "url": "http://tower-research.com/open-positions/",
+      "url": "https://tower-research.com/open-positions/?gh_jid=7077280",
       "source": "community",
       "posted": "2026-10-15"
+    },
+    {
+      "company": "tower research capital",
+      "title": "Software Developer Intern",
+      "location": "Montreal, Canada",
+      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
+      "source": "community",
+      "posted": "2026-09-17"
     },
     {
       "company": "trc companies",
@@ -2326,7 +2326,7 @@
       "company": "xradar",
       "title": "Software Engineer Co-op",
       "location": "Burnaby, Canada",
-      "url": "https://xradar.bamboohr.com/careers/203",
+      "url": "https://xradar.bamboohr.com/careers",
       "source": "community",
       "posted": "2026-11-17"
     },
