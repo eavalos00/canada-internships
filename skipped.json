@@ -93,19 +93,27 @@
   ],
   [
     "workday",
-    "bmo"
-  ],
-  [
-    "workday",
     "cibc"
   ],
   [
     "workday",
-    "sunlife"
+    "manulife"
+  ],
+  [
+    "workday",
+    "blackberry"
   ],
   [
     "workday",
     "nvidia"
+  ],
+  [
+    "workday",
+    "salesforce"
+  ],
+  [
+    "workday",
+    "intel"
   ],
   [
     "workday",
@@ -117,22 +125,10 @@
   ],
   [
     "workday",
-    "mastercard"
-  ],
-  [
-    "workday",
     "qualcomm"
   ],
   [
     "workday",
-    "ciena"
-  ],
-  [
-    "workday",
-    "citi"
-  ],
-  [
-    "workday",
-    "statestreet"
+    "pwc"
   ]
 ]
