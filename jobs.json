@@ -1,7 +1,15 @@
 {
-  "updated": "2026-11-25 20:57 UTC",
-  "count": 290,
+  "updated": "2026-11-26 20:39 UTC",
+  "count": 288,
   "jobs": [
+    {
+      "company": "abb",
+      "title": "Software Intern",
+      "location": "Dorval, Canada",
+      "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791",
+      "source": "community",
+      "posted": "2026-11-25"
+    },
     {
       "company": "acumatica",
       "title": "Developer Intern",
@@ -49,14 +57,6 @@
       "url": "https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Edmonton/Intern--Test-Automation--12-month-term-_JR100958",
       "source": "community",
       "posted": "2026-11-19"
-    },
-    {
-      "company": "altera",
-      "title": "AI Software Development Engineer Intern",
-      "location": "Toronto, Canada",
-      "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/AI-Software-Development-Engineer-Intern_R03487",
-      "source": "community",
-      "posted": "2026-11-24"
     },
     {
       "company": "altera",
@@ -142,7 +142,7 @@
       "company": "angel host",
       "title": "AI Product Engineer Co-op",
       "location": "Montreal, Canada",
-      "url": "https://angelhost.bamboohr.com/careers",
+      "url": "https://angelhost.bamboohr.com/careers/123",
       "source": "community",
       "posted": "2026-11-17"
     },
@@ -312,7 +312,7 @@
       "location": "Toronto, ON, CAN",
       "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Commercial-Banking-Rotational-Internship--Office-of-Chief-Data---Analytics--Business-Enablement-and-Strategic-Initiatives---Summer-2027---4-Months_R260032429-1",
       "source": "workday",
-      "posted": "Posted Yesterday"
+      "posted": "Posted 2 Days Ago"
     },
     {
       "company": "bmo",
@@ -320,7 +320,7 @@
       "location": "Winnipeg, MB, CAN",
       "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Winnipeg-MB-CAN/First-Nations---Inuit---Mtis---Commercial-Banking-Intern--Summer-2027--Co-op-Internship----4-months_R260030526",
       "source": "workday",
-      "posted": "Posted 21 Days Ago"
+      "posted": "Posted 22 Days Ago"
     },
     {
       "company": "bmo",
@@ -328,7 +328,7 @@
       "location": "Toronto, ON, CAN",
       "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Treasury---Payment-Solutions-Strategy-Internship--Summer-2027--4-months-_R260031382",
       "source": "workday",
-      "posted": "Posted 15 Days Ago"
+      "posted": "Posted 16 Days Ago"
     },
     {
       "company": "botpress technologies",
@@ -563,14 +563,6 @@
       "posted": "2026-10-19"
     },
     {
-      "company": "citi",
-      "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027",
-      "location": "Mississauga Ontario Canada",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
-      "source": "workday",
-      "posted": "Posted 15 Days Ago"
-    },
-    {
       "company": "clio",
       "title": "Software Developer Co-op",
       "location": "Toronto, Canada, Vancouver, Canada, Calgary, Canada",
@@ -769,14 +761,6 @@
       "url": "https://flare.bamboohr.com/careers/29",
       "source": "community",
       "posted": "2026-11-20"
-    },
-    {
-      "company": "fonds de solidarité ftq",
-      "title": "Business Intelligence and M365 Solutions Intern",
-      "location": "Montreal, Canada",
-      "url": "https://fondsftq.wd10.myworkdayjobs.com/sitecarriere_externe/job/Fonds-de-solidarit-FTQ--Sige-social---Montral-Canada/Stagiaire-en-intelligence-d-affaires-et-solutions-M365_DP5874",
-      "source": "community",
-      "posted": "2026-11-13"
     },
     {
       "company": "foresters financial",
@@ -1396,6 +1380,14 @@
     },
     {
       "company": "procogia",
+      "title": "DevOps & Cloud Platform Intern",
+      "location": "Vancouver, Canada",
+      "url": "https://procogia.com/about-us/careers/?gh_jid=5448713008",
+      "source": "community",
+      "posted": "2026-10-09"
+    },
+    {
+      "company": "procogia",
       "title": "LLM Research Intern",
       "location": "Vancouver, Canada",
       "url": "https://procogia.com/about-us/careers/?gh_jid=5448685008",
@@ -1776,7 +1768,7 @@
       "location": "Vancouver, British Columbia, Canada",
       "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
       "source": "greenhouse",
-      "posted": "2026-11-25T14:35:37-05:00"
+      "posted": "2026-11-26T14:35:36-05:00"
     },
     {
       "company": "rodan energy solutions inc.",
@@ -2230,7 +2222,7 @@
       "company": "tower research capital",
       "title": "Machine Learning Intern",
       "location": "Montreal, QC",
-      "url": "https://tower-research.com/open-positions/?gh_jid=7077280",
+      "url": "http://tower-research.com/open-positions/",
       "source": "community",
       "posted": "2026-10-15"
     },
@@ -2238,7 +2230,7 @@
       "company": "tower research capital",
       "title": "Software Developer Intern",
       "location": "Montreal, Canada",
-      "url": "http://tower-research.com/open-positions/",
+      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
       "source": "community",
       "posted": "2026-09-17"
     },
@@ -2265,14 +2257,6 @@
       "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Automated-Test-Engineering-Intern--16-Month-Internship-_R58004",
       "source": "community",
       "posted": "2026-10-24"
-    },
-    {
-      "company": "trimble",
-      "title": "Software Engineering Intern",
-      "location": "Richmond Hill, Canada",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/trimblecareers/job/Canada---Richmond-Hill-Ontario-Applanix/Software-Engineering-Intern_R57963",
-      "source": "community",
-      "posted": "2026-10-23"
     },
     {
       "company": "uber",
