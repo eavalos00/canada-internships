@@ -93,11 +93,15 @@
   ],
   [
     "workday",
-    "cibc"
+    "manulife"
   ],
   [
     "workday",
-    "manulife"
+    "sunlife"
+  ],
+  [
+    "workday",
+    "blackberry"
   ],
   [
     "workday",
@@ -105,19 +109,7 @@
   ],
   [
     "workday",
-    "intel"
-  ],
-  [
-    "workday",
     "amd"
-  ],
-  [
-    "workday",
-    "adobe"
-  ],
-  [
-    "workday",
-    "mastercard"
   ],
   [
     "workday",
@@ -129,14 +121,14 @@
   ],
   [
     "workday",
-    "morganstanley"
+    "citi"
+  ],
+  [
+    "workday",
+    "statestreet"
   ],
   [
     "workday",
     "cadence"
-  ],
-  [
-    "workday",
-    "pwc"
   ]
 ]

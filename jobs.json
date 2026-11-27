@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-26 20:39 UTC",
-  "count": 288,
+  "updated": "2026-11-27 20:27 UTC",
+  "count": 258,
   "jobs": [
     {
       "company": "abb",
@@ -91,14 +91,6 @@
       "posted": "2026-10-23"
     },
     {
-      "company": "altera",
-      "title": "Software Engineer Intern, Factory Apps",
-      "location": "Toronto, Canada",
-      "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer---Factory-Apps---Intern_R03384",
-      "source": "community",
-      "posted": "2026-10-29"
-    },
-    {
       "company": "amazon",
       "title": "Machine Learning Systems Software Development Engineer Intern, Annapurna Labs",
       "location": "Toronto, Canada",
@@ -121,14 +113,6 @@
       "url": "https://www.amazon.jobs/en/jobs/3136815/robotics-software-development-engineer-intern-2026-toronto",
       "source": "community",
       "posted": "2025-12-03"
-    },
-    {
-      "company": "amgen",
-      "title": "Undergraduate Software Engineer Co-op, Large Molecule Discovery Technology",
-      "location": "Burnaby, Canada",
-      "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/Canada---Burnaby/Undergraduate---Graduate-Co-op-Student---Software-Engineer---Large-Molecule-Discovery---Technology_R-260920",
-      "source": "community",
-      "posted": "2026-11-10"
     },
     {
       "company": "analog devices",
@@ -259,12 +243,12 @@
       "posted": "2026-10-06"
     },
     {
-      "company": "bank of montreal",
-      "title": "Quantitative Trading Analyst Co-op",
-      "location": "Toronto, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/BMO-Capital-Markets-Quantitative-Trading-Analyst---12-16-Month-Co-op_R260029657",
+      "company": "axis capital",
+      "title": "Data Engineer Co-op",
+      "location": "Halifax, Canada",
+      "url": "https://axiscapital.wd1.myworkdayjobs.com/confidentialaxiscareers/job/Halifax-NS/Data-Engineer-Co-op_REQ06856",
       "source": "community",
-      "posted": "2026-10-29"
+      "posted": "2026-11-26"
     },
     {
       "company": "bibliocommons",
@@ -278,15 +262,7 @@
       "company": "birdseye security solutions",
       "title": "AI Systems Intern",
       "location": "Mississauga, Canada",
-      "url": "https://birdseyeaccount.bamboohr.com/careers/287",
-      "source": "community",
-      "posted": "2026-11-17"
-    },
-    {
-      "company": "birdseye security solutions",
-      "title": "Computer Vision Intern",
-      "location": "Mississauga, Canada",
-      "url": "https://birdseyeaccount.bamboohr.com/careers/289",
+      "url": "https://birdseyeaccount.bamboohr.com/careers",
       "source": "community",
       "posted": "2026-11-17"
     },
@@ -305,30 +281,6 @@
       "url": "http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008",
       "source": "greenhouse",
       "posted": "2026-11-18T20:23:09-05:00"
-    },
-    {
-      "company": "bmo",
-      "title": "Commercial Banking Rotational Internship (Office of Chief Data & Analytics, Business Enablement and Strategic Initiatives), Summer 2027 - 4 Months",
-      "location": "Toronto, ON, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Commercial-Banking-Rotational-Internship--Office-of-Chief-Data---Analytics--Business-Enablement-and-Strategic-Initiatives---Summer-2027---4-Months_R260032429-1",
-      "source": "workday",
-      "posted": "Posted 2 Days Ago"
-    },
-    {
-      "company": "bmo",
-      "title": "First Nations / Inuit / Métis – Commercial Banking Intern, Summer 2027 (Co-op/Internship) - 4 months",
-      "location": "Winnipeg, MB, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Winnipeg-MB-CAN/First-Nations---Inuit---Mtis---Commercial-Banking-Intern--Summer-2027--Co-op-Internship----4-months_R260030526",
-      "source": "workday",
-      "posted": "Posted 22 Days Ago"
-    },
-    {
-      "company": "bmo",
-      "title": "Treasury & Payment Solutions Strategy Internship, Summer 2027 (4 months)",
-      "location": "Toronto, ON, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Treasury---Payment-Solutions-Strategy-Internship--Summer-2027--4-months-_R260031382",
-      "source": "workday",
-      "posted": "Posted 16 Days Ago"
     },
     {
       "company": "botpress technologies",
@@ -377,14 +329,6 @@
       "url": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
       "source": "community",
       "posted": "2026-11-21"
-    },
-    {
-      "company": "canadian tire corporation, limited",
-      "title": "Programmer Analyst Intern",
-      "location": "Mississauga, Canada",
-      "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Mississauga-ON/Programmer-Analyst-Intern--12-months----Winter-2027_JR167748",
-      "source": "community",
-      "posted": "2026-11-13"
     },
     {
       "company": "canadian tire corporation, limited",
@@ -547,14 +491,6 @@
       "posted": "2026-11-03"
     },
     {
-      "company": "cisco",
-      "title": "Software Developer Co-op - Full Stack / Backend",
-      "location": "Kanata, Canada, Saint-Laurent, Canada, Calgary, Canada, Toronto, Canada, Montreal, Canada, Vancouver, Canada, Halifax, Canada, Ottawa, Canada",
-      "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Kanata-Ontario-Canada/Software-Developer-Full-Stack---Backend-I--Co-op----Canada_2024208",
-      "source": "community",
-      "posted": "2026-11-06"
-    },
-    {
       "company": "citco",
       "title": "Software Engineer Intern",
       "location": "Toronto, ON, Canada",
@@ -598,7 +534,7 @@
       "company": "convverge",
       "title": "Junior Developer Co-op",
       "location": "Calgary, Canada",
-      "url": "https://convverge.bamboohr.com/careers/31",
+      "url": "https://convverge.bamboohr.com/careers",
       "source": "community",
       "posted": "2026-11-21"
     },
@@ -707,14 +643,6 @@
       "posted": "2026-10-16"
     },
     {
-      "company": "element fleet management",
-      "title": "Forward Deployed Engineer (FDE) Intern",
-      "location": "Toronto, Canada",
-      "url": "https://elementfleet.wd3.myworkdayjobs.com/External_Career_Site/job/Toronto/Forward-Deployed-Engineer--FDE--Intern--8-12-month-intern-_R105989",
-      "source": "community",
-      "posted": "2026-11-05"
-    },
-    {
       "company": "elk valley resources",
       "title": "Mining and Geology Systems Co-op",
       "location": "Calgary, Canada",
@@ -764,25 +692,9 @@
     },
     {
       "company": "foresters financial",
-      "title": "Quality Assurance Engineer Co-op",
-      "location": "Toronto, Canada",
-      "url": "https://foresters.wd3.myworkdayjobs.com/ForestersFinancialCareers/job/Toronto/Quality-Assurance-Engineer-Co-op-Student--4-month-contract-_R-2330",
-      "source": "community",
-      "posted": "2026-10-18"
-    },
-    {
-      "company": "foresters financial",
       "title": "Software Engineer Co-op",
       "location": "Toronto, Canada",
       "url": "https://foresters.wd3.myworkdayjobs.com/en-US/ForestersFinancialCareers/job/Toronto/Software-Engineer-Co-op-Student--4-months-contract-_R-2329",
-      "source": "community",
-      "posted": "2026-10-31"
-    },
-    {
-      "company": "foresters financial",
-      "title": "Software Engineer Co-op, AI",
-      "location": "Toronto, Canada",
-      "url": "https://foresters.wd3.myworkdayjobs.com/en-US/ForestersFinancialCareers/job/Toronto-Ontario/Software-Engineer-Co-op-Student--AI---4-month-contract-_R-2332",
       "source": "community",
       "posted": "2026-10-31"
     },
@@ -852,27 +764,11 @@
     },
     {
       "company": "hitachi",
-      "title": "Data and Business Intelligence Analyst Intern",
-      "location": "Toronto, Canada",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Data-and-Business-Intelligence-Analyst--Intern_R0151457",
-      "source": "community",
-      "posted": "2026-11-24"
-    },
-    {
-      "company": "hitachi",
       "title": "ITV Automation Specialist Intern",
       "location": "Toronto, ON",
       "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/ITV-Automation-Specialist-Intern--Winter-2027--12months-_R0147187",
       "source": "community",
       "posted": "2026-10-14"
-    },
-    {
-      "company": "hitachi",
-      "title": "Software Analyst Intern",
-      "location": "Toronto, Canada",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Fall-2026--8-months-_R0148741",
-      "source": "community",
-      "posted": "2026-10-27"
     },
     {
       "company": "horizon trading solutions",
@@ -884,11 +780,11 @@
     },
     {
       "company": "intel",
-      "title": "Compiler Engineering Intern",
-      "location": "Toronto, ON",
-      "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/Compiler-Engineering-Intern_JR0287934",
-      "source": "community",
-      "posted": "2026-10-15"
+      "title": "Compiler Engineering Graduate Intern",
+      "location": "Canada, Toronto",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
     },
     {
       "company": "john deere",
@@ -939,14 +835,6 @@
       "posted": "2026-10-29"
     },
     {
-      "company": "loblaw companies",
-      "title": "Software Development Co-op",
-      "location": "Toronto, Canada",
-      "url": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/500-Lake-Shore-Blvd-W-Toronto-ON/Software-Development---Co-op-Student_R2000695571",
-      "source": "community",
-      "posted": "2026-11-20"
-    },
-    {
       "company": "lockheed martin",
       "title": "Software Development Co-op, Technical I",
       "location": "Calgary, Canada",
@@ -961,22 +849,6 @@
       "url": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/Canada---Ottawa-Bill-Leathem/AI-Engineer---Co-op-Intern_20261778",
       "source": "community",
       "posted": "2026-11-21"
-    },
-    {
-      "company": "lumentum",
-      "title": "Embedded Software Developer Co-op, Optical Circuit Switch",
-      "location": "Ottawa, Canada",
-      "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Embedded-Software-Developer-Co-op--Optical-Circuit-Switch-_20261320",
-      "source": "community",
-      "posted": "2026-10-05"
-    },
-    {
-      "company": "lumentum",
-      "title": "Embedded Software Engineer Co-op",
-      "location": "Ottawa, Canada",
-      "url": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/Canada---Ottawa-Bill-Leathem/Embedded-Software-Engineer-Co-op-Intern_20261370",
-      "source": "community",
-      "posted": "2026-10-06"
     },
     {
       "company": "lyft",
@@ -1257,14 +1129,6 @@
       "url": "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634",
       "source": "community",
       "posted": "2026-09-17"
-    },
-    {
-      "company": "olg",
-      "title": "Analytics Engineering & Measurement Intern",
-      "location": "Toronto, Canada, Sault Ste. Marie, Canada",
-      "url": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Analytics-Engineering---Measurement-Student_R26_00700",
-      "source": "community",
-      "posted": "2026-11-06"
     },
     {
       "company": "opusclip",
@@ -1715,22 +1579,6 @@
       "posted": "2026-11-02"
     },
     {
-      "company": "rakuten international",
-      "title": "eReader Quality Assurance Intern",
-      "location": "Toronto, Canada",
-      "url": "https://rakuten.wd1.myworkdayjobs.com/kobo/job/Toronto-Canada/eReader-Quality-Assurance-Intern--12-month-contract-_1039072",
-      "source": "community",
-      "posted": "2026-10-26"
-    },
-    {
-      "company": "ribbon",
-      "title": "Software Developer Co-op, Common Cloud Services",
-      "location": "Canada",
-      "url": "https://vhr-genband.wd1.myworkdayjobs.com/ribboncareers/job/Canada-Quebec-Montreal/Software-Developer---Common-Cloud-Services--Co-Op-_REQ-2026-3079",
-      "source": "community",
-      "posted": "2026-11-19"
-    },
-    {
       "company": "rivian and volkswagen group technologies",
       "title": "Software Engineering Intern, Applications",
       "location": "Vancouver, Canada",
@@ -1768,7 +1616,7 @@
       "location": "Vancouver, British Columbia, Canada",
       "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
       "source": "greenhouse",
-      "posted": "2026-11-26T14:35:36-05:00"
+      "posted": "2026-11-27T14:35:53-05:00"
     },
     {
       "company": "rodan energy solutions inc.",
@@ -1779,44 +1627,12 @@
       "posted": "2026-11-05"
     },
     {
-      "company": "royal bank of canada",
-      "title": "Data Engineer Intern",
-      "location": "Vancouver, Canada",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/410-GEORGIA-ST-W-FLOOR-3VANCOUVER/Data-Engineer--RBC-Amplify-2027--Vancouver_R-0000191198-2",
-      "source": "community",
-      "posted": "2026-10-26"
-    },
-    {
-      "company": "royal bank of canada",
-      "title": "Developer Intern",
-      "location": "Vancouver, Canada",
-      "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/VANCOUVER-British-Columbia-Canada/Developer--RBC-Amplify-2027--Vancouver_R-0000191199-2",
-      "source": "community",
-      "posted": "2026-10-26"
-    },
-    {
-      "company": "royal bank of canada",
-      "title": "Software Developer Co-op, Quantitative Technology Services",
-      "location": "Montreal, Canada",
-      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Winter-Capital-Markets-QTS--Software-Developer--Montreal---4-Months_R-0000184676-3",
-      "source": "community",
-      "posted": "2026-11-05"
-    },
-    {
       "company": "ryan",
       "title": "Software Engineer Intern",
       "location": "North York, Canada",
       "url": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1",
       "source": "community",
       "posted": "2026-10-29"
-    },
-    {
-      "company": "saputo",
-      "title": "Data Engineer Intern, Enterprise Analytics",
-      "location": "Mississauga, Canada",
-      "url": "https://saputo.wd5.myworkdayjobs.com/Saputo_External_Careers/job/Mississauga-ON/Intern--Data-Engineer-Enterprise-Analytics_JR68381",
-      "source": "community",
-      "posted": "2026-11-25"
     },
     {
       "company": "scotiabank",
@@ -1908,14 +1724,6 @@
     },
     {
       "company": "soti",
-      "title": "Data Scientist Intern",
-      "location": "Mississauga, Canada",
-      "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Data-Scientist--Intern--Jan-2027-12-Months-_R10571",
-      "source": "community",
-      "posted": "2026-10-05"
-    },
-    {
-      "company": "soti",
       "title": "Performance Test Engineer Intern",
       "location": "Mississauga, Canada",
       "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Test-Engineer-Intern--January-2027-12-Months-_R10437",
@@ -1945,14 +1753,6 @@
       "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-MobiControl-Apple-HQ--January-2027-12-Months-_R10551-2",
       "source": "community",
       "posted": "2026-10-13"
-    },
-    {
-      "company": "soti",
-      "title": "Software Developer Intern, Server",
-      "location": "Mississauga, Canada",
-      "url": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Server--May-2027---12-Months-_R10647",
-      "source": "community",
-      "posted": "2026-10-26"
     },
     {
       "company": "soti",
@@ -2139,14 +1939,6 @@
       "posted": "2026-10-14"
     },
     {
-      "company": "thales",
-      "title": "Tools and Process Development Intern",
-      "location": "Montreal, Canada",
-      "url": "https://thales.wd3.myworkdayjobs.com/en-US/Careers/job/Montreal/Stagiaire-en-dveloppement-outils---processus-outill_R0343987-1",
-      "source": "community",
-      "posted": "2026-10-23"
-    },
-    {
       "company": "themis intelligence",
       "title": "AI Engineer Co-op",
       "location": "Mississauga, Canada",
@@ -2177,30 +1969,6 @@
       "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Montreal---1190-av-des-Canadiens-de-Montreal/DevOps-Analyst-Intern_R-6724",
       "source": "community",
       "posted": "2026-11-20"
-    },
-    {
-      "company": "tmx group",
-      "title": "DevOps Intern",
-      "location": "Montreal, Canada",
-      "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Montreal---1190-av-des-Canadiens-de-Montreal/Student-Intern--DevOps--WinterTerm-_R-6568",
-      "source": "community",
-      "posted": "2026-10-18"
-    },
-    {
-      "company": "tmx group",
-      "title": "Jr. Security Analyst Student Intern",
-      "location": "Toronto, Canada",
-      "url": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Jr-Security-Analyst-Student-Intern_R-6644",
-      "source": "community",
-      "posted": "2026-11-04"
-    },
-    {
-      "company": "tmx group",
-      "title": "Junior Cybersecurity Operations Analyst Intern",
-      "location": "Toronto, Canada",
-      "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Junior-Cybersecurity-Operations-Analyst-Intern_R-6671",
-      "source": "community",
-      "posted": "2026-11-04"
     },
     {
       "company": "tmx group",
@@ -2249,14 +2017,6 @@
       "url": "https://job-boards.greenhouse.io/tribalscale/jobs/4687337006",
       "source": "community",
       "posted": "2026-10-31"
-    },
-    {
-      "company": "trimble",
-      "title": "Automated Test Engineering Intern",
-      "location": "Richmond Hill, Canada",
-      "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Automated-Test-Engineering-Intern--16-Month-Internship-_R58004",
-      "source": "community",
-      "posted": "2026-10-24"
     },
     {
       "company": "uber",
