@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27 20:27 UTC",
-  "count": 258,
+  "updated": "2026-11-28 19:25 UTC",
+  "count": 263,
   "jobs": [
     {
       "company": "abb",
@@ -89,6 +89,14 @@
       "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/IP-Design-PEY-Intern_R03341",
       "source": "community",
       "posted": "2026-10-23"
+    },
+    {
+      "company": "amazon",
+      "title": "Associate Delivery Consultant Intern, AIML, AWS Professional Services",
+      "location": "Toronto, Canada",
+      "url": "https://www.amazon.jobs/en/jobs/10601560/associate-delivery-consultant-intern-aiml-aws-professional-services",
+      "source": "community",
+      "posted": "2026-11-28"
     },
     {
       "company": "amazon",
@@ -371,6 +379,14 @@
       "posted": "2026-11-12"
     },
     {
+      "company": "carfax canada",
+      "title": "Developer Co-op",
+      "location": "London, Canada",
+      "url": "https://carfaxcanada.bamboohr.com/careers/84",
+      "source": "community",
+      "posted": "2026-11-27"
+    },
+    {
       "company": "celestica",
       "title": "Engineering AI Development Intern",
       "location": "Toronto, Canada",
@@ -409,6 +425,14 @@
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/ASIC-Engineer-Intern_R031750",
       "source": "workday",
       "posted": "Posted 7 Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Automation Engineer Intern, Global Technical Support",
+      "location": "Ottawa, Canada",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186",
+      "source": "community",
+      "posted": "2026-11-27"
     },
     {
       "company": "ciena",
@@ -779,14 +803,6 @@
       "posted": "2026-11-19"
     },
     {
-      "company": "intel",
-      "title": "Compiler Engineering Graduate Intern",
-      "location": "Canada, Toronto",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
       "company": "john deere",
       "title": "Data Analytics Student Intern",
       "location": "Waterloo, IA",
@@ -841,14 +857,6 @@
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996477136451",
       "source": "community",
       "posted": "2026-10-18"
-    },
-    {
-      "company": "lumentum",
-      "title": "AI Engineer Co-op",
-      "location": "Ottawa, Canada",
-      "url": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/Canada---Ottawa-Bill-Leathem/AI-Engineer---Co-op-Intern_20261778",
-      "source": "community",
-      "posted": "2026-11-21"
     },
     {
       "company": "lyft",
@@ -1129,6 +1137,22 @@
       "url": "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634",
       "source": "community",
       "posted": "2026-09-17"
+    },
+    {
+      "company": "nvidia",
+      "title": "Developer Technology Intern",
+      "location": "Canada",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
+      "source": "community",
+      "posted": "2026-11-25"
+    },
+    {
+      "company": "nvidia",
+      "title": "Software Engineer Intern, Simulation Technology",
+      "location": "Canada",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
+      "source": "community",
+      "posted": "2026-11-25"
     },
     {
       "company": "opusclip",
@@ -1939,6 +1963,14 @@
       "posted": "2026-10-14"
     },
     {
+      "company": "the home depot",
+      "title": "Full Stack Software Developer Intern",
+      "location": "Canada",
+      "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--Full-Stack-Software-Developer_Req195012",
+      "source": "community",
+      "posted": "2026-11-27"
+    },
+    {
       "company": "themis intelligence",
       "title": "AI Engineer Co-op",
       "location": "Mississauga, Canada",
@@ -1961,6 +1993,14 @@
       "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
       "source": "community",
       "posted": "2026-11-12"
+    },
+    {
+      "company": "tmx group",
+      "title": "Data Analyst Intern",
+      "location": "Toronto, Canada",
+      "url": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758",
+      "source": "community",
+      "posted": "2026-11-26"
     },
     {
       "company": "tmx group",
@@ -1990,7 +2030,7 @@
       "company": "tower research capital",
       "title": "Machine Learning Intern",
       "location": "Montreal, QC",
-      "url": "http://tower-research.com/open-positions/",
+      "url": "https://tower-research.com/open-positions/?gh_jid=7077280",
       "source": "community",
       "posted": "2026-10-15"
     },
