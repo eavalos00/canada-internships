@@ -93,23 +93,27 @@
   ],
   [
     "workday",
+    "td"
+  ],
+  [
+    "workday",
     "bmo"
   ],
   [
     "workday",
-    "cibc"
-  ],
-  [
-    "workday",
-    "manulife"
-  ],
-  [
-    "workday",
-    "sunlife"
+    "nvidia"
   ],
   [
     "workday",
     "amd"
+  ],
+  [
+    "workday",
+    "adobe"
+  ],
+  [
+    "workday",
+    "mastercard"
   ],
   [
     "workday",
@@ -121,7 +125,7 @@
   ],
   [
     "workday",
-    "ciena"
+    "citi"
   ],
   [
     "workday",
@@ -130,9 +134,5 @@
   [
     "workday",
     "cadence"
-  ],
-  [
-    "workday",
-    "pwc"
   ]
 ]
