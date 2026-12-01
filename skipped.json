@@ -89,6 +89,10 @@
   ],
   [
     "ashby",
+    "cursor"
+  ],
+  [
+    "ashby",
     "shopify"
   ],
   [
@@ -101,7 +105,19 @@
   ],
   [
     "workday",
-    "nvidia"
+    "cibc"
+  ],
+  [
+    "workday",
+    "manulife"
+  ],
+  [
+    "workday",
+    "sunlife"
+  ],
+  [
+    "workday",
+    "blackberry"
   ],
   [
     "workday",
@@ -113,26 +129,10 @@
   ],
   [
     "workday",
-    "mastercard"
-  ],
-  [
-    "workday",
-    "thomsonreuters"
-  ],
-  [
-    "workday",
     "qualcomm"
   ],
   [
     "workday",
-    "citi"
-  ],
-  [
-    "workday",
-    "statestreet"
-  ],
-  [
-    "workday",
-    "cadence"
+    "pwc"
   ]
 ]
