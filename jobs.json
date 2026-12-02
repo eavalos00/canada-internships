@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01 00:36 UTC",
-  "count": 266,
+  "updated": "2026-12-02 09:32 UTC",
+  "count": 277,
   "jobs": [
     {
       "company": "abb",
@@ -73,14 +73,6 @@
       "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Design-Verification-Intern_R03440",
       "source": "community",
       "posted": "2026-11-09"
-    },
-    {
-      "company": "altera",
-      "title": "FPGA Software Engineer Intern",
-      "location": "Toronto, Canada",
-      "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Software-Engineer-Intern_R03445",
-      "source": "community",
-      "posted": "2026-11-20"
     },
     {
       "company": "altera",
@@ -243,12 +235,28 @@
       "posted": "2026-10-06"
     },
     {
+      "company": "avanade",
+      "title": "Data Engineering Intern",
+      "location": "Ottawa, Canada",
+      "url": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Toronto-40-King-St-W-Corp/Winter-Internship---Canada-2027_R00371984",
+      "source": "community",
+      "posted": "2026-11-13"
+    },
+    {
       "company": "axis capital",
       "title": "Data Engineer Co-op",
       "location": "Halifax, Canada",
       "url": "https://axiscapital.wd1.myworkdayjobs.com/confidentialaxiscareers/job/Halifax-NS/Data-Engineer-Co-op_REQ06856",
       "source": "community",
       "posted": "2026-11-26"
+    },
+    {
+      "company": "bank of montreal",
+      "title": "Data Science Analyst Co-op, Audit AI & Analytics",
+      "location": "Toronto, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932",
+      "source": "community",
+      "posted": "2026-11-30"
     },
     {
       "company": "bibliocommons",
@@ -287,6 +295,22 @@
       "title": "Database Analyst Co-op",
       "location": "Toronto, Canada",
       "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-1",
+      "source": "community",
+      "posted": "2026-11-30"
+    },
+    {
+      "company": "bmo",
+      "title": "Junior Cybersecurity Intern",
+      "location": "Toronto, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Cybersecurity-Intern--Summer-2027--Co-op-Internship----4-Months_R260031623-1",
+      "source": "community",
+      "posted": "2026-11-30"
+    },
+    {
+      "company": "bmo",
+      "title": "Junior Software Developer Co-op",
+      "location": "Toronto, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
       "source": "community",
       "posted": "2026-11-30"
     },
@@ -766,7 +790,7 @@
       "company": "geospectrum technologies",
       "title": "Software Developer Co-op",
       "location": "Dartmouth, NS, Canada",
-      "url": "https://geospectrum.bamboohr.com/careers/286",
+      "url": "https://geospectrum.bamboohr.com/careers",
       "source": "community",
       "posted": "2026-10-20"
     },
@@ -785,6 +809,14 @@
       "url": "https://giro.wd10.myworkdayjobs.com/giro/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314",
       "source": "community",
       "posted": "2026-11-12"
+    },
+    {
+      "company": "giro",
+      "title": "Software Development and Artificial Intelligence Intern",
+      "location": "Montreal, Canada",
+      "url": "https://giro.wd10.myworkdayjobs.com/en-US/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel-et-intelligence-artificielle_R-100000321",
+      "source": "community",
+      "posted": "2026-12-02"
     },
     {
       "company": "giro",
@@ -827,14 +859,6 @@
       "posted": "2026-11-19"
     },
     {
-      "company": "intel",
-      "title": "Compiler Engineering Graduate Intern",
-      "location": "Canada, Toronto",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
       "company": "john deere",
       "title": "Data Analytics Student Intern",
       "location": "Waterloo, IA",
@@ -865,6 +889,14 @@
       "url": "https://careers-kinaxis.icims.com/jobs/35343/intern%2c-full-stack-developer-%28c%23%29/job",
       "source": "community",
       "posted": "2026-11-07"
+    },
+    {
+      "company": "klick",
+      "title": "Associate Data Solutions Consultant Intern",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.smartrecruiters.com/Klick1/744000164669430",
+      "source": "community",
+      "posted": "2026-12-02"
     },
     {
       "company": "kpmg",
@@ -1001,6 +1033,14 @@
       "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6446/job?mobile=true&needsRedirect=false",
       "source": "community",
       "posted": "2026-11-20"
+    },
+    {
+      "company": "magna",
+      "title": "AI Vision & Machine Learning Co-op",
+      "location": "Brampton, Canada",
+      "url": "https://magna.wd3.myworkdayjobs.com/magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
+      "source": "community",
+      "posted": "2026-12-01"
     },
     {
       "company": "magnet forensics",
@@ -1212,6 +1252,30 @@
     },
     {
       "company": "peripheral",
+      "title": "ML Engineering Intern, Infrastructure",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.dover.com/peripheral/4e75327c-7674-4d46-b1d5-81b6b417f8b0",
+      "source": "community",
+      "posted": "2026-12-02"
+    },
+    {
+      "company": "peripheral",
+      "title": "ML Engineering Intern, Motion Capture",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.dover.com/peripheral/3fc01281-55eb-4a4c-a569-4d78c8ac7627",
+      "source": "community",
+      "posted": "2026-12-02"
+    },
+    {
+      "company": "peripheral",
+      "title": "ML Engineering Intern, Reconstruction",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.dover.com/peripheral/ad903432-e0aa-4eaf-9219-c175998ff567",
+      "source": "community",
+      "posted": "2026-12-02"
+    },
+    {
+      "company": "peripheral",
       "title": "ML Research Intern, Reconstruction",
       "location": "Toronto, Canada",
       "url": "https://jobs.dover.com/peripheral/d05a12b8-ad7b-43b2-b8dc-f58651fa4811",
@@ -1297,14 +1361,6 @@
       "url": "https://procogia.com/about-us/careers/?gh_jid=5448685008",
       "source": "community",
       "posted": "2026-10-09"
-    },
-    {
-      "company": "psp investments",
-      "title": "GenAI and Digital Workplace Intern",
-      "location": "Montreal, Canada",
-      "url": "https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Intern--GenAI-and-Digital-Workplace--January---April-2027-_R5003",
-      "source": "community",
-      "posted": "2026-10-08"
     },
     {
       "company": "q-block computing",
@@ -1627,6 +1683,14 @@
       "posted": "2026-11-02"
     },
     {
+      "company": "ricoh",
+      "title": "Software Developer Co-op",
+      "location": "Kitchener, Canada",
+      "url": "https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8258",
+      "source": "community",
+      "posted": "2026-12-01"
+    },
+    {
       "company": "rivian and volkswagen group technologies",
       "title": "Software Engineering Intern, Applications",
       "location": "Vancouver, Canada",
@@ -1664,7 +1728,7 @@
       "location": "Vancouver, British Columbia, Canada",
       "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
       "source": "greenhouse",
-      "posted": "2026-11-30T14:34:53-05:00"
+      "posted": "2026-12-01T02:33:36-05:00"
     },
     {
       "company": "rodan energy solutions inc.",
@@ -2107,14 +2171,6 @@
       "posted": "2026-10-16"
     },
     {
-      "company": "wyvern",
-      "title": "Data Science Intern",
-      "location": "Canada",
-      "url": "https://wyvern.rippling-ats.com/job/1078629",
-      "source": "community",
-      "posted": "2026-11-26"
-    },
-    {
       "company": "xradar",
       "title": "Software Engineer Co-op",
       "location": "Burnaby, Canada",
@@ -2129,6 +2185,38 @@
       "url": "https://www.careers.zurich.com/job/Toronto-Data-Analytics-&-AI-Intern-ON/1377641357/?ats=successfactors",
       "source": "community",
       "posted": "2026-11-16"
+    },
+    {
+      "company": "zynga",
+      "title": "Machine Learning Engineer Intern",
+      "location": "Toronto, Canada",
+      "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
+      "source": "community",
+      "posted": "2026-12-01"
+    },
+    {
+      "company": "zynga",
+      "title": "Product Management Intern",
+      "location": "Toronto, Canada",
+      "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6255474004",
+      "source": "community",
+      "posted": "2026-11-25"
+    },
+    {
+      "company": "zynga",
+      "title": "Software Engineer Intern",
+      "location": "Toronto, Canada",
+      "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004",
+      "source": "community",
+      "posted": "2026-11-24"
+    },
+    {
+      "company": "zynga",
+      "title": "Software Engineering Intern",
+      "location": "Toronto, Canada",
+      "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004",
+      "source": "community",
+      "posted": "2026-11-25"
     }
   ]
 }
