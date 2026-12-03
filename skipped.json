@@ -109,15 +109,15 @@
   ],
   [
     "workday",
-    "manulife"
-  ],
-  [
-    "workday",
     "sunlife"
   ],
   [
     "workday",
     "blackberry"
+  ],
+  [
+    "workday",
+    "intel"
   ],
   [
     "workday",
@@ -141,6 +141,10 @@
   ],
   [
     "workday",
-    "cadence"
+    "statestreet"
+  ],
+  [
+    "workday",
+    "pwc"
   ]
 ]

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02 09:32 UTC",
-  "count": 277,
+  "updated": "2026-12-03 14:00 UTC",
+  "count": 291,
   "jobs": [
     {
       "company": "abb",
@@ -9,6 +9,14 @@
       "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791",
       "source": "community",
       "posted": "2026-11-25"
+    },
+    {
+      "company": "acceldata",
+      "title": "Software Engineering Co-op",
+      "location": "Kitchener, Canada",
+      "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
+      "source": "community",
+      "posted": "2026-12-03"
     },
     {
       "company": "acumatica",
@@ -259,6 +267,14 @@
       "posted": "2026-11-30"
     },
     {
+      "company": "bank of montreal",
+      "title": "Machine Learning Developer Co-op",
+      "location": "Toronto, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/en-US/en-US/External/job/Toronto-ON-CAN/Machine-Learning-Developer--Winter-2027---Co-op-Internship----4-months_R260029620",
+      "source": "community",
+      "posted": "2026-11-05"
+    },
+    {
       "company": "bibliocommons",
       "title": "Junior Full-Stack Engineer Intern",
       "location": "Canada",
@@ -404,6 +420,14 @@
     },
     {
       "company": "celestica",
+      "title": "AI Agent Developer and Sales Enablement Intern",
+      "location": "Canada",
+      "url": "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233",
+      "source": "community",
+      "posted": "2026-11-25"
+    },
+    {
+      "company": "celestica",
       "title": "Engineering AI Development Intern",
       "location": "Toronto, Canada",
       "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-AI-Development-ON/1460691233",
@@ -425,6 +449,14 @@
       "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Salesforce-Developer-1-ON/1458172833",
       "source": "community",
       "posted": "2026-11-21"
+    },
+    {
+      "company": "celestica",
+      "title": "Student Intern, Analytics Centre of Excellence",
+      "location": "Toronto, Canada",
+      "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Analytics-Centre-of-Excellence-ON/1456506333",
+      "source": "community",
+      "posted": "2026-11-11"
     },
     {
       "company": "ciena",
@@ -667,14 +699,6 @@
       "posted": "2026-11-10"
     },
     {
-      "company": "definity financial",
-      "title": "Cloud Engineer Co-op",
-      "location": "Waterloo, ON",
-      "url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9412",
-      "source": "community",
-      "posted": "2026-10-15"
-    },
-    {
       "company": "doordash",
       "title": "Software Engineer Intern",
       "location": "Toronto, Canada",
@@ -705,6 +729,22 @@
       "url": "https://eaton.eightfold.ai/careers/job/687239542740",
       "source": "community",
       "posted": "2026-10-16"
+    },
+    {
+      "company": "eaton",
+      "title": "Software Development Intern",
+      "location": "Brossard, Canada",
+      "url": "https://eaton.eightfold.ai/careers/job/687240602537",
+      "source": "community",
+      "posted": "2026-12-02"
+    },
+    {
+      "company": "eaton",
+      "title": "Software Quality Assurance Intern",
+      "location": "Brossard, Canada",
+      "url": "https://eaton.eightfold.ai/careers/job/687240602232",
+      "source": "community",
+      "posted": "2026-12-02"
     },
     {
       "company": "electronic arts",
@@ -916,11 +956,11 @@
     },
     {
       "company": "l3harris technologies",
-      "title": "Software Engineering Co-op",
-      "location": "Waterdown, Canada",
-      "url": "https://careers.l3harris.com/en/job/waterdown/software-engineering-co-op-waterdown-can/4832/100667892672",
+      "title": "Embedded Software Engineering Intern",
+      "location": "Ottawa, Canada",
+      "url": "https://careers.l3harris.com/en/job/ottawa/embedded-software-engineering-intern/4832/95651243520",
       "source": "community",
-      "posted": "2026-10-29"
+      "posted": "2026-12-03"
     },
     {
       "company": "lockheed martin",
@@ -980,11 +1020,11 @@
     },
     {
       "company": "lyft",
-      "title": "Software Engineer Intern, Backend (Summer 2027 - Montreal)",
+      "title": "Software Engineer Intern, Backend",
       "location": "Montreal, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
-      "source": "greenhouse",
-      "posted": "2026-11-10T10:52:40-05:00"
+      "url": "https://app.careerpuck.com/job-board/lyft?notFound=8796054002",
+      "source": "community",
+      "posted": "2026-09-11"
     },
     {
       "company": "lyft",
@@ -1057,6 +1097,46 @@
       "url": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52",
       "source": "community",
       "posted": "2026-10-10"
+    },
+    {
+      "company": "manulife",
+      "title": "Summer Intern 2027 - Commercial Mortgage",
+      "location": "Montreal, Quebec",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Montreal-Quebec/Summer-Intern-2027---Commercial-Mortgage_JR26091962",
+      "source": "workday",
+      "posted": "Posted 30 Days Ago"
+    },
+    {
+      "company": "manulife",
+      "title": "Summer Intern 2027 - Standards Assurance and Risk Monitoring",
+      "location": "Toronto, Ontario",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Standards-Assurance-and-Risk-Monitoring_JR26071467",
+      "source": "workday",
+      "posted": "Posted 9 Days Ago"
+    },
+    {
+      "company": "manulife",
+      "title": "Summer Intern 2027 - Wealth Investment Office Intern",
+      "location": "Toronto, Ontario",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Wealth-Investment-Office-Intern_JR26110685",
+      "source": "workday",
+      "posted": "Posted 16 Days Ago"
+    },
+    {
+      "company": "manulife",
+      "title": "Summer Intern 2027 – General Account Investments Business Architecture",
+      "location": "Toronto, Ontario",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---General-Account-Investments-Business-Architecture_JR26110296",
+      "source": "workday",
+      "posted": "Posted 23 Days Ago"
+    },
+    {
+      "company": "manulife",
+      "title": "Winter Co-op 2027 – General Account Investments Business Architecture",
+      "location": "Toronto, Ontario",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Winter-Co-op-2027---General-Account-Investments-Business-Architecture_JR26110293",
+      "source": "workday",
+      "posted": "Posted 23 Days Ago"
     },
     {
       "company": "marvell",
@@ -1204,6 +1284,14 @@
     },
     {
       "company": "nvidia",
+      "title": "Deep Learning Software Engineer Intern",
+      "location": "Toronto, Canada, Canada",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+      "source": "community",
+      "posted": "2026-12-01"
+    },
+    {
+      "company": "nvidia",
       "title": "Developer Technology Intern",
       "location": "Canada",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
@@ -1212,11 +1300,27 @@
     },
     {
       "company": "nvidia",
+      "title": "Software Engineer Intern, AI Inference Systems",
+      "location": "Canada",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+      "source": "community",
+      "posted": "2026-12-02"
+    },
+    {
+      "company": "nvidia",
       "title": "Software Engineer Intern, Simulation Technology",
       "location": "Canada",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
       "source": "community",
       "posted": "2026-11-25"
+    },
+    {
+      "company": "nvidia",
+      "title": "Software Engineering Intern, AI Inference Systems",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.nvidia.com/careers/job/893398919683",
+      "source": "community",
+      "posted": "2026-12-02"
     },
     {
       "company": "opusclip",
@@ -1393,6 +1497,14 @@
       "url": "https://careers.qualcomm.com/careers/job/446721686396",
       "source": "community",
       "posted": "2026-10-22"
+    },
+    {
+      "company": "qualcomm",
+      "title": "AI/ML Research Intern, Autonomous Agents",
+      "location": "Markham, Canada",
+      "url": "https://careers.qualcomm.com/careers/job/446722470696",
+      "source": "community",
+      "posted": "2026-12-03"
     },
     {
       "company": "qualcomm",
@@ -1683,12 +1795,20 @@
       "posted": "2026-11-02"
     },
     {
-      "company": "ricoh",
-      "title": "Software Developer Co-op",
-      "location": "Kitchener, Canada",
-      "url": "https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8258",
+      "company": "rivian and volkswagen group technologies",
+      "title": "Data Engineering Intern, AI & Analytics",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
       "source": "community",
-      "posted": "2026-12-01"
+      "posted": "2026-12-03"
+    },
+    {
+      "company": "rivian and volkswagen group technologies",
+      "title": "Software Engineer Intern, Connected Systems",
+      "location": "Vancouver, Canada",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
+      "source": "community",
+      "posted": "2026-10-23"
     },
     {
       "company": "rivian and volkswagen group technologies",
@@ -1750,7 +1870,7 @@
       "company": "scotiabank",
       "title": "Global Analytic Financial Engineering (GAFE) Co-op, Global Banking and Markets",
       "location": "Toronto, Canada",
-      "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-PEY-12-months-ON/608151217",
+      "url": "https://go.vansh.nyc/1Ch",
       "source": "community",
       "posted": "2026-11-18"
     },
@@ -2110,17 +2230,9 @@
       "company": "tower research capital",
       "title": "Machine Learning Intern",
       "location": "Montreal, QC",
-      "url": "https://tower-research.com/open-positions/?gh_jid=7077280",
+      "url": "http://tower-research.com/open-positions/",
       "source": "community",
       "posted": "2026-10-15"
-    },
-    {
-      "company": "tower research capital",
-      "title": "Software Developer Intern",
-      "location": "Montreal, Canada",
-      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
-      "source": "community",
-      "posted": "2026-09-17"
     },
     {
       "company": "trc companies",
@@ -2179,20 +2291,20 @@
       "posted": "2026-11-17"
     },
     {
+      "company": "xsolla",
+      "title": "Junior Frontend Developer Intern, Custom Webshop Development",
+      "location": "Montreal, Canada",
+      "url": "https://jobs.lever.co/xsolla/a71646ad-6ac5-4103-b68c-3d399fc10b35",
+      "source": "community",
+      "posted": "2026-11-05"
+    },
+    {
       "company": "zurich insurance",
       "title": "Data Analytics & AI Intern",
       "location": "Toronto, Canada",
       "url": "https://www.careers.zurich.com/job/Toronto-Data-Analytics-&-AI-Intern-ON/1377641357/?ats=successfactors",
       "source": "community",
       "posted": "2026-11-16"
-    },
-    {
-      "company": "zynga",
-      "title": "Machine Learning Engineer Intern",
-      "location": "Toronto, Canada",
-      "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
-      "source": "community",
-      "posted": "2026-12-01"
     },
     {
       "company": "zynga",
