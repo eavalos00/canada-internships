@@ -105,23 +105,23 @@
   ],
   [
     "workday",
-    "cibc"
-  ],
-  [
-    "workday",
-    "sunlife"
-  ],
-  [
-    "workday",
-    "blackberry"
-  ],
-  [
-    "workday",
     "intel"
   ],
   [
     "workday",
     "amd"
+  ],
+  [
+    "workday",
+    "adobe"
+  ],
+  [
+    "workday",
+    "autodesk"
+  ],
+  [
+    "workday",
+    "mastercard"
   ],
   [
     "workday",
@@ -133,18 +133,10 @@
   ],
   [
     "workday",
-    "ciena"
-  ],
-  [
-    "workday",
-    "citi"
-  ],
-  [
-    "workday",
     "statestreet"
   ],
   [
     "workday",
-    "pwc"
+    "cadence"
   ]
 ]
