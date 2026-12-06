@@ -105,7 +105,11 @@
   ],
   [
     "workday",
-    "nvidia"
+    "blackberry"
+  ],
+  [
+    "workday",
+    "intel"
   ],
   [
     "workday",
@@ -113,6 +117,30 @@
   ],
   [
     "workday",
+    "autodesk"
+  ],
+  [
+    "workday",
+    "mastercard"
+  ],
+  [
+    "workday",
+    "thomsonreuters"
+  ],
+  [
+    "workday",
     "qualcomm"
+  ],
+  [
+    "workday",
+    "morganstanley"
+  ],
+  [
+    "workday",
+    "cadence"
+  ],
+  [
+    "workday",
+    "pwc"
   ]
 ]
