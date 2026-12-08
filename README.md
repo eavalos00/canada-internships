@@ -2,7 +2,7 @@
 
 Pulled automatically from public company job boards by [Campus Talent](https://campustalent.ca), plus Canadian roles from the community list [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) (MIT licence). Updated daily.
 
-**289 open roles** · last updated 2026-12-06 19:47 UTC
+**294 open roles** · last updated 2026-12-08 01:00 UTC
 
 | Company | Role | Location |
 |---|---|---|
@@ -46,6 +46,8 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | bibliocommons | [Junior Full-Stack Engineer Intern](https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72454) | Canada |
 | birdseye security solutions | [AI Systems Intern](https://birdseyeaccount.bamboohr.com/careers) | Mississauga, Canada |
 | birdseye security solutions | [Software Developer Intern](https://birdseyeaccount.bamboohr.com/careers/286) | Mississauga, Canada |
+| black diamond group | [Data Analyst Intern](https://go.vansh.nyc/1TI) | Calgary, Canada |
+| black diamond group | [Software Engineer Intern](https://go.vansh.nyc/1TN) | Calgary, Canada |
 | block | [Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)](http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) | Toronto, Ontario , Canada |
 | bmo | [BMO Capital Markets Summer 2028 Investment Banking Analyst Intern, Calgary](https://bmo.wd3.myworkdayjobs.com/External/job/Calgary-AB-CAN/BMO-Capital-Markets-Summer-2028-Investment-Banking-Analyst--Calgary_R260033067) | Calgary, AB, CAN |
 | bmo | [Commercial Banking Rotational Internship (Office of Chief Data & Analytics, Business Enablement and Strategic Initiatives), Summer 2027 - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Commercial-Banking-Rotational-Internship--Office-of-Chief-Data---Analytics--Business-Enablement-and-Strategic-Initiatives---Summer-2027---4-Months_R260032429-1) | Toronto, ON, CAN |
@@ -71,21 +73,22 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | celestica | [Engineering Data Analytics Intern](https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-Data-Analytics-ON/1460684533) | Toronto, Canada |
 | celestica | [Salesforce Developer 1 Intern](https://careers.celestica.com/job/Toronto-Student-Intern%2C-Salesforce-Developer-1-ON/1458172833) | Toronto, Canada |
 | celestica | [Student Intern, Analytics Centre of Excellence](https://careers.celestica.com/job/Toronto-Student-Intern%2C-Analytics-Centre-of-Excellence-ON/1456506333) | Toronto, Canada |
+| ciena | [AI/ML Layout Engineering Intern (Winter 2027)](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102) | Ottawa |
 | ciena | [Analog and Mixed-Signal Modelling Architect (Masters or PhD New Grad)](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Analog-and-Mixed-Signal-Modelling-Architect--Masters-or-PhD-New-Grad-_R031915) | Ottawa |
-| ciena | [Automation Engineer Intern, Global Technical Support](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186) | Ottawa, Canada |
+| ciena | [Automation Engineer - Global Technical Support Intern](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186) | Ottawa |
 | ciena | [Embedded Software Developer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) | Ottawa |
 | ciena | [Embedded Software Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1) | Ottawa |
-| ciena | [Hardware Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineer---New-Grad_R031914) | Ottawa |
+| ciena | [Hardware (PCBA) Design and Verification Intern (Winter 2027 - 4 Months)](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware--PCBA--Design-and-Verification-Intern--Winter-2027---4-Months-_R031787) | Ottawa |
+| ciena | [Hardware Engineering Co-op (Winter 2027)](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineering-Co-op--Winter-2027-_R032054) | Ottawa |
+| ciena | [Layout Design Co-op (Winter 2027)](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103) | Ottawa |
 | ciena | [Optical Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146) | Ottawa |
 | ciena | [Photonic Card Software Developer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379) | Ottawa |
 | ciena | [Routing/IP Software Engineer  - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006) | Ottawa |
 | ciena | [SVT/PV Engineer 1 - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SVT-PV-Engineer-1---New-Grad_R031622) | Ottawa |
-| ciena | [Software Developer Co-op](https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046) | Quebec, Canada, Canada |
 | ciena | [Solutions Engineering & Introduction - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118) | Ottawa |
+| ciena | [Stagiaire en développement logiciel - Software developer Intern/Co-op](https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046) | Quebec, Remote-Canada |
 | citco | [Software Engineer Intern](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964) | Toronto, ON, Canada |
 | clio | [Software Developer Co-op](https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577) | Toronto, Canada, Vancouver, Canada, Calgary, Canada |
-| cohere | [Machine Learning Intern/Co-op  (Winter 2027)](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) | Canada, Europe, United States, United Kingdom |
-| cohere | [Research Internship (Winter 2027)](https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785) | Canada, San Francisco, Europe, London, United States, United Kingdom, Toronto, Montreal |
 | colonist | [Product Developer Intern](https://jobs.ashbyhq.com/colonist/b9285b46-6972-4443-b34f-8d74631a0dbd) | Canada |
 | convverge | [Junior Developer Co-op](https://convverge.bamboohr.com/careers) | Calgary, Canada |
 | coveo | [Frontend Developer Intern](https://www.coveo.com/en/company/careers/open-positions?gh_jid=8827775002) | Montreal, Canada |
@@ -101,13 +104,12 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | eaton | [C++ Developer Intern, Research & Development Engineering](https://eaton.eightfold.ai/careers/job/687239542740) | Brossard, QC, Canada |
 | eaton | [Software Development Intern](https://eaton.eightfold.ai/careers/job/687240602537) | Brossard, Canada |
 | eaton | [Software Quality Assurance Intern](https://eaton.eightfold.ai/careers/job/687240602232) | Brossard, Canada |
-| electronic arts | [Analytics Intern](https://jobs.ea.com/en_US/careers/SearchJobs) | Vancouver, BC, Canada |
 | elk valley resources | [Mining and Geology Systems Co-op](https://jobs.lever.co/evr/5e2bb870-428b-4c25-9caa-2c96068428f0) | Calgary, Canada |
 | epic games | [Machine Learning Research Intern](https://www.epicgames.com/site/careers/jobs/6138140004?gh_jid=6138140004) | Montreal, Canada |
 | eq bank | [Software Engineer Intern](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) | Toronto, Canada |
 | euna solutions | [Associate AI-Enablement Developer Co-op](https://euna.bamboohr.com/careers/822) | Oakville, Canada |
 | fanduel | [Product Co-op](https://job-boards.greenhouse.io/embed/job_app?for=fanduel&token=8285180) | Toronto, ON, Canada |
-| flare | [Software Developer Intern](https://flare.bamboohr.com/careers/29) | Montreal, Canada |
+| flare | [Software Developer Intern](https://flare.bamboohr.com/careers) | Montreal, Canada |
 | foresters financial | [Software Engineer Co-op](https://foresters.wd3.myworkdayjobs.com/en-US/ForestersFinancialCareers/job/Toronto/Software-Engineer-Co-op-Student--4-months-contract-_R-2329) | Toronto, Canada |
 | gastronomous technologies | [Embedded Software Engineer Co-op](https://gastronomous-technologies-inc.breezy.hr/p/85ac5afe8db4-co-op-embedded-software-engineer) | Oakville, Canada |
 | gastronomous technologies | [Full Stack Developer Co-op](https://gastronomous-technologies-inc.breezy.hr/p/2986a6fb7975-co-op-full-stack-developer) | Oakville, Canada |
@@ -119,6 +121,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | google | [Student Researcher Intern](https://www.google.com/about/careers/applications/jobs/results/114416552819729094) | Waterloo, Canada, Toronto, Canada |
 | hammond power solutions | [Simulation Platform Developer Co-op](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5) | Guelph, Canada |
 | hammond power solutions | [Software Developer Co-op, AI](https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6) | Guelph, Canada |
+| hammond power solutions | [Software Developer Co-op, SharePoint & Automation](https://recruiting.ultipro.ca/ham5000hamm/jobboard/d886e470-2a21-498f-9532-54d7b09cb302/opportunitydetail?opportunityid=72642e13-2e86-469b-94dd-c3e226aaf057) | Guelph, Canada |
 | hitachi | [AI Intern, Supply Chain](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043) | Toronto, ON, Canada |
 | hitachi | [ITV Automation Specialist Intern](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/ITV-Automation-Specialist-Intern--Winter-2027--12months-_R0147187) | Toronto, ON |
 | horizon trading solutions | [Java Developer Intern](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101) | Montreal, Canada |
@@ -128,6 +131,9 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | kinaxis | [Full Stack Developer Intern, C#](https://careers-kinaxis.icims.com/jobs/35343/intern%2c-full-stack-developer-%28c%23%29/job) | Ottawa, Canada |
 | klick | [Associate Data Solutions Consultant Intern](https://jobs.smartrecruiters.com/Klick1/744000164669430) | Toronto, Canada |
 | kpmg | [AI Builder Co-op](https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us) | Montreal, Canada, Toronto, Canada, Calgary, Canada, Vancouver, Canada |
+| kpmg | [Cyber Security Intern](https://students-kpmgca.icims.com/jobs/40495/login) | Montreal, Canada, Brossard, Canada, Mount Royal, Canada, Saint-Laurent, Canada, Terrebonne, Canada |
+| kpmg | [Cyber Security Intern, Risk Services](https://students-kpmgca.icims.com/jobs/40397/login) | Montreal, Canada |
+| kpmg | [Cybersecurity Incident Response Intern](https://students-kpmgca.icims.com/jobs/40396/login) | Montreal, Canada, Quebec City, Canada |
 | krafton | [UI Programming Intern](https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002) | Montreal, Canada |
 | lockheed martin | [Software Development Co-op, Technical I](https://lockheedmartin.eightfold.ai/careers/job/996477136451) | Calgary, Canada |
 | lyft | [Business Systems Engineer Intern, Finance Technology (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) | Toronto, Canada |
@@ -142,13 +148,13 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | lyft | [Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)](https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002) | Toronto, Canada |
 | lyft | [Software Engineer Intern, Test Automation (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002) | Montreal, Canada |
 | lyft | [UX Research Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8797069002?gh_jid=8797069002) | Toronto, Canada |
-| mackenzie investments | [AI Program Intern](https://careersen-mackenzieinvestments.icims.com/jobs/6446/job?mobile=true&needsRedirect=false) | Toronto, Canada |
 | magna | [AI Vision & Machine Learning Co-op](https://magna.wd3.myworkdayjobs.com/magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) | Brampton, Canada |
 | magnet forensics | [Software Developer Co-op](https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52) | Waterloo, Canada, Ottawa, Canada |
-| manulife | [Summer Intern 2027 - Commercial Mortgage](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Montreal-Quebec/Summer-Intern-2027---Commercial-Mortgage_JR26091962) | Montreal, Quebec |
+| manulife | [Summer Intern 2027 - Business Intelligence Analyst](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126) | Waterloo, Ontario |
 | manulife | [Summer Intern 2027 - GDE Digital Strategy & Transformation](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---GDE-Digital-Strategy---Transformation_JR26080666) | Toronto, Ontario |
 | manulife | [Summer Intern 2027 - Media & Brand Marketing Coordinator](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Media---Brand-Marketing-Coordinator_JR26111470) | Toronto, Ontario |
 | manulife | [Summer Intern 2027 - Standards Assurance and Risk Monitoring](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Standards-Assurance-and-Risk-Monitoring_JR26071467) | Toronto, Ontario |
+| manulife | [Summer Intern 2027 - Wealth Investment Office Intern](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Wealth-Investment-Office-Intern_JR26110685) | Toronto, Ontario |
 | marvell | [Firmware Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Firmware-Engineer-Intern---Winter-2027_2604738) | Ottawa, Canada |
 | mawer investment management | [AI Engineer Student Intern](https://recruiting.ultipro.ca/MAW5000MAIM/JobBoard/3f78f9b9-d39a-d361-1db7-d1d2ab5df39b/OpportunityDetail?opportunityId=09d2702a-9b47-440c-be30-f0a46e32a199) | Calgary, Canada |
 | mawer investment management | [AI Orchestrator Student Intern](https://recruiting.ultipro.ca/MAW5000MAIM/JobBoard/3f78f9b9-d39a-d361-1db7-d1d2ab5df39b/OpportunityDetail?opportunityId=b4553d3e-9bfd-4102-b608-00c266607fd0) | Calgary, Canada |
@@ -183,7 +189,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | peripheral | [Software Engineer Intern, Infrastructure](https://jobs.dover.com/peripheral/4f4baf30-f659-4172-881e-4497b3808ad0) | Toronto, Canada |
 | peripheral | [Software Engineering Intern, Viewer](https://jobs.dover.com/peripheral/1ef74a94-ed4a-44b8-a08a-cc662066cf0c) | Toronto, Canada |
 | physical reasoning | [Software Engineering Intern](https://physicalreasoning.ai/join/software-engineering-intern/) | Toronto, Canada |
-| picton mahoney asset management | [Data Engineer Intern](https://pictonmahoney.bamboohr.com/careers/387) | Toronto, ON, Canada |
+| picton mahoney asset management | [Data Engineer Intern](https://pictonmahoney.bamboohr.com/careers) | Toronto, ON, Canada |
 | pinterest | [Machine Learning Intern 2027 (Toronto)](https://www.pinterestcareers.com/jobs/?gh_jid=8138080) | Toronto, ON, CA |
 | pinterest | [Software Engineer Intern](https://www.pinterestcareers.com/jobs/7252886/software-engineer-intern-winter-term-2026-toronto/) | Toronto, Canada |
 | pinterest | [Software Engineering Intern 2027 (Toronto)](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) | Toronto, ON, CA |
@@ -235,7 +241,6 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | rivian and volkswagen group technologies | [Software Engineering Intern, Vehicle Controls](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0/application) | Vancouver, Canada |
 | roblox | [Software Engineer Intern, Engine](https://go.vansh.nyc/1Cn) | Vancouver, Canada |
 | roblox | [[Summer 2027 Canada] Software Engineer Intern, Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | Vancouver, British Columbia, Canada |
-| rodan energy solutions inc. | [AI Solutions Specialist Co-op](https://rodanenergysolutionsinc.applytojob.com/apply/CrbmvnkugD/AI-Solutions-Specialist-Coop-Student-Winter-2027) | Mississauga, Canada |
 | ryan | [Software Engineer Intern](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1) | North York, Canada |
 | scotiabank | [Global Analytic Financial Engineering (GAFE) Co-op, Global Banking and Markets](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-PEY-12-months-ON/608151217) | Toronto, Canada |
 | semtech | [Digital IC Design Intern](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Digital-IC-Design-Engineering-Intern_REQ3620) | Ottawa, Canada |

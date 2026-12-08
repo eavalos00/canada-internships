@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06 19:47 UTC",
-  "count": 289,
+  "updated": "2026-12-08 01:00 UTC",
+  "count": 294,
   "jobs": [
     {
       "company": "abb",
@@ -323,6 +323,22 @@
       "posted": "2026-11-17"
     },
     {
+      "company": "black diamond group",
+      "title": "Data Analyst Intern",
+      "location": "Calgary, Canada",
+      "url": "https://go.vansh.nyc/1TI",
+      "source": "community",
+      "posted": "2026-12-05"
+    },
+    {
+      "company": "black diamond group",
+      "title": "Software Engineer Intern",
+      "location": "Calgary, Canada",
+      "url": "https://go.vansh.nyc/1TN",
+      "source": "community",
+      "posted": "2026-12-05"
+    },
+    {
       "company": "block",
       "title": "Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)",
       "location": "Toronto, Ontario , Canada",
@@ -524,6 +540,14 @@
     },
     {
       "company": "ciena",
+      "title": "AI/ML Layout Engineering Intern (Winter 2027)",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102",
+      "source": "workday",
+      "posted": "Posted 26 Days Ago"
+    },
+    {
+      "company": "ciena",
       "title": "Analog and Mixed-Signal Modelling Architect (Masters or PhD New Grad)",
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Analog-and-Mixed-Signal-Modelling-Architect--Masters-or-PhD-New-Grad-_R031915",
@@ -532,11 +556,11 @@
     },
     {
       "company": "ciena",
-      "title": "Automation Engineer Intern, Global Technical Support",
-      "location": "Ottawa, Canada",
+      "title": "Automation Engineer - Global Technical Support Intern",
+      "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186",
-      "source": "community",
-      "posted": "2026-11-27"
+      "source": "workday",
+      "posted": "Posted 10 Days Ago"
     },
     {
       "company": "ciena",
@@ -544,7 +568,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
       "source": "workday",
-      "posted": "Posted 12 Days Ago"
+      "posted": "Posted 13 Days Ago"
     },
     {
       "company": "ciena",
@@ -552,15 +576,31 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1",
       "source": "workday",
-      "posted": "Posted 20 Days Ago"
+      "posted": "Posted 21 Days Ago"
     },
     {
       "company": "ciena",
-      "title": "Hardware Engineer - New Grad",
+      "title": "Hardware (PCBA) Design and Verification Intern (Winter 2027 - 4 Months)",
       "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineer---New-Grad_R031914",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware--PCBA--Design-and-Verification-Intern--Winter-2027---4-Months-_R031787",
       "source": "workday",
-      "posted": "Posted 18 Days Ago"
+      "posted": "Posted 24 Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Hardware Engineering Co-op (Winter 2027)",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Hardware-Engineering-Co-op--Winter-2027-_R032054",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Layout Design Co-op (Winter 2027)",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Layout-Design-Co-op--Winter-2027-_R032103",
+      "source": "workday",
+      "posted": "Posted 26 Days Ago"
     },
     {
       "company": "ciena",
@@ -568,7 +608,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146",
       "source": "workday",
-      "posted": "Posted 13 Days Ago"
+      "posted": "Posted 14 Days Ago"
     },
     {
       "company": "ciena",
@@ -596,19 +636,19 @@
     },
     {
       "company": "ciena",
-      "title": "Software Developer Co-op",
-      "location": "Quebec, Canada, Canada",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
-      "source": "community",
-      "posted": "2026-11-03"
-    },
-    {
-      "company": "ciena",
       "title": "Solutions Engineering & Introduction - New Grad",
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118",
       "source": "workday",
-      "posted": "Posted 12 Days Ago"
+      "posted": "Posted 13 Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Stagiaire en développement logiciel - Software developer Intern/Co-op",
+      "location": "Quebec, Remote-Canada",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
     },
     {
       "company": "citco",
@@ -625,22 +665,6 @@
       "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577",
       "source": "community",
       "posted": "2026-11-03"
-    },
-    {
-      "company": "cohere",
-      "title": "Machine Learning Intern/Co-op  (Winter 2027)",
-      "location": "Canada, Europe, United States, United Kingdom",
-      "url": "https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b",
-      "source": "ashby",
-      "posted": "2026-05-13T17:16:14.014+00:00"
-    },
-    {
-      "company": "cohere",
-      "title": "Research Internship (Winter 2027)",
-      "location": "Canada, San Francisco, Europe, London, United States, United Kingdom, Toronto, Montreal",
-      "url": "https://jobs.ashbyhq.com/cohere/73bd3e2b-6597-4124-b64b-1e5dbc32e785",
-      "source": "ashby",
-      "posted": "2026-05-01T20:26:46.572+00:00"
     },
     {
       "company": "colonist",
@@ -763,14 +787,6 @@
       "posted": "2026-12-02"
     },
     {
-      "company": "electronic arts",
-      "title": "Analytics Intern",
-      "location": "Vancouver, BC, Canada",
-      "url": "https://jobs.ea.com/en_US/careers/SearchJobs",
-      "source": "community",
-      "posted": "2026-10-16"
-    },
-    {
       "company": "elk valley resources",
       "title": "Mining and Geology Systems Co-op",
       "location": "Calgary, Canada",
@@ -814,7 +830,7 @@
       "company": "flare",
       "title": "Software Developer Intern",
       "location": "Montreal, Canada",
-      "url": "https://flare.bamboohr.com/careers/29",
+      "url": "https://flare.bamboohr.com/careers",
       "source": "community",
       "posted": "2026-11-20"
     },
@@ -907,6 +923,14 @@
       "posted": "2026-12-04"
     },
     {
+      "company": "hammond power solutions",
+      "title": "Software Developer Co-op, SharePoint & Automation",
+      "location": "Guelph, Canada",
+      "url": "https://recruiting.ultipro.ca/ham5000hamm/jobboard/d886e470-2a21-498f-9532-54d7b09cb302/opportunitydetail?opportunityid=72642e13-2e86-469b-94dd-c3e226aaf057",
+      "source": "community",
+      "posted": "2026-12-05"
+    },
+    {
       "company": "hitachi",
       "title": "AI Intern, Supply Chain",
       "location": "Toronto, ON, Canada",
@@ -977,6 +1001,30 @@
       "url": "https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us",
       "source": "community",
       "posted": "2026-11-30"
+    },
+    {
+      "company": "kpmg",
+      "title": "Cyber Security Intern",
+      "location": "Montreal, Canada, Brossard, Canada, Mount Royal, Canada, Saint-Laurent, Canada, Terrebonne, Canada",
+      "url": "https://students-kpmgca.icims.com/jobs/40495/login",
+      "source": "community",
+      "posted": "2026-12-07"
+    },
+    {
+      "company": "kpmg",
+      "title": "Cyber Security Intern, Risk Services",
+      "location": "Montreal, Canada",
+      "url": "https://students-kpmgca.icims.com/jobs/40397/login",
+      "source": "community",
+      "posted": "2026-12-07"
+    },
+    {
+      "company": "kpmg",
+      "title": "Cybersecurity Incident Response Intern",
+      "location": "Montreal, Canada, Quebec City, Canada",
+      "url": "https://students-kpmgca.icims.com/jobs/40396/login",
+      "source": "community",
+      "posted": "2026-12-07"
     },
     {
       "company": "krafton",
@@ -1091,14 +1139,6 @@
       "posted": "2026-11-10T10:52:40-05:00"
     },
     {
-      "company": "mackenzie investments",
-      "title": "AI Program Intern",
-      "location": "Toronto, Canada",
-      "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6446/job?mobile=true&needsRedirect=false",
-      "source": "community",
-      "posted": "2026-11-20"
-    },
-    {
       "company": "magna",
       "title": "AI Vision & Machine Learning Co-op",
       "location": "Brampton, Canada",
@@ -1116,11 +1156,11 @@
     },
     {
       "company": "manulife",
-      "title": "Summer Intern 2027 - Commercial Mortgage",
-      "location": "Montreal, Quebec",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Montreal-Quebec/Summer-Intern-2027---Commercial-Mortgage_JR26091962",
+      "title": "Summer Intern 2027 - Business Intelligence Analyst",
+      "location": "Waterloo, Ontario",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126",
       "source": "workday",
-      "posted": "Posted 30+ Days Ago"
+      "posted": "Posted Today"
     },
     {
       "company": "manulife",
@@ -1128,7 +1168,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---GDE-Digital-Strategy---Transformation_JR26080666",
       "source": "workday",
-      "posted": "Posted Yesterday"
+      "posted": "Posted 4 Days Ago"
     },
     {
       "company": "manulife",
@@ -1136,7 +1176,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Media---Brand-Marketing-Coordinator_JR26111470",
       "source": "workday",
-      "posted": "Posted Yesterday"
+      "posted": "Posted 4 Days Ago"
     },
     {
       "company": "manulife",
@@ -1144,7 +1184,15 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Standards-Assurance-and-Risk-Monitoring_JR26071467",
       "source": "workday",
-      "posted": "Posted 10 Days Ago"
+      "posted": "Posted 13 Days Ago"
+    },
+    {
+      "company": "manulife",
+      "title": "Summer Intern 2027 - Wealth Investment Office Intern",
+      "location": "Toronto, Ontario",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Wealth-Investment-Office-Intern_JR26110685",
+      "source": "workday",
+      "posted": "Posted 20 Days Ago"
     },
     {
       "company": "marvell",
@@ -1422,7 +1470,7 @@
       "company": "picton mahoney asset management",
       "title": "Data Engineer Intern",
       "location": "Toronto, ON, Canada",
-      "url": "https://pictonmahoney.bamboohr.com/careers/387",
+      "url": "https://pictonmahoney.bamboohr.com/careers",
       "source": "community",
       "posted": "2026-10-20"
     },
@@ -1833,14 +1881,6 @@
       "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
       "source": "greenhouse",
       "posted": "2026-12-01T02:33:36-05:00"
-    },
-    {
-      "company": "rodan energy solutions inc.",
-      "title": "AI Solutions Specialist Co-op",
-      "location": "Mississauga, Canada",
-      "url": "https://rodanenergysolutionsinc.applytojob.com/apply/CrbmvnkugD/AI-Solutions-Specialist-Coop-Student-Winter-2027",
-      "source": "community",
-      "posted": "2026-11-05"
     },
     {
       "company": "ryan",
