@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08 22:55 UTC",
-  "count": 294,
+  "updated": "2026-12-10 01:59 UTC",
+  "count": 296,
   "jobs": [
     {
       "company": "abb",
@@ -105,6 +105,14 @@
       "url": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
       "source": "community",
       "posted": "2026-09-11"
+    },
+    {
+      "company": "amazon",
+      "title": "Robotics Software Development Engineer Intern",
+      "location": "Toronto, Canada",
+      "url": "https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+      "source": "community",
+      "posted": "2026-12-09"
     },
     {
       "company": "amazon",
@@ -747,6 +755,22 @@
       "posted": "2026-11-10"
     },
     {
+      "company": "dfx5",
+      "title": "AI Engineer Intern",
+      "location": "Toronto, Canada",
+      "url": "https://dfx5hq.bamboohr.com/careers/67",
+      "source": "community",
+      "posted": "2026-12-10"
+    },
+    {
+      "company": "dfx5",
+      "title": "AWS Developer Intern",
+      "location": "Toronto, Canada",
+      "url": "https://dfx5hq.bamboohr.com/careers/69",
+      "source": "community",
+      "posted": "2026-12-10"
+    },
+    {
       "company": "doordash",
       "title": "Software Engineer Intern",
       "location": "Toronto, Canada",
@@ -867,6 +891,14 @@
       "posted": "2026-11-10"
     },
     {
+      "company": "generac",
+      "title": "Software Engineer Co-op",
+      "location": "Toronto, Canada",
+      "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Software-Engineer-co-op_JR19063",
+      "source": "community",
+      "posted": "2026-12-08"
+    },
+    {
       "company": "geospectrum technologies",
       "title": "Software Developer Co-op",
       "location": "Dartmouth, NS, Canada",
@@ -915,6 +947,14 @@
       "posted": "2026-09-14"
     },
     {
+      "company": "halyard",
+      "title": "AI Operator Co-op",
+      "location": "Toronto, Canada",
+      "url": "https://halyard.bamboohr.com/careers/171",
+      "source": "community",
+      "posted": "2026-12-09"
+    },
+    {
       "company": "hammond power solutions",
       "title": "Simulation Platform Developer Co-op",
       "location": "Guelph, Canada",
@@ -961,14 +1001,6 @@
       "url": "https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101",
       "source": "community",
       "posted": "2026-11-19"
-    },
-    {
-      "company": "intel",
-      "title": "Compiler Engineering Graduate Intern",
-      "location": "Canada, Toronto",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
     },
     {
       "company": "john deere",
@@ -1140,11 +1172,11 @@
     },
     {
       "company": "lyft",
-      "title": "Software Engineer Intern, Test Automation (Summer 2027)",
+      "title": "Software Engineer Intern, Test Automation",
       "location": "Montreal, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8767534002?gh_jid=8767534002",
-      "source": "greenhouse",
-      "posted": "2026-11-10T10:52:40-05:00"
+      "url": "https://app.careerpuck.com/job-board/lyft?notFound=8767534002",
+      "source": "community",
+      "posted": "2026-10-19"
     },
     {
       "company": "lyft",
@@ -1172,19 +1204,11 @@
     },
     {
       "company": "manulife",
-      "title": "Summer Intern 2027 - Business Intelligence Analyst",
-      "location": "Waterloo, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126",
-      "source": "workday",
-      "posted": "Posted Today"
-    },
-    {
-      "company": "manulife",
       "title": "Summer Intern 2027 - GDE Digital Strategy & Transformation",
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---GDE-Digital-Strategy---Transformation_JR26080666",
       "source": "workday",
-      "posted": "Posted 4 Days Ago"
+      "posted": "Posted 6 Days Ago"
     },
     {
       "company": "manulife",
@@ -1192,7 +1216,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Media---Brand-Marketing-Coordinator_JR26111470",
       "source": "workday",
-      "posted": "Posted 4 Days Ago"
+      "posted": "Posted 6 Days Ago"
     },
     {
       "company": "manulife",
@@ -1200,15 +1224,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Standards-Assurance-and-Risk-Monitoring_JR26071467",
       "source": "workday",
-      "posted": "Posted 13 Days Ago"
-    },
-    {
-      "company": "manulife",
-      "title": "Summer Intern 2027 - Wealth Investment Office Intern",
-      "location": "Toronto, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Wealth-Investment-Office-Intern_JR26110685",
-      "source": "workday",
-      "posted": "Posted 20 Days Ago"
+      "posted": "Posted 15 Days Ago"
     },
     {
       "company": "marvell",
@@ -1323,6 +1339,14 @@
       "posted": "2026-11-20"
     },
     {
+      "company": "motorola solutions",
+      "title": "Software Engineer Co-op",
+      "location": "Gatineau, Canada",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Gatineau-Canada/Software-Engineer-Co-op_R71169",
+      "source": "community",
+      "posted": "2026-12-09"
+    },
+    {
       "company": "nelnet",
       "title": "Platform Engineer Intern",
       "location": "Mississauga, Canada",
@@ -1337,14 +1361,6 @@
       "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41311",
       "source": "community",
       "posted": "2026-10-15"
-    },
-    {
-      "company": "nuclear promise x",
-      "title": "Software Developer Intern",
-      "location": "Canada",
-      "url": "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634",
-      "source": "community",
-      "posted": "2026-09-17"
     },
     {
       "company": "nvidia",
@@ -2270,7 +2286,7 @@
       "company": "tower research capital",
       "title": "Software Developer Intern",
       "location": "Montreal, Canada",
-      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
+      "url": "http://tower-research.com/open-positions/",
       "source": "community",
       "posted": "2026-09-17"
     },
