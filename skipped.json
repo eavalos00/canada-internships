@@ -97,15 +97,7 @@
   ],
   [
     "workday",
-    "cibc"
-  ],
-  [
-    "workday",
-    "manulife"
-  ],
-  [
-    "workday",
-    "blackberry"
+    "sunlife"
   ],
   [
     "workday",
@@ -113,11 +105,19 @@
   ],
   [
     "workday",
-    "mastercard"
+    "autodesk"
   ],
   [
     "workday",
     "qualcomm"
+  ],
+  [
+    "workday",
+    "morganstanley"
+  ],
+  [
+    "workday",
+    "citi"
   ],
   [
     "workday",
