@@ -97,11 +97,27 @@
   ],
   [
     "workday",
+    "bmo"
+  ],
+  [
+    "workday",
+    "manulife"
+  ],
+  [
+    "workday",
     "sunlife"
   ],
   [
     "workday",
+    "intel"
+  ],
+  [
+    "workday",
     "amd"
+  ],
+  [
+    "workday",
+    "adobe"
   ],
   [
     "workday",
@@ -113,11 +129,7 @@
   ],
   [
     "workday",
-    "morganstanley"
-  ],
-  [
-    "workday",
-    "citi"
+    "ciena"
   ],
   [
     "workday",
