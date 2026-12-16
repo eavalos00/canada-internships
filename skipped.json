@@ -101,6 +101,10 @@
   ],
   [
     "workday",
+    "bmo"
+  ],
+  [
+    "workday",
     "cibc"
   ],
   [
@@ -109,19 +113,7 @@
   ],
   [
     "workday",
-    "sunlife"
-  ],
-  [
-    "workday",
     "blackberry"
-  ],
-  [
-    "workday",
-    "nvidia"
-  ],
-  [
-    "workday",
-    "intel"
   ],
   [
     "workday",
@@ -129,38 +121,6 @@
   ],
   [
     "workday",
-    "adobe"
-  ],
-  [
-    "workday",
-    "mastercard"
-  ],
-  [
-    "workday",
-    "thomsonreuters"
-  ],
-  [
-    "workday",
     "qualcomm"
-  ],
-  [
-    "workday",
-    "ciena"
-  ],
-  [
-    "workday",
-    "morganstanley"
-  ],
-  [
-    "workday",
-    "citi"
-  ],
-  [
-    "workday",
-    "statestreet"
-  ],
-  [
-    "workday",
-    "cadence"
   ]
 ]

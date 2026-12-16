@@ -2,12 +2,13 @@
 
 Pulled automatically from public company job boards by [Campus Talent](https://campustalent.ca), plus Canadian roles from the community list [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) (MIT licence). Updated daily.
 
-**318 open roles** · last updated 2026-12-15 09:10 UTC
+**312 open roles** · last updated 2026-12-16 05:30 UTC
 
 | Company | Role | Location |
 |---|---|---|
 | abb | [Software Intern](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791) | Dorval, Canada |
 | acceldata | [Software Engineering Co-op](https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4) | Kitchener, Canada |
+| acumatica | [Developer Intern](https://jobs.smartrecruiters.com/Acumatica/744000167242234) | Montreal, Canada |
 | aem | [QA Tester Intern, Datalogger Products](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4639800) | Victoria, Canada |
 | aerospace corporation | [AI Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/127878) | Kanata, Canada |
 | aerospace corporation | [Intern Bachelors Embedded Eng](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/127880) | Kanata, Canada |
@@ -90,6 +91,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | ciena | [Photonic Card Software Developer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379) | Ottawa |
 | ciena | [Routing/IP Software Engineer  - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006) | Ottawa |
 | ciena | [SVT/PV Engineer 1 - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SVT-PV-Engineer-1---New-Grad_R031622) | Ottawa |
+| ciena | [Services Academy Intern](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302) | Ottawa |
 | ciena | [Software Developer Co-op](https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046) | Quebec, Canada, Canada |
 | ciena | [Solutions Engineering & Introduction - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118) | Ottawa |
 | citco | [Software Engineer Intern](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964) | Toronto, ON, Canada |
@@ -112,7 +114,6 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | eaton | [C++ Developer Intern, Research & Development Engineering](https://eaton.eightfold.ai/careers/job/687239542740) | Brossard, QC, Canada |
 | eaton | [Software Development Intern](https://eaton.eightfold.ai/careers/job/687240602537) | Brossard, Canada |
 | eaton | [Software Quality Assurance Intern](https://eaton.eightfold.ai/careers/job/687240602232) | Brossard, Canada |
-| elk valley resources | [Mining and Geology Systems Co-op](https://jobs.lever.co/evr/5e2bb870-428b-4c25-9caa-2c96068428f0) | Calgary, Canada |
 | epic games | [Machine Learning Research Intern](https://www.epicgames.com/site/careers/jobs/6138140004?gh_jid=6138140004) | Montreal, Canada |
 | eq bank | [Software Engineer Intern](https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3) | Toronto, Canada |
 | euna solutions | [Associate AI-Enablement Developer Co-op](https://euna.bamboohr.com/careers) | Oakville, Canada |
@@ -185,6 +186,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | nelnet | [Platform Engineer Intern](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/CAN---MISSISSAUGA/Platform-Engineer-Intern--8-month-term-_R23266) | Mississauga, Canada |
 | nvidia | [Deep Learning Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | Toronto, Canada, Canada |
 | nvidia | [Developer Technology Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178) | Canada |
+| nvidia | [Industrial Automation and Simulation Intern, Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Canada |
 | nvidia | [Software Engineer Intern, AI Inference Systems](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | Canada |
 | nvidia | [Software Engineer Intern, Simulation Technology](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) | Canada |
 | nvidia | [Software Engineering Intern, AI Inference Systems](https://jobs.nvidia.com/careers/job/893398919683) | Toronto, Canada |
@@ -204,16 +206,6 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | pinterest | [Software Engineer Intern](https://www.pinterestcareers.com/jobs/7252886/software-engineer-intern-winter-term-2026-toronto/) | Toronto, Canada |
 | pinterest | [Software Engineering Intern 2027 (Toronto)](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) | Toronto, ON, CA |
 | proofpoint | [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) | Toronto, Canada |
-| pwc | [Expression of Interest: January 2028 - Assurance CPA - Co-op](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/January-2028---Assurance-CPA---Co-op_777910WD) | Canada - Flexible Location |
-| pwc | [Expression of Interest: January 2028 - Deals - Co-op](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/January-2028---Deals---Co-op_777946WD) | Canada - Flexible Location |
-| pwc | [Expression of Interest: January 2028 - Risk Services - Co-op](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/January-2028---Risk-Services---Co-op_777940WD-2) | Canada - Flexible Location |
-| pwc | [Expression of Interest: January 2028 - Tax - Co-op](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/January-2028---Tax---Co-op_777934WD) | Canada - Flexible Location |
-| pwc | [Expression of Interest: May 2028 - Assurance CPA - Summer Internship](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/May-2028---Assurance-CPA---Summer-Internship_777911WD) | Canada - Flexible Location |
-| pwc | [Expression of Interest: May 2028 - Consulting - Summer Intern](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/May-2028---Consulting---Summer-Intern_777950WD) | Canada - Flexible Location, Québec City, Calgary, Edmonton, Vancouver, Montreal, Ottawa |
-| pwc | [Expression of Interest: September 2028 - Assurance CPA -  Co-op](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/September-2028---Assurance-CPA---Co-op_777913WD) | Canada - Flexible Location |
-| pwc | [Expression of Interest: September 2028 - Deals - Co-op](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/September-2028---Deals---Co-op_777947WD) | Canada - Flexible Location |
-| pwc | [Expression of Interest: September 2028 - Risk Services - Co-op](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/September-2028---Risk-Services---Co-op_777942WD) | Canada - Flexible Location |
-| pwc | [Expression of Interest: September 2028 - Tax - Co-op](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/September-2028---Tax---Co-op_777936WD) | Canada - Flexible Location |
 | q-block computing | [Embedded Systems Developer Intern](https://q-block-computing.breezy.hr/p/6d13d3d6cc7e-embedded-systems-developer-intern) | Ottawa, Canada |
 | qualcomm | [AI Software Engineering Co-op](https://careers.qualcomm.com/careers/job/446721862429) | Toronto, Canada |
 | qualcomm | [AI Software Systems Co-op](https://careers.qualcomm.com/careers/job/446721862430) | Toronto, Canada |
@@ -261,12 +253,14 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | rivian and volkswagen group technologies | [Software Engineering Intern, Embedded Platforms](https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1) | Vancouver, Canada |
 | rivian and volkswagen group technologies | [Software Engineering Intern, Vehicle Controls](https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0/application) | Vancouver, Canada |
 | roblox | [Software Engineer Intern, Engine](https://go.vansh.nyc/1Cn) | Vancouver, Canada |
+| roblox | [[2027] Software Engineer, Rendering - Early Career](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | Vancouver, British Columbia, Canada |
 | roblox | [[Summer 2027 Canada] Software Engineer Intern, Engine](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) | Vancouver, British Columbia, Canada |
 | rockwell automation | [Robotics Research Co-op, Physical AI](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110) | Waterloo, Canada |
 | ryan | [Software Engineer Intern](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1) | North York, Canada |
 | schneider electric | [Security Analyst Intern](https://careers.se.com/jobs/152107?lang=en-us) | Victoria, Canada |
 | scotiabank | [Analyst Co-op, GWO](https://jobs.scotiabank.com/job/Toronto-Velocity-GWO-Analyst-InternshipCo-op-(12-Month)-Fall-2027-ON/608919017/?ats=successfactors) | Toronto, Canada |
 | scotiabank | [Data Analytics Co-op, Wealth Management](https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217) | Toronto, Canada |
+| scotiabank | [Full Stack Developer Co-op, GBM Trade Floor Technology Consultant](https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors) | Toronto, Canada |
 | scotiabank | [Global Analytic Financial Engineering (GAFE) Co-op, Global Banking and Markets](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-PEY-12-months-ON/608151217) | Toronto, Canada |
 | scotiabank | [Global Banking and Markets Co-op, Global Analytic Financial Engineering (GAFE)](https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors) | Toronto, Canada |
 | semtech | [Digital IC Design Intern](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/CAN---Ottawa-ON/Digital-IC-Design-Engineering-Intern_REQ3620) | Ottawa, Canada |

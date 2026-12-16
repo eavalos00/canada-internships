@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15 09:10 UTC",
-  "count": 318,
+  "updated": "2026-12-16 05:30 UTC",
+  "count": 312,
   "jobs": [
     {
       "company": "abb",
@@ -17,6 +17,14 @@
       "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
       "source": "community",
       "posted": "2026-12-03"
+    },
+    {
+      "company": "acumatica",
+      "title": "Developer Intern",
+      "location": "Montreal, Canada",
+      "url": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
+      "source": "community",
+      "posted": "2026-12-15"
     },
     {
       "company": "aem",
@@ -360,7 +368,7 @@
       "location": "Toronto, Ontario , Canada",
       "url": "http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008",
       "source": "greenhouse",
-      "posted": "2026-11-18T20:23:09-05:00"
+      "posted": "2026-12-15T12:07:02-05:00"
     },
     {
       "company": "bmo",
@@ -632,7 +640,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
       "source": "workday",
-      "posted": "Posted 18 Days Ago"
+      "posted": "Posted 21 Days Ago"
     },
     {
       "company": "ciena",
@@ -640,7 +648,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1",
       "source": "workday",
-      "posted": "Posted 26 Days Ago"
+      "posted": "Posted 29 Days Ago"
     },
     {
       "company": "ciena",
@@ -648,7 +656,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146",
       "source": "workday",
-      "posted": "Posted 19 Days Ago"
+      "posted": "Posted 22 Days Ago"
     },
     {
       "company": "ciena",
@@ -656,7 +664,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
       "source": "workday",
-      "posted": "Posted 2 Days Ago"
+      "posted": "Posted 5 Days Ago"
     },
     {
       "company": "ciena",
@@ -676,6 +684,14 @@
     },
     {
       "company": "ciena",
+      "title": "Services Academy Intern",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302",
+      "source": "workday",
+      "posted": "Posted Today"
+    },
+    {
+      "company": "ciena",
       "title": "Software Developer Co-op",
       "location": "Quebec, Canada, Canada",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
@@ -688,7 +704,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118",
       "source": "workday",
-      "posted": "Posted 18 Days Ago"
+      "posted": "Posted 21 Days Ago"
     },
     {
       "company": "citco",
@@ -849,14 +865,6 @@
       "url": "https://eaton.eightfold.ai/careers/job/687240602232",
       "source": "community",
       "posted": "2026-12-02"
-    },
-    {
-      "company": "elk valley resources",
-      "title": "Mining and Geology Systems Co-op",
-      "location": "Calgary, Canada",
-      "url": "https://jobs.lever.co/evr/5e2bb870-428b-4c25-9caa-2c96068428f0",
-      "source": "community",
-      "posted": "2026-11-17"
     },
     {
       "company": "epic games",
@@ -1436,6 +1444,14 @@
     },
     {
       "company": "nvidia",
+      "title": "Industrial Automation and Simulation Intern, Omniverse Product Management",
+      "location": "Canada",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977",
+      "source": "community",
+      "posted": "2026-12-15"
+    },
+    {
+      "company": "nvidia",
       "title": "Software Engineer Intern, AI Inference Systems",
       "location": "Canada",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
@@ -1585,86 +1601,6 @@
       "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131",
       "source": "community",
       "posted": "2026-12-10"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: January 2028 - Assurance CPA - Co-op",
-      "location": "Canada - Flexible Location",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/January-2028---Assurance-CPA---Co-op_777910WD",
-      "source": "workday",
-      "posted": "Posted Yesterday"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: January 2028 - Deals - Co-op",
-      "location": "Canada - Flexible Location",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/January-2028---Deals---Co-op_777946WD",
-      "source": "workday",
-      "posted": "Posted Yesterday"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: January 2028 - Risk Services - Co-op",
-      "location": "Canada - Flexible Location",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/January-2028---Risk-Services---Co-op_777940WD-2",
-      "source": "workday",
-      "posted": "Posted Yesterday"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: January 2028 - Tax - Co-op",
-      "location": "Canada - Flexible Location",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/January-2028---Tax---Co-op_777934WD",
-      "source": "workday",
-      "posted": "Posted Yesterday"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: May 2028 - Assurance CPA - Summer Internship",
-      "location": "Canada - Flexible Location",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/May-2028---Assurance-CPA---Summer-Internship_777911WD",
-      "source": "workday",
-      "posted": "Posted Yesterday"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: May 2028 - Consulting - Summer Intern",
-      "location": "Canada - Flexible Location, Québec City, Calgary, Edmonton, Vancouver, Montreal, Ottawa",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/May-2028---Consulting---Summer-Intern_777950WD",
-      "source": "workday",
-      "posted": "Posted Yesterday"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: September 2028 - Assurance CPA -  Co-op",
-      "location": "Canada - Flexible Location",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/September-2028---Assurance-CPA---Co-op_777913WD",
-      "source": "workday",
-      "posted": "Posted Yesterday"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: September 2028 - Deals - Co-op",
-      "location": "Canada - Flexible Location",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/September-2028---Deals---Co-op_777947WD",
-      "source": "workday",
-      "posted": "Posted Yesterday"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: September 2028 - Risk Services - Co-op",
-      "location": "Canada - Flexible Location",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/September-2028---Risk-Services---Co-op_777942WD",
-      "source": "workday",
-      "posted": "Posted Yesterday"
-    },
-    {
-      "company": "pwc",
-      "title": "Expression of Interest: September 2028 - Tax - Co-op",
-      "location": "Canada - Flexible Location",
-      "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Canada---Flexible-Location/September-2028---Tax---Co-op_777936WD",
-      "source": "workday",
-      "posted": "Posted Yesterday"
     },
     {
       "company": "q-block computing",
@@ -2044,6 +1980,14 @@
     },
     {
       "company": "roblox",
+      "title": "[2027] Software Engineer, Rendering - Early Career",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://careers.roblox.com/jobs/8435829?gh_jid=8435829",
+      "source": "greenhouse",
+      "posted": "2026-12-15T18:19:46-05:00"
+    },
+    {
+      "company": "roblox",
       "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
       "location": "Vancouver, British Columbia, Canada",
       "url": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
@@ -2089,6 +2033,14 @@
       "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217",
       "source": "community",
       "posted": "2026-12-14"
+    },
+    {
+      "company": "scotiabank",
+      "title": "Full Stack Developer Co-op, GBM Trade Floor Technology Consultant",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-15"
     },
     {
       "company": "scotiabank",
@@ -2248,7 +2200,7 @@
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8194287",
       "source": "greenhouse",
-      "posted": "2026-11-19T12:10:05-05:00"
+      "posted": "2026-12-15T17:30:22-05:00"
     },
     {
       "company": "stripe",
@@ -2256,7 +2208,7 @@
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8333122",
       "source": "greenhouse",
-      "posted": "2026-12-15T02:23:25-05:00"
+      "posted": "2026-12-15T17:30:29-05:00"
     },
     {
       "company": "stripe",
@@ -2264,7 +2216,7 @@
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8194285",
       "source": "greenhouse",
-      "posted": "2026-11-19T12:10:05-05:00"
+      "posted": "2026-12-15T17:30:22-05:00"
     },
     {
       "company": "stripe",
@@ -2272,7 +2224,7 @@
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8328664",
       "source": "greenhouse",
-      "posted": "2026-12-15T02:26:17-05:00"
+      "posted": "2026-12-15T17:30:29-05:00"
     },
     {
       "company": "stripe",
@@ -2280,7 +2232,7 @@
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8332683",
       "source": "greenhouse",
-      "posted": "2026-11-19T12:10:20-05:00"
+      "posted": "2026-12-15T17:30:29-05:00"
     },
     {
       "company": "stripe",
@@ -2288,7 +2240,7 @@
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8212517",
       "source": "greenhouse",
-      "posted": "2026-11-19T12:10:01-05:00"
+      "posted": "2026-12-15T17:30:18-05:00"
     },
     {
       "company": "stripe",
@@ -2296,7 +2248,7 @@
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8130805",
       "source": "greenhouse",
-      "posted": "2026-11-19T12:09:59-05:00"
+      "posted": "2026-12-15T17:30:16-05:00"
     },
     {
       "company": "stripe",
@@ -2304,7 +2256,7 @@
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8157838",
       "source": "greenhouse",
-      "posted": "2026-11-19T12:10:01-05:00"
+      "posted": "2026-12-15T17:30:18-05:00"
     },
     {
       "company": "survalent",
