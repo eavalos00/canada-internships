@@ -117,10 +117,46 @@
   ],
   [
     "workday",
+    "nvidia"
+  ],
+  [
+    "workday",
+    "intel"
+  ],
+  [
+    "workday",
     "amd"
   ],
   [
     "workday",
+    "adobe"
+  ],
+  [
+    "workday",
+    "autodesk"
+  ],
+  [
+    "workday",
+    "mastercard"
+  ],
+  [
+    "workday",
+    "thomsonreuters"
+  ],
+  [
+    "workday",
     "qualcomm"
+  ],
+  [
+    "workday",
+    "ciena"
+  ],
+  [
+    "workday",
+    "statestreet"
+  ],
+  [
+    "workday",
+    "cadence"
   ]
 ]

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16 05:30 UTC",
-  "count": 312,
+  "updated": "2026-12-16 20:47 UTC",
+  "count": 314,
   "jobs": [
     {
       "company": "abb",
@@ -216,7 +216,7 @@
       "location": "Vancouver, BC",
       "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
       "source": "greenhouse",
-      "posted": "2026-12-10T17:35:19-05:00"
+      "posted": "2026-12-16T14:11:04-05:00"
     },
     {
       "company": "astera labs",
@@ -891,14 +891,6 @@
       "posted": "2026-11-19"
     },
     {
-      "company": "fanduel",
-      "title": "Product Co-op",
-      "location": "Toronto, ON, Canada",
-      "url": "https://job-boards.greenhouse.io/embed/job_app?for=fanduel&token=8285180",
-      "source": "community",
-      "posted": "2026-10-19"
-    },
-    {
       "company": "flare",
       "title": "Software Developer Intern",
       "location": "Montreal, Canada",
@@ -1076,6 +1068,14 @@
     },
     {
       "company": "klick",
+      "title": "Associate Analyst Intern",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.smartrecruiters.com/Klick1/744000164670459",
+      "source": "community",
+      "posted": "2026-12-02"
+    },
+    {
+      "company": "klick",
       "title": "Associate Data Solutions Consultant Intern",
       "location": "Toronto, Canada",
       "url": "https://jobs.smartrecruiters.com/Klick1/744000164669430",
@@ -1249,14 +1249,6 @@
       "url": "https://magna.wd3.myworkdayjobs.com/magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
       "source": "community",
       "posted": "2026-12-01"
-    },
-    {
-      "company": "magnet forensics",
-      "title": "Software Developer Co-op",
-      "location": "Waterloo, Canada, Ottawa, Canada",
-      "url": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52",
-      "source": "community",
-      "posted": "2026-10-10"
     },
     {
       "company": "manulife",
@@ -2259,6 +2251,14 @@
       "posted": "2026-12-15T17:30:18-05:00"
     },
     {
+      "company": "superhuman",
+      "title": "Machine Learning Research Intern",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81",
+      "source": "community",
+      "posted": "2026-12-16"
+    },
+    {
       "company": "survalent",
       "title": "SmartVu Developer Co-op, Quality and Infrastructure",
       "location": "Mississauga, Canada",
@@ -2273,6 +2273,14 @@
       "url": "https://fitzii.com/job/100918",
       "source": "community",
       "posted": "2026-10-20"
+    },
+    {
+      "company": "synopsys",
+      "title": "AI Engineering Intern",
+      "location": "Mississauga, Canada",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20043",
+      "source": "community",
+      "posted": "2026-12-16"
     },
     {
       "company": "synopsys",
@@ -2422,9 +2430,17 @@
       "company": "tower research capital",
       "title": "Machine Learning Intern",
       "location": "Montreal, QC",
-      "url": "http://tower-research.com/open-positions/",
+      "url": "https://tower-research.com/open-positions/?gh_jid=7077280",
       "source": "community",
       "posted": "2026-10-15"
+    },
+    {
+      "company": "tower research capital",
+      "title": "Software Developer Intern",
+      "location": "Montreal, Canada",
+      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
+      "source": "community",
+      "posted": "2026-09-17"
     },
     {
       "company": "trane technologies",
