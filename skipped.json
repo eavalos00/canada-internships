@@ -113,15 +113,15 @@
   ],
   [
     "workday",
+    "sunlife"
+  ],
+  [
+    "workday",
     "blackberry"
   ],
   [
     "workday",
     "nvidia"
-  ],
-  [
-    "workday",
-    "intel"
   ],
   [
     "workday",
@@ -149,7 +149,7 @@
   ],
   [
     "workday",
-    "ciena"
+    "citi"
   ],
   [
     "workday",
@@ -157,6 +157,6 @@
   ],
   [
     "workday",
-    "cadence"
+    "pwc"
   ]
 ]
