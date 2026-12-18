@@ -101,10 +101,6 @@
   ],
   [
     "workday",
-    "bmo"
-  ],
-  [
-    "workday",
     "cibc"
   ],
   [
@@ -125,11 +121,11 @@
   ],
   [
     "workday",
-    "amd"
+    "intel"
   ],
   [
     "workday",
-    "adobe"
+    "amd"
   ],
   [
     "workday",
@@ -141,22 +137,10 @@
   ],
   [
     "workday",
-    "thomsonreuters"
-  ],
-  [
-    "workday",
     "qualcomm"
   ],
   [
     "workday",
     "citi"
-  ],
-  [
-    "workday",
-    "statestreet"
-  ],
-  [
-    "workday",
-    "pwc"
   ]
 ]

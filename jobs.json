@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 17:41 UTC",
-  "count": 314,
+  "updated": "2026-12-18 17:16 UTC",
+  "count": 309,
   "jobs": [
     {
       "company": "abb",
@@ -376,7 +376,7 @@
       "location": "Calgary, AB, CAN",
       "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Calgary-AB-CAN/BMO-Capital-Markets-Summer-2028-Investment-Banking-Analyst--Calgary_R260033067",
       "source": "workday",
-      "posted": "Posted 14 Days Ago"
+      "posted": "Posted 17 Days Ago"
     },
     {
       "company": "bmo",
@@ -392,7 +392,7 @@
       "location": "Thunder Bay, ON, CAN",
       "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Thunder-Bay-ON-CAN/First-Nations---Inuit---Mtis---Office-of-Reconciliation-Intern--Summer-2027--Co-op-Internship----4-months_R260033206-1",
       "source": "workday",
-      "posted": "Posted 13 Days Ago"
+      "posted": "Posted 16 Days Ago"
     },
     {
       "company": "bmo",
@@ -620,14 +620,6 @@
     },
     {
       "company": "ciena",
-      "title": "Analog and Mixed-Signal Modelling Architect (Masters or PhD New Grad)",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Analog-and-Mixed-Signal-Modelling-Architect--Masters-or-PhD-New-Grad-_R031915",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
-      "company": "ciena",
       "title": "Automation Engineer Intern, Global Technical Support",
       "location": "Ottawa, Canada",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186",
@@ -636,59 +628,11 @@
     },
     {
       "company": "ciena",
-      "title": "Embedded Software Developer - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
-      "source": "workday",
-      "posted": "Posted 23 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Embedded Software Engineer - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032090-1",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Optical Engineer - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146",
-      "source": "workday",
-      "posted": "Posted 24 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Photonic Card Software Developer - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
-      "source": "workday",
-      "posted": "Posted 7 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Routing/IP Software Engineer  - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "SVT/PV Engineer 1 - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SVT-PV-Engineer-1---New-Grad_R031622",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
-      "company": "ciena",
       "title": "Services Academy Intern",
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302",
       "source": "workday",
-      "posted": "Posted 2 Days Ago"
+      "posted": "Posted 3 Days Ago"
     },
     {
       "company": "ciena",
@@ -697,14 +641,6 @@
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
       "source": "community",
       "posted": "2026-11-03"
-    },
-    {
-      "company": "ciena",
-      "title": "Solutions Engineering & Introduction - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118",
-      "source": "workday",
-      "posted": "Posted 23 Days Ago"
     },
     {
       "company": "citco",
@@ -742,7 +678,7 @@
       "company": "colonist",
       "title": "Product Developer Intern",
       "location": "Canada",
-      "url": "https://go.vansh.nyc/1ek",
+      "url": "https://jobs.ashbyhq.com/colonist/b9285b46-6972-4443-b34f-8d74631a0dbd",
       "source": "community",
       "posted": "2026-01-22"
     },
@@ -1004,6 +940,14 @@
     },
     {
       "company": "hammond power solutions",
+      "title": "HRIS & Data Analytics Co-op",
+      "location": "Guelph, Canada",
+      "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63",
+      "source": "community",
+      "posted": "2026-12-04"
+    },
+    {
+      "company": "hammond power solutions",
       "title": "Simulation Platform Developer Co-op",
       "location": "Guelph, Canada",
       "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
@@ -1049,6 +993,14 @@
       "url": "https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101",
       "source": "community",
       "posted": "2026-11-19"
+    },
+    {
+      "company": "intel",
+      "title": "High Speed SerDes Logic Design Intern",
+      "location": "Toronto, Canada",
+      "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103",
+      "source": "community",
+      "posted": "2026-12-17"
     },
     {
       "company": "john deere",
@@ -1478,7 +1430,7 @@
       "company": "opusclip",
       "title": "Customer Experience Test Automation Intern",
       "location": "Burnaby, Canada",
-      "url": "https://go.vansh.nyc/WR",
+      "url": "https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818",
       "source": "community",
       "posted": "2026-10-27"
     },
@@ -1592,7 +1544,7 @@
       "location": "Toronto, ON, CA",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
       "source": "greenhouse",
-      "posted": "2026-11-06T16:50:40-05:00"
+      "posted": "2026-12-18T11:15:02-05:00"
     },
     {
       "company": "proofpoint",
@@ -1934,7 +1886,7 @@
       "company": "rivian and volkswagen group technologies",
       "title": "Data Engineering Intern, AI & Analytics",
       "location": "Toronto, Canada",
-      "url": "https://go.vansh.nyc/1PO",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
       "source": "community",
       "posted": "2026-12-03"
     },
@@ -1942,7 +1894,7 @@
       "company": "rivian and volkswagen group technologies",
       "title": "Software Engineer Intern, Connected Systems",
       "location": "Vancouver, Canada",
-      "url": "https://go.vansh.nyc/1R7",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
       "source": "community",
       "posted": "2026-10-23"
     },
@@ -1958,7 +1910,7 @@
       "company": "rivian and volkswagen group technologies",
       "title": "Software Engineering Intern, Embedded Platforms",
       "location": "Vancouver, Canada",
-      "url": "https://go.vansh.nyc/gW",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1",
       "source": "community",
       "posted": "2026-10-22"
     },
@@ -2308,6 +2260,14 @@
     },
     {
       "company": "techinsights",
+      "title": "Junior Data Analyst Co-op",
+      "location": "Ottawa, Canada",
+      "url": "https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027",
+      "source": "community",
+      "posted": "2026-12-17"
+    },
+    {
+      "company": "techinsights",
       "title": "QA Test Automation Co-op",
       "location": "Ottawa, Canada",
       "url": "https://techinsights.applytojob.com/apply/ZJYFqNjcVl/QA-Test-Automation-Coop-Student-Winter-2027",
@@ -2334,7 +2294,7 @@
       "company": "telus digital",
       "title": "Software Engineering Co-op",
       "location": "Vancouver, Canada",
-      "url": "https://go.vansh.nyc/hb",
+      "url": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application",
       "source": "community",
       "posted": "2026-10-23"
     },
@@ -2438,7 +2398,7 @@
       "company": "tower research capital",
       "title": "Machine Learning Intern",
       "location": "Montreal, QC",
-      "url": "http://tower-research.com/open-positions/",
+      "url": "https://tower-research.com/open-positions/?gh_jid=7077280",
       "source": "community",
       "posted": "2026-10-15"
     },
@@ -2478,7 +2438,7 @@
       "company": "veeda ai",
       "title": "Software Engineering Intern",
       "location": "Toronto, Canada",
-      "url": "https://go.vansh.nyc/fr",
+      "url": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true",
       "source": "community",
       "posted": "2026-10-22"
     },
@@ -2502,7 +2462,7 @@
       "company": "xsolla",
       "title": "Junior Frontend Developer Intern, Custom Webshop Development",
       "location": "Montreal, Canada",
-      "url": "https://jobs.lever.co/xsolla/a71646ad-6ac5-4103-b68c-3d399fc10b35",
+      "url": "https://go.vansh.nyc/1Qc",
       "source": "community",
       "posted": "2026-11-05"
     },
