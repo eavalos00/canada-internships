@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 17:16 UTC",
-  "count": 309,
+  "updated": "2026-12-19 16:25 UTC",
+  "count": 328,
   "jobs": [
     {
       "company": "abb",
@@ -17,14 +17,6 @@
       "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
       "source": "community",
       "posted": "2026-12-03"
-    },
-    {
-      "company": "acumatica",
-      "title": "Developer Intern",
-      "location": "Montreal, Canada",
-      "url": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
-      "source": "community",
-      "posted": "2026-12-15"
     },
     {
       "company": "aem",
@@ -105,6 +97,14 @@
       "url": "https://www.amazon.jobs/en/jobs/10601560/associate-delivery-consultant-intern-aiml-aws-professional-services",
       "source": "community",
       "posted": "2026-11-28"
+    },
+    {
+      "company": "amazon",
+      "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+      "location": "Vancouver, Canada",
+      "url": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
+      "source": "community",
+      "posted": "2026-12-18"
     },
     {
       "company": "amazon",
@@ -368,7 +368,7 @@
       "location": "Toronto, Ontario , Canada",
       "url": "http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008",
       "source": "greenhouse",
-      "posted": "2026-12-15T12:07:02-05:00"
+      "posted": "2026-12-18T16:44:49-05:00"
     },
     {
       "company": "bmo",
@@ -612,9 +612,9 @@
     },
     {
       "company": "ciena",
-      "title": "AI/ML Layout Engineering Intern (Winter 2027)",
+      "title": "Analog and Mixed-Signal Modelling Architect (Masters or PhD New Grad)",
       "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Analog-and-Mixed-Signal-Modelling-Architect--Masters-or-PhD-New-Grad-_R031915",
       "source": "workday",
       "posted": "Posted 30+ Days Ago"
     },
@@ -628,11 +628,59 @@
     },
     {
       "company": "ciena",
+      "title": "Embedded Software Developer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
+      "source": "workday",
+      "posted": "Posted 25 Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Embedded Software Engineer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
+      "source": "workday",
+      "posted": "Posted 25 Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Optical Engineer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146",
+      "source": "workday",
+      "posted": "Posted 26 Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Photonic Card Software Developer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
+      "source": "workday",
+      "posted": "Posted 9 Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Routing/IP Software Engineer  - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "SVT/PV Engineer 1 - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SVT-PV-Engineer-1---New-Grad_R031622",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
+      "company": "ciena",
       "title": "Services Academy Intern",
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302",
       "source": "workday",
-      "posted": "Posted 3 Days Ago"
+      "posted": "Posted 4 Days Ago"
     },
     {
       "company": "ciena",
@@ -643,6 +691,14 @@
       "posted": "2026-11-03"
     },
     {
+      "company": "ciena",
+      "title": "Solutions Engineering & Introduction - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118",
+      "source": "workday",
+      "posted": "Posted 25 Days Ago"
+    },
+    {
       "company": "citco",
       "title": "Software Engineer Intern",
       "location": "Toronto, ON, Canada",
@@ -651,18 +707,18 @@
       "posted": "2026-10-19"
     },
     {
+      "company": "citi",
+      "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027",
+      "location": "Mississauga Ontario Canada",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
       "company": "clarius mobile health",
       "title": "Software Development Co-op",
       "location": "Vancouver, Canada",
       "url": "https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578",
-      "source": "community",
-      "posted": "2026-12-17"
-    },
-    {
-      "company": "clear lakes dental franchise",
-      "title": "Software Engineer Intern",
-      "location": "Little Canada, MN",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3288963",
       "source": "community",
       "posted": "2026-12-17"
     },
@@ -809,6 +865,14 @@
       "url": "https://eaton.eightfold.ai/careers/job/687240602537",
       "source": "community",
       "posted": "2026-12-02"
+    },
+    {
+      "company": "eaton",
+      "title": "Software Engineering Intern, Research and Development Engineering",
+      "location": "Burlington, Canada",
+      "url": "https://eaton.eightfold.ai/careers/job/687240420337",
+      "source": "community",
+      "posted": "2026-12-18"
     },
     {
       "company": "eaton",
@@ -995,12 +1059,36 @@
       "posted": "2026-11-19"
     },
     {
+      "company": "igm financial",
+      "title": "AI Intern",
+      "location": "Canada",
+      "url": "https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438",
+      "source": "community",
+      "posted": "2026-12-17"
+    },
+    {
+      "company": "intel",
+      "title": "Compiler Engineering Graduate Intern",
+      "location": "Canada, Toronto",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
       "company": "intel",
       "title": "High Speed SerDes Logic Design Intern",
       "location": "Toronto, Canada",
       "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103",
       "source": "community",
       "posted": "2026-12-17"
+    },
+    {
+      "company": "intercept",
+      "title": "Analytics & Intelligence Co-op",
+      "location": "Toronto, Canada",
+      "url": "https://intercept.bamboohr.com/careers/50",
+      "source": "community",
+      "posted": "2026-11-27"
     },
     {
       "company": "john deere",
@@ -2259,6 +2347,70 @@
       "posted": "2026-10-29"
     },
     {
+      "company": "td",
+      "title": "2028 Investment Banking Summer Analyst (Calgary)",
+      "location": "Calgary, Alberta",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Calgary-Alberta/XMLNAME-2028-Investment-Banking-Summer-Analyst--Calgary-_R_1526002",
+      "source": "workday",
+      "posted": "Posted 15 Days Ago"
+    },
+    {
+      "company": "td",
+      "title": "2028 Investment Banking Summer Analyst (Vancouver)",
+      "location": "Vancouver, British Columbia",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Vancouver-British-Columbia/XMLNAME-2028-Investment-Banking-Summer-Analyst--Vancouver-_R_1528371",
+      "source": "workday",
+      "posted": "Posted 3 Days Ago"
+    },
+    {
+      "company": "td",
+      "title": "Actuarial Intern/Co-op (Fall 2027)",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Fall-2027-_R_1528172",
+      "source": "workday",
+      "posted": "Posted 3 Days Ago"
+    },
+    {
+      "company": "td",
+      "title": "Actuarial Intern/Co-op (Summer 2027)",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Summer-2027-_R_1528168",
+      "source": "workday",
+      "posted": "Posted 3 Days Ago"
+    },
+    {
+      "company": "td",
+      "title": "Bridging the Gap (Canada) Program - 2028 Investment Banking Summer Analyst (Toronto)",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Bridging-the-Gap--Canada--Program---2028-Investment-Banking-Summer-Analyst--Toronto-_R_1524912",
+      "source": "workday",
+      "posted": "Posted 8 Days Ago"
+    },
+    {
+      "company": "td",
+      "title": "Commercial National Accounts Intern/Co-op",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Commercial-National-Accounts-Intern-Co-op_R_1526446",
+      "source": "workday",
+      "posted": "Posted 3 Days Ago"
+    },
+    {
+      "company": "td",
+      "title": "Intern/Co-op - TD Wealth",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Intern-Co-op---TD-Wealth_R_1528480",
+      "source": "workday",
+      "posted": "Posted 2 Days Ago"
+    },
+    {
+      "company": "td",
+      "title": "Intern/Co-op – TDS CIB",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Intern---Co-Op-I_R_1528484",
+      "source": "workday",
+      "posted": "Posted 2 Days Ago"
+    },
+    {
       "company": "techinsights",
       "title": "Junior Data Analyst Co-op",
       "location": "Ottawa, Canada",
@@ -2462,7 +2614,7 @@
       "company": "xsolla",
       "title": "Junior Frontend Developer Intern, Custom Webshop Development",
       "location": "Montreal, Canada",
-      "url": "https://go.vansh.nyc/1Qc",
+      "url": "https://jobs.lever.co/xsolla/a71646ad-6ac5-4103-b68c-3d399fc10b35",
       "source": "community",
       "posted": "2026-11-05"
     },
