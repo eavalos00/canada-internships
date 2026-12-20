@@ -97,6 +97,10 @@
   ],
   [
     "workday",
+    "td"
+  ],
+  [
+    "workday",
     "bmo"
   ],
   [
@@ -109,15 +113,15 @@
   ],
   [
     "workday",
-    "blackberry"
+    "nvidia"
+  ],
+  [
+    "workday",
+    "intel"
   ],
   [
     "workday",
     "amd"
-  ],
-  [
-    "workday",
-    "adobe"
   ],
   [
     "workday",
@@ -133,7 +137,15 @@
   ],
   [
     "workday",
-    "statestreet"
+    "ciena"
+  ],
+  [
+    "workday",
+    "citi"
+  ],
+  [
+    "workday",
+    "cadence"
   ],
   [
     "workday",
