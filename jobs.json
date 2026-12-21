@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20 16:39 UTC",
-  "count": 328,
+  "updated": "2026-12-21 20:44 UTC",
+  "count": 314,
   "jobs": [
     {
       "company": "abb",
@@ -17,14 +17,6 @@
       "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
       "source": "community",
       "posted": "2026-12-03"
-    },
-    {
-      "company": "aem",
-      "title": "QA Tester Intern, Datalogger Products",
-      "location": "Victoria, Canada",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4639800",
-      "source": "community",
-      "posted": "2026-11-05"
     },
     {
       "company": "aerospace corporation",
@@ -142,7 +134,7 @@
       "company": "angel host",
       "title": "AI Product Engineer Co-op",
       "location": "Montreal, Canada",
-      "url": "https://angelhost.bamboohr.com/careers/123",
+      "url": "https://angelhost.bamboohr.com/careers",
       "source": "community",
       "posted": "2026-11-17"
     },
@@ -372,35 +364,11 @@
     },
     {
       "company": "bmo",
-      "title": "BMO Capital Markets Summer 2028 Investment Banking Analyst Intern, Calgary",
-      "location": "Calgary, AB, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Calgary-AB-CAN/BMO-Capital-Markets-Summer-2028-Investment-Banking-Analyst--Calgary_R260033067",
-      "source": "workday",
-      "posted": "Posted 17 Days Ago"
-    },
-    {
-      "company": "bmo",
       "title": "Database Analyst Co-op",
       "location": "Toronto, Canada",
       "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-1",
       "source": "community",
       "posted": "2026-11-30"
-    },
-    {
-      "company": "bmo",
-      "title": "First Nations / Inuit / Métis - Office of Reconciliation Intern, Summer 2027 (Co-op/Internship) - 4 months",
-      "location": "Thunder Bay, ON, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Thunder-Bay-ON-CAN/First-Nations---Inuit---Mtis---Office-of-Reconciliation-Intern--Summer-2027--Co-op-Internship----4-months_R260033206-1",
-      "source": "workday",
-      "posted": "Posted 16 Days Ago"
-    },
-    {
-      "company": "bmo",
-      "title": "First Nations / Inuit / Métis – Commercial Banking Intern, Summer 2027 (Co-op/Internship) - 4 months",
-      "location": "Winnipeg, MB, CAN",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Winnipeg-MB-CAN/First-Nations---Inuit---Mtis---Commercial-Banking-Intern--Summer-2027--Co-op-Internship----4-months_R260030526",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
     },
     {
       "company": "bmo",
@@ -891,14 +859,6 @@
       "posted": "2026-08-21"
     },
     {
-      "company": "eq bank",
-      "title": "Software Engineer Intern",
-      "location": "Toronto, Canada",
-      "url": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3",
-      "source": "community",
-      "posted": "2026-10-08"
-    },
-    {
       "company": "euna solutions",
       "title": "Associate AI-Enablement Developer Co-op",
       "location": "Oakville, Canada",
@@ -1300,19 +1260,11 @@
     },
     {
       "company": "manulife",
-      "title": "Summer Intern 2027 - Business Intelligence Analyst",
-      "location": "Waterloo, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Waterloo-Ontario/Business-Intelligence-Analyst-Co-op_JR26081126",
-      "source": "workday",
-      "posted": "Posted 5 Days Ago"
-    },
-    {
-      "company": "manulife",
       "title": "Summer Intern 2027 - GDE Digital Strategy & Transformation",
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---GDE-Digital-Strategy---Transformation_JR26080666",
       "source": "workday",
-      "posted": "Posted 9 Days Ago"
+      "posted": "Posted 18 Days Ago"
     },
     {
       "company": "manulife",
@@ -1320,15 +1272,15 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Media---Brand-Marketing-Coordinator_JR26111470",
       "source": "workday",
-      "posted": "Posted 9 Days Ago"
+      "posted": "Posted 18 Days Ago"
     },
     {
       "company": "manulife",
-      "title": "Summer Intern 2027 - Standards Assurance and Risk Monitoring",
+      "title": "Summer Intern 2027 - Meeting & Event Management",
       "location": "Toronto, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Standards-Assurance-and-Risk-Monitoring_JR26071467",
+      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Meeting---Event-Management_JR26081286",
       "source": "workday",
-      "posted": "Posted 18 Days Ago"
+      "posted": "Posted 5 Days Ago"
     },
     {
       "company": "marvell",
@@ -2150,7 +2102,7 @@
       "company": "shyftlabs",
       "title": "AI Engineer Intern",
       "location": "Toronto, Canada",
-      "url": "https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd",
+      "url": "https://go.vansh.nyc/3I",
       "source": "community",
       "posted": "2026-07-24"
     },
@@ -2174,7 +2126,7 @@
       "company": "solace",
       "title": "Software Developer in Test Co-op",
       "location": "Ottawa, Canada",
-      "url": "https://solace.bamboohr.com/careers/840",
+      "url": "https://solace.bamboohr.com/careers",
       "source": "community",
       "posted": "2026-12-14"
     },
@@ -2236,27 +2188,11 @@
     },
     {
       "company": "stripe",
-      "title": "Data Analyst, Intern",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
-      "source": "greenhouse",
-      "posted": "2026-12-15T17:30:22-05:00"
-    },
-    {
-      "company": "stripe",
       "title": "Master's Machine Learning Engineer, Intern",
       "location": "Toronto",
       "url": "https://stripe.com/jobs/search?gh_jid=8333122",
       "source": "greenhouse",
       "posted": "2026-12-15T17:30:29-05:00"
-    },
-    {
-      "company": "stripe",
-      "title": "PhD Data Scientist, Intern",
-      "location": "Toronto",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194285",
-      "source": "greenhouse",
-      "posted": "2026-12-15T17:30:22-05:00"
     },
     {
       "company": "stripe",
@@ -2348,27 +2284,11 @@
     },
     {
       "company": "td",
-      "title": "2028 Investment Banking Summer Analyst (Calgary)",
-      "location": "Calgary, Alberta",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Calgary-Alberta/XMLNAME-2028-Investment-Banking-Summer-Analyst--Calgary-_R_1526002",
-      "source": "workday",
-      "posted": "Posted 15 Days Ago"
-    },
-    {
-      "company": "td",
-      "title": "2028 Investment Banking Summer Analyst (Vancouver)",
-      "location": "Vancouver, British Columbia",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Vancouver-British-Columbia/XMLNAME-2028-Investment-Banking-Summer-Analyst--Vancouver-_R_1528371",
-      "source": "workday",
-      "posted": "Posted 3 Days Ago"
-    },
-    {
-      "company": "td",
       "title": "Actuarial Intern/Co-op (Fall 2027)",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Fall-2027-_R_1528172",
+      "location": "Montréal, Québec, Québec, Québec",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Montral-Qubec/Actuarial-Intern-Co-op--Fall-2027-_R_1527141",
       "source": "workday",
-      "posted": "Posted 3 Days Ago"
+      "posted": "Posted 5 Days Ago"
     },
     {
       "company": "td",
@@ -2376,39 +2296,7 @@
       "location": "Toronto, Ontario",
       "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Summer-2027-_R_1528168",
       "source": "workday",
-      "posted": "Posted 3 Days Ago"
-    },
-    {
-      "company": "td",
-      "title": "Bridging the Gap (Canada) Program - 2028 Investment Banking Summer Analyst (Toronto)",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Bridging-the-Gap--Canada--Program---2028-Investment-Banking-Summer-Analyst--Toronto-_R_1524912",
-      "source": "workday",
-      "posted": "Posted 8 Days Ago"
-    },
-    {
-      "company": "td",
-      "title": "Commercial National Accounts Intern/Co-op",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Commercial-National-Accounts-Intern-Co-op_R_1526446",
-      "source": "workday",
-      "posted": "Posted 3 Days Ago"
-    },
-    {
-      "company": "td",
-      "title": "Intern/Co-op - TD Wealth",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Intern-Co-op---TD-Wealth_R_1528480",
-      "source": "workday",
-      "posted": "Posted 2 Days Ago"
-    },
-    {
-      "company": "td",
-      "title": "Intern/Co-op – TDS CIB",
-      "location": "Toronto, Ontario",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Intern---Co-Op-I_R_1528484",
-      "source": "workday",
-      "posted": "Posted 2 Days Ago"
+      "posted": "Posted 5 Days Ago"
     },
     {
       "company": "techinsights",
@@ -2558,7 +2446,7 @@
       "company": "tower research capital",
       "title": "Software Developer Intern",
       "location": "Montreal, Canada",
-      "url": "http://tower-research.com/open-positions/",
+      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
       "source": "community",
       "posted": "2026-09-17"
     },
@@ -2598,7 +2486,7 @@
       "company": "waabi",
       "title": "Safety Methodologies Co-op",
       "location": "Toronto, ON, Canada",
-      "url": "https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f/apply",
+      "url": "https://go.vansh.nyc/b5",
       "source": "community",
       "posted": "2026-10-16"
     },
