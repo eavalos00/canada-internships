@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 20:44 UTC",
+  "updated": "2026-12-22 18:28 UTC",
   "count": 314,
   "jobs": [
     {
@@ -673,14 +673,6 @@
       "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964",
       "source": "community",
       "posted": "2026-10-19"
-    },
-    {
-      "company": "citi",
-      "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027",
-      "location": "Mississauga Ontario Canada",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
     },
     {
       "company": "clarius mobile health",
@@ -1444,6 +1436,14 @@
     },
     {
       "company": "nvidia",
+      "title": "PhD Research Intern, Quantum and AI for Chemistry - 2027",
+      "location": "Canada, Toronto",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997",
+      "source": "workday",
+      "posted": "Posted 27 Days Ago"
+    },
+    {
+      "company": "nvidia",
       "title": "Software Engineer Intern, AI Inference Systems",
       "location": "Canada",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
@@ -2102,7 +2102,7 @@
       "company": "shyftlabs",
       "title": "AI Engineer Intern",
       "location": "Toronto, Canada",
-      "url": "https://go.vansh.nyc/3I",
+      "url": "https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd",
       "source": "community",
       "posted": "2026-07-24"
     },
@@ -2270,7 +2270,7 @@
       "company": "synopsys",
       "title": "Engineering Documentation and AI Automation Co-op",
       "location": "Nepean, Canada",
-      "url": "https://careers.synopsys.com/job/nepean/engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960",
+      "url": "https://go.vansh.nyc/1uz",
       "source": "community",
       "posted": "2026-11-11"
     },
@@ -2438,7 +2438,7 @@
       "company": "tower research capital",
       "title": "Machine Learning Intern",
       "location": "Montreal, QC",
-      "url": "https://tower-research.com/open-positions/?gh_jid=7077280",
+      "url": "http://tower-research.com/open-positions/",
       "source": "community",
       "posted": "2026-10-15"
     },
@@ -2486,7 +2486,7 @@
       "company": "waabi",
       "title": "Safety Methodologies Co-op",
       "location": "Toronto, ON, Canada",
-      "url": "https://go.vansh.nyc/b5",
+      "url": "https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f/apply",
       "source": "community",
       "posted": "2026-10-16"
     },

@@ -2,7 +2,7 @@
 
 Pulled automatically from public company job boards by [Campus Talent](https://campustalent.ca), plus Canadian roles from the community list [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) (MIT licence). Updated daily.
 
-**314 open roles** · last updated 2026-12-21 20:44 UTC
+**314 open roles** · last updated 2026-12-22 18:28 UTC
 
 | Company | Role | Location |
 |---|---|---|
@@ -90,7 +90,6 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | ciena | [Software Developer Co-op](https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046) | Quebec, Canada, Canada |
 | ciena | [Solutions Engineering & Introduction - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118) | Ottawa |
 | citco | [Software Engineer Intern](https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964) | Toronto, ON, Canada |
-| citi | [Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380) | Mississauga Ontario Canada |
 | clarius mobile health | [Software Development Co-op](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) | Vancouver, Canada |
 | clio | [Software Developer Co-op](https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577) | Toronto, Canada, Vancouver, Canada, Calgary, Canada |
 | colonist | [Product Developer Intern](https://jobs.ashbyhq.com/colonist/b9285b46-6972-4443-b34f-8d74631a0dbd) | Canada |
@@ -186,6 +185,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | nvidia | [Deep Learning Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | Toronto, Canada, Canada |
 | nvidia | [Developer Technology Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178) | Canada |
 | nvidia | [Industrial Automation and Simulation Intern, Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Canada |
+| nvidia | [PhD Research Intern, Quantum and AI for Chemistry - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997) | Canada, Toronto |
 | nvidia | [Software Engineer Intern, AI Inference Systems](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | Canada |
 | nvidia | [Software Engineer Intern, Simulation Technology](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) | Canada |
 | nvidia | [Software Engineering Intern, AI Inference Systems](https://jobs.nvidia.com/careers/job/893398919683) | Toronto, Canada |
@@ -268,7 +268,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | shopify | [Data Intern](https://www.shopify.com/careers/data-internships-summer-2027_33763bbb-341b-4d78-be50-4076570e5e95) | Montreal, Canada, Toronto, Canada, Ottawa, Canada |
 | shopify | [Engineering and Data Intern](https://www.shopify.com/careers) | Canada |
 | shopify | [Software Engineer Intern](https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a) | Montreal, Canada, Toronto, Canada, Ottawa, Canada |
-| shyftlabs | [AI Engineer Intern](https://go.vansh.nyc/3I) | Toronto, Canada |
+| shyftlabs | [AI Engineer Intern](https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd) | Toronto, Canada |
 | sitime | [ASIC Digital Verification Engineer Co-op](https://job-boards.greenhouse.io/sitimecorporation/jobs/4452852009) | Ottawa, Canada |
 | sitime | [ASIC Digital Verification Engineer Intern](https://job-boards.greenhouse.io/sitimecorporation/jobs/4451161009) | Ottawa, Canada |
 | solace | [Software Developer in Test Co-op](https://solace.bamboohr.com/careers) | Ottawa, Canada |
@@ -289,7 +289,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | survalent | [SmartVu Developer Co-op, Quality and Infrastructure](https://fitzii.com/job/101120) | Mississauga, Canada |
 | survalent | [Web Developer Co-op, Quality and Infrastructure](https://fitzii.com/job/100918) | Mississauga, Canada |
 | synopsys | [AI Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20043) | Mississauga, Canada |
-| synopsys | [Engineering Documentation and AI Automation Co-op](https://careers.synopsys.com/job/nepean/engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960) | Nepean, Canada |
+| synopsys | [Engineering Documentation and AI Automation Co-op](https://go.vansh.nyc/1uz) | Nepean, Canada |
 | synopsys | [Technical Engineer Intern](https://synopsys.avature.net/careers/Error) | Ottawa, Canada |
 | td | [Actuarial Intern/Co-op (Fall 2027)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Montral-Qubec/Actuarial-Intern-Co-op--Fall-2027-_R_1527141) | Montréal, Québec, Québec, Québec |
 | td | [Actuarial Intern/Co-op (Summer 2027)](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Summer-2027-_R_1528168) | Toronto, Ontario |
@@ -310,13 +310,13 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | tmx group | [Data Analyst Intern](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758) | Toronto, Canada |
 | tmx group | [DevOps Analyst Intern](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Montreal---1190-av-des-Canadiens-de-Montreal/DevOps-Analyst-Intern_R-6724) | Montreal, Canada |
 | tmx group | [Junior Vulnerability Management Analyst Intern](https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Junior-Vulnerability-Management-Analyst-Intern_R-6742) | Toronto, Canada |
-| tower research capital | [Machine Learning Intern](https://tower-research.com/open-positions/?gh_jid=7077280) | Montreal, QC |
+| tower research capital | [Machine Learning Intern](http://tower-research.com/open-positions/) | Montreal, QC |
 | tower research capital | [Software Developer Intern](https://tower-research.com/open-positions/?gh_jid=8212179) | Montreal, Canada |
 | trane technologies | [BrainBox AI Intern](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-BrainBox-AI-Intern_JR-7608-1) | Montreal, Canada |
 | uber | [Software Engineering Intern](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178) | Toronto, Canada |
 | varian | [Application Software Developer Co-op](https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/YOW-B/Application-Software-Developer-Co-Op_R-31984) | Canada |
 | veeda ai | [Software Engineering Intern](https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true) | Toronto, Canada |
-| waabi | [Safety Methodologies Co-op](https://go.vansh.nyc/b5) | Toronto, ON, Canada |
+| waabi | [Safety Methodologies Co-op](https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f/apply) | Toronto, ON, Canada |
 | xradar | [Software Engineer Co-op](https://xradar.bamboohr.com/careers) | Burnaby, Canada |
 | xsolla | [Junior Frontend Developer Intern, Custom Webshop Development](https://jobs.lever.co/xsolla/a71646ad-6ac5-4103-b68c-3d399fc10b35) | Montreal, Canada |
 | zurich insurance | [Data Analytics & AI Intern](https://www.careers.zurich.com/job/Toronto-Data-Analytics-&-AI-Intern-ON/1377641357/?ats=successfactors) | Toronto, Canada |
