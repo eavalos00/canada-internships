@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22 18:28 UTC",
-  "count": 314,
+  "updated": "2026-12-23 18:24 UTC",
+  "count": 313,
   "jobs": [
     {
       "company": "abb",
@@ -579,6 +579,14 @@
       "posted": "2026-11-11"
     },
     {
+      "company": "cibc",
+      "title": "First Nations, Inuit, or Métis Students Co-op and Internship Opportunities (Summer 2027)",
+      "location": "Toronto, ON",
+      "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/First-Nations--Inuit--or-Mtis-Students-Co-op-and-Internship-Opportunities--Summer-2027-_2624355-1",
+      "source": "workday",
+      "posted": "Posted 30 Days Ago"
+    },
+    {
       "company": "ciena",
       "title": "Analog and Mixed-Signal Modelling Architect (Masters or PhD New Grad)",
       "location": "Ottawa",
@@ -600,7 +608,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
       "source": "workday",
-      "posted": "Posted 25 Days Ago"
+      "posted": "Posted 29 Days Ago"
     },
     {
       "company": "ciena",
@@ -608,7 +616,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
       "source": "workday",
-      "posted": "Posted 25 Days Ago"
+      "posted": "Posted 29 Days Ago"
     },
     {
       "company": "ciena",
@@ -616,31 +624,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146",
       "source": "workday",
-      "posted": "Posted 26 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Photonic Card Software Developer - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
-      "source": "workday",
-      "posted": "Posted 9 Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "Routing/IP Software Engineer  - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Routing-IP-Software-Engineer----New-Grad_R032006",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
-      "company": "ciena",
-      "title": "SVT/PV Engineer 1 - New Grad",
-      "location": "Ottawa",
-      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SVT-PV-Engineer-1---New-Grad_R031622",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
+      "posted": "Posted 30 Days Ago"
     },
     {
       "company": "ciena",
@@ -648,7 +632,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302",
       "source": "workday",
-      "posted": "Posted 4 Days Ago"
+      "posted": "Posted 8 Days Ago"
     },
     {
       "company": "ciena",
@@ -664,15 +648,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118",
       "source": "workday",
-      "posted": "Posted 25 Days Ago"
-    },
-    {
-      "company": "citco",
-      "title": "Software Engineer Intern",
-      "location": "Toronto, ON, Canada",
-      "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964",
-      "source": "community",
-      "posted": "2026-10-19"
+      "posted": "Posted 29 Days Ago"
     },
     {
       "company": "clarius mobile health",
@@ -689,14 +665,6 @@
       "url": "https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577",
       "source": "community",
       "posted": "2026-11-03"
-    },
-    {
-      "company": "colonist",
-      "title": "Product Developer Intern",
-      "location": "Canada",
-      "url": "https://jobs.ashbyhq.com/colonist/b9285b46-6972-4443-b34f-8d74631a0dbd",
-      "source": "community",
-      "posted": "2026-01-22"
     },
     {
       "company": "convverge",
@@ -841,6 +809,22 @@
       "url": "https://eaton.eightfold.ai/careers/job/687240602232",
       "source": "community",
       "posted": "2026-12-02"
+    },
+    {
+      "company": "encepta",
+      "title": "Data Architecture Co-op",
+      "location": "Burnaby, Canada",
+      "url": "https://encepta.bamboohr.com/careers/190",
+      "source": "community",
+      "posted": "2026-12-22"
+    },
+    {
+      "company": "encepta",
+      "title": "Software Developer Co-op",
+      "location": "Burnaby, Canada",
+      "url": "https://encepta.bamboohr.com/careers/189",
+      "source": "community",
+      "posted": "2026-12-22"
     },
     {
       "company": "epic games",
@@ -1256,7 +1240,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---GDE-Digital-Strategy---Transformation_JR26080666",
       "source": "workday",
-      "posted": "Posted 18 Days Ago"
+      "posted": "Posted 20 Days Ago"
     },
     {
       "company": "manulife",
@@ -1264,7 +1248,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Media---Brand-Marketing-Coordinator_JR26111470",
       "source": "workday",
-      "posted": "Posted 18 Days Ago"
+      "posted": "Posted 20 Days Ago"
     },
     {
       "company": "manulife",
@@ -1272,7 +1256,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Meeting---Event-Management_JR26081286",
       "source": "workday",
-      "posted": "Posted 5 Days Ago"
+      "posted": "Posted 7 Days Ago"
     },
     {
       "company": "marvell",
@@ -1395,6 +1379,14 @@
       "posted": "2026-12-09"
     },
     {
+      "company": "mongodb",
+      "title": "2027 - Sales Intern, Toronto",
+      "location": "Toronto",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8446170",
+      "source": "greenhouse",
+      "posted": "2026-12-23T10:17:31-05:00"
+    },
+    {
       "company": "motorola solutions",
       "title": "Software Engineer Co-op",
       "location": "Gatineau, Canada",
@@ -1436,14 +1428,6 @@
     },
     {
       "company": "nvidia",
-      "title": "PhD Research Intern, Quantum and AI for Chemistry - 2027",
-      "location": "Canada, Toronto",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997",
-      "source": "workday",
-      "posted": "Posted 27 Days Ago"
-    },
-    {
-      "company": "nvidia",
       "title": "Software Engineer Intern, AI Inference Systems",
       "location": "Canada",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
@@ -1481,14 +1465,6 @@
       "url": "https://recruiting.ultipro.ca/pas5000pason/jobboard/736c1025-c469-4ece-a487-4884545272a7/opportunitydetail?opportunityid=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8",
       "source": "community",
       "posted": "2026-11-14"
-    },
-    {
-      "company": "pcl construction",
-      "title": "Cybersecurity Intern",
-      "location": "Edmonton, Canada",
-      "url": "https://careers.pcl.com/job/Edmonton-Cybersecurity-Student-AB/1453411800",
-      "source": "community",
-      "posted": "2026-11-24"
     },
     {
       "company": "peripheral",
@@ -1585,6 +1561,22 @@
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
       "source": "greenhouse",
       "posted": "2026-12-18T11:15:02-05:00"
+    },
+    {
+      "company": "precision drilling corporation",
+      "title": "Data Developer Intern",
+      "location": "Calgary, Canada",
+      "url": "https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=34005",
+      "source": "community",
+      "posted": "2026-12-21"
+    },
+    {
+      "company": "precision drilling corporation",
+      "title": "Software Engineering Intern",
+      "location": "Nisku, Canada",
+      "url": "https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=34002",
+      "source": "community",
+      "posted": "2026-12-21"
     },
     {
       "company": "proofpoint",
@@ -2270,7 +2262,7 @@
       "company": "synopsys",
       "title": "Engineering Documentation and AI Automation Co-op",
       "location": "Nepean, Canada",
-      "url": "https://go.vansh.nyc/1uz",
+      "url": "https://careers.synopsys.com/job/nepean/engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960",
       "source": "community",
       "posted": "2026-11-11"
     },
@@ -2285,10 +2277,10 @@
     {
       "company": "td",
       "title": "Actuarial Intern/Co-op (Fall 2027)",
-      "location": "Montréal, Québec, Québec, Québec",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Montral-Qubec/Actuarial-Intern-Co-op--Fall-2027-_R_1527141",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Fall-2027-_R_1528172",
       "source": "workday",
-      "posted": "Posted 5 Days Ago"
+      "posted": "Posted 7 Days Ago"
     },
     {
       "company": "td",
@@ -2296,7 +2288,15 @@
       "location": "Toronto, Ontario",
       "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Actuarial-Intern-Co-op--Summer-2027-_R_1528168",
       "source": "workday",
-      "posted": "Posted 5 Days Ago"
+      "posted": "Posted 7 Days Ago"
+    },
+    {
+      "company": "td",
+      "title": "Bridging the Gap (Canada) Program - 2028 Investment Banking Summer Analyst (Toronto)",
+      "location": "Toronto, Ontario",
+      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Bridging-the-Gap--Canada--Program---2028-Investment-Banking-Summer-Analyst--Toronto-_R_1524912",
+      "source": "workday",
+      "posted": "Posted 12 Days Ago"
     },
     {
       "company": "techinsights",
@@ -2398,7 +2398,7 @@
       "company": "themis intelligence",
       "title": "Software Engineer Co-op, Data",
       "location": "Mississauga, Canada",
-      "url": "https://fitzii.com/job/100926",
+      "url": "https://go.vansh.nyc/Da",
       "source": "community",
       "posted": "2026-10-21"
     },
@@ -2443,14 +2443,6 @@
       "posted": "2026-10-15"
     },
     {
-      "company": "tower research capital",
-      "title": "Software Developer Intern",
-      "location": "Montreal, Canada",
-      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
-      "source": "community",
-      "posted": "2026-09-17"
-    },
-    {
       "company": "trane technologies",
       "title": "BrainBox AI Intern",
       "location": "Montreal, Canada",
@@ -2486,7 +2478,7 @@
       "company": "waabi",
       "title": "Safety Methodologies Co-op",
       "location": "Toronto, ON, Canada",
-      "url": "https://jobs.lever.co/waabi/480d9d41-33d0-429a-8883-7f9ec305a30f/apply",
+      "url": "https://go.vansh.nyc/b5",
       "source": "community",
       "posted": "2026-10-16"
     },
