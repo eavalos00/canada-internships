@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23 18:24 UTC",
-  "count": 313,
+  "updated": "2026-12-24 18:15 UTC",
+  "count": 317,
   "jobs": [
     {
       "company": "abb",
@@ -86,7 +86,7 @@
       "company": "amazon",
       "title": "Associate Delivery Consultant Intern, AIML, AWS Professional Services",
       "location": "Toronto, Canada",
-      "url": "https://www.amazon.jobs/en/jobs/10601560/associate-delivery-consultant-intern-aiml-aws-professional-services",
+      "url": "https://atoz.amazon/en-us/jobs/job/10601560#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fen%2Fjobs%2F10601560%2Fassociate-delivery-consultant-intern-aiml-aws-professional-services",
       "source": "community",
       "posted": "2026-11-28"
     },
@@ -94,7 +94,7 @@
       "company": "amazon",
       "title": "Junior Software Development Engineer Intern, Junior Developer Program",
       "location": "Vancouver, Canada",
-      "url": "https://amazon.jobs/en/jobs/10633697/jr-software-development-engineer-vancouver-bc-jr-developer-program",
+      "url": "https://atoz.amazon/en-us/jobs/job/10633697#origurl=https%3A%2F%2Famazon.jobs%2Fen%2Fjobs%2F10633697%2Fjr-software-development-engineer-vancouver-bc-jr-developer-program",
       "source": "community",
       "posted": "2026-12-18"
     },
@@ -102,7 +102,7 @@
       "company": "amazon",
       "title": "Machine Learning Systems Software Development Engineer Intern, Annapurna Labs",
       "location": "Toronto, Canada",
-      "url": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+      "url": "https://atoz.amazon/en-us/jobs/job/10538066#origurl=https%3A%2F%2Famazon.jobs%2Fen%2Fjobs%2F10538066%2Fml-systems-software-development-engineer-intern-annapurna-labs-2027",
       "source": "community",
       "posted": "2026-09-11"
     },
@@ -110,7 +110,7 @@
       "company": "amazon",
       "title": "Robotics Software Development Engineer Intern",
       "location": "Toronto, Canada",
-      "url": "https://amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+      "url": "https://atoz.amazon/en-us/jobs/job/10489593#origurl=https%3A%2F%2Famazon.jobs%2Fen%2Fjobs%2F10489593%2Frobotics-software-development-engineer-intern",
       "source": "community",
       "posted": "2026-12-09"
     },
@@ -118,7 +118,7 @@
       "company": "amazon",
       "title": "Software Development Engineer Intern",
       "location": "Vancouver, Canada",
-      "url": "https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
+      "url": "https://atoz.amazon/en-us/jobs/job/10553947#origurl=https%3A%2F%2Famazon.jobs%2Fen%2Fjobs%2F10553947%2Fsoftware-development-engineer-intern-summer-2027-can",
       "source": "community",
       "posted": "2026-09-18"
     },
@@ -608,7 +608,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
       "source": "workday",
-      "posted": "Posted 29 Days Ago"
+      "posted": "Posted 30 Days Ago"
     },
     {
       "company": "ciena",
@@ -616,7 +616,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
       "source": "workday",
-      "posted": "Posted 29 Days Ago"
+      "posted": "Posted 30 Days Ago"
     },
     {
       "company": "ciena",
@@ -624,7 +624,15 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146",
       "source": "workday",
-      "posted": "Posted 30 Days Ago"
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Photonic Card Software Developer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
+      "source": "workday",
+      "posted": "Posted 14 Days Ago"
     },
     {
       "company": "ciena",
@@ -632,7 +640,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302",
       "source": "workday",
-      "posted": "Posted 8 Days Ago"
+      "posted": "Posted 9 Days Ago"
     },
     {
       "company": "ciena",
@@ -648,7 +656,15 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118",
       "source": "workday",
-      "posted": "Posted 29 Days Ago"
+      "posted": "Posted 30 Days Ago"
+    },
+    {
+      "company": "citi",
+      "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027",
+      "location": "Mississauga Ontario Canada",
+      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
     },
     {
       "company": "clarius mobile health",
@@ -1043,6 +1059,14 @@
       "posted": "2026-10-23"
     },
     {
+      "company": "kepler communications inc.",
+      "title": "Guidance, Navigation and Control (GNC) Software Intern",
+      "location": "Toronto, Canada",
+      "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307",
+      "source": "community",
+      "posted": "2026-12-23"
+    },
+    {
       "company": "kinaxis",
       "title": "Full Stack Developer Intern, C#",
       "location": "Ottawa, Canada",
@@ -1240,7 +1264,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---GDE-Digital-Strategy---Transformation_JR26080666",
       "source": "workday",
-      "posted": "Posted 20 Days Ago"
+      "posted": "Posted 21 Days Ago"
     },
     {
       "company": "manulife",
@@ -1248,7 +1272,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Media---Brand-Marketing-Coordinator_JR26111470",
       "source": "workday",
-      "posted": "Posted 20 Days Ago"
+      "posted": "Posted 21 Days Ago"
     },
     {
       "company": "manulife",
@@ -1256,7 +1280,7 @@
       "location": "Toronto, Ontario",
       "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Meeting---Event-Management_JR26081286",
       "source": "workday",
-      "posted": "Posted 7 Days Ago"
+      "posted": "Posted 8 Days Ago"
     },
     {
       "company": "marvell",
@@ -1465,6 +1489,14 @@
       "url": "https://recruiting.ultipro.ca/pas5000pason/jobboard/736c1025-c469-4ece-a487-4884545272a7/opportunitydetail?opportunityid=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8",
       "source": "community",
       "posted": "2026-11-14"
+    },
+    {
+      "company": "pcl construction",
+      "title": "Student AI Developer Intern",
+      "location": "Edmonton, Canada",
+      "url": "https://careers.pcl.com/job/Edmonton-Student-AI-Developer-AB/1460986200",
+      "source": "community",
+      "posted": "2026-12-23"
     },
     {
       "company": "peripheral",
@@ -2254,7 +2286,7 @@
       "company": "synopsys",
       "title": "AI Engineering Intern",
       "location": "Mississauga, Canada",
-      "url": "https://synopsys.avature.net/careers/JobDetail/20043",
+      "url": "https://synopsys.avature.net/careers/Error",
       "source": "community",
       "posted": "2026-12-16"
     },
@@ -2265,14 +2297,6 @@
       "url": "https://careers.synopsys.com/job/nepean/engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960",
       "source": "community",
       "posted": "2026-11-11"
-    },
-    {
-      "company": "synopsys",
-      "title": "Technical Engineer Intern",
-      "location": "Ottawa, Canada",
-      "url": "https://synopsys.avature.net/careers/Error",
-      "source": "community",
-      "posted": "2026-10-29"
     },
     {
       "company": "td",
@@ -2299,6 +2323,14 @@
       "posted": "Posted 12 Days Ago"
     },
     {
+      "company": "td synnex",
+      "title": "AI Pioneer Intern",
+      "location": "Mississauga, Canada",
+      "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/Mississauga-Ontario-Canada/AI-Pioneer-Internship-Program---Summer-2027---Programme-de-stage-Pionniers-de-l-IA---t-2027_R59437",
+      "source": "community",
+      "posted": "2026-12-22"
+    },
+    {
       "company": "techinsights",
       "title": "Junior Data Analyst Co-op",
       "location": "Ottawa, Canada",
@@ -2311,14 +2343,6 @@
       "title": "QA Test Automation Co-op",
       "location": "Ottawa, Canada",
       "url": "https://techinsights.applytojob.com/apply/ZJYFqNjcVl/QA-Test-Automation-Coop-Student-Winter-2027",
-      "source": "community",
-      "posted": "2026-11-05"
-    },
-    {
-      "company": "techinsights",
-      "title": "Software Development Co-op",
-      "location": "Ottawa, Canada",
-      "url": "https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2027",
       "source": "community",
       "posted": "2026-11-05"
     },
@@ -2398,9 +2422,17 @@
       "company": "themis intelligence",
       "title": "Software Engineer Co-op, Data",
       "location": "Mississauga, Canada",
-      "url": "https://go.vansh.nyc/Da",
+      "url": "https://fitzii.com/job/100926",
       "source": "community",
       "posted": "2026-10-21"
+    },
+    {
+      "company": "thomson reuters",
+      "title": "Research Engineer Intern",
+      "location": "Toronto, Canada",
+      "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
+      "source": "community",
+      "posted": "2026-12-23"
     },
     {
       "company": "tmx group",
