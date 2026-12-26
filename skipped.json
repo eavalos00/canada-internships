@@ -109,11 +109,15 @@
   ],
   [
     "workday",
-    "manulife"
+    "cibc"
   ],
   [
     "workday",
-    "sunlife"
+    "nvidia"
+  ],
+  [
+    "workday",
+    "intel"
   ],
   [
     "workday",
@@ -121,7 +125,15 @@
   ],
   [
     "workday",
+    "adobe"
+  ],
+  [
+    "workday",
     "autodesk"
+  ],
+  [
+    "workday",
+    "mastercard"
   ],
   [
     "workday",
@@ -129,7 +141,19 @@
   ],
   [
     "workday",
-    "citi"
+    "ciena"
+  ],
+  [
+    "workday",
+    "morganstanley"
+  ],
+  [
+    "workday",
+    "statestreet"
+  ],
+  [
+    "workday",
+    "cadence"
   ],
   [
     "workday",

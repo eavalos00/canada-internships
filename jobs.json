@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 18:16 UTC",
-  "count": 316,
+  "updated": "2026-12-26 17:19 UTC",
+  "count": 327,
   "jobs": [
     {
       "company": "abb",
@@ -57,6 +57,14 @@
       "url": "https://aimco.wd10.myworkdayjobs.com/AIMCoCareers/job/Edmonton/Intern--Test-Automation--12-month-term-_JR100958",
       "source": "community",
       "posted": "2026-11-19"
+    },
+    {
+      "company": "alstom",
+      "title": "Data Science & AI Intern, Quality",
+      "location": "St-Bruno-de-Montarville, Canada",
+      "url": "https://jobsearch.alstom.com/job/Saint-Bruno-Data-Science-&-AI-Quality-(Winter-2027)-QC/1459891033/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-26"
     },
     {
       "company": "altera",
@@ -251,6 +259,30 @@
       "posted": "2026-10-06"
     },
     {
+      "company": "autodesk",
+      "title": "Cloud Developer Intern, Time Tracking",
+      "location": "Montreal, Canada",
+      "url": "https://autodesk.eightfold.ai/careers/job/1443154510155",
+      "source": "community",
+      "posted": "2026-12-25"
+    },
+    {
+      "company": "autodesk",
+      "title": "Software Developer Intern",
+      "location": "Toronto, Canada",
+      "url": "https://autodesk.eightfold.ai/careers/job/1443153772173",
+      "source": "community",
+      "posted": "2026-12-25"
+    },
+    {
+      "company": "autodesk",
+      "title": "Software Developer Intern, Time Tracking",
+      "location": "Montreal, Canada",
+      "url": "https://autodesk.eightfold.ai/careers/job/1443154567435",
+      "source": "community",
+      "posted": "2026-12-25"
+    },
+    {
       "company": "avanade",
       "title": "Data Engineering Intern",
       "location": "Ottawa, Canada",
@@ -419,6 +451,30 @@
       "posted": "2026-10-06"
     },
     {
+      "company": "canadian national railway",
+      "title": "Onboard and Network Developer Intern",
+      "location": "Canada",
+      "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/1626-fr_CA/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-26"
+    },
+    {
+      "company": "canadian national railway",
+      "title": "Software Engineer Intern",
+      "location": "Canada",
+      "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/1617-fr_CA/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-26"
+    },
+    {
+      "company": "canadian national railway",
+      "title": "Software Engineering Developer Intern",
+      "location": "Canada",
+      "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/1616-en_US/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-26"
+    },
+    {
       "company": "canadian solar",
       "title": "Data Engineering Intern",
       "location": "Kitchener, Canada",
@@ -542,7 +598,7 @@
       "company": "celestica",
       "title": "AI Agent Developer and Sales Enablement Intern",
       "location": "Canada",
-      "url": "https://go.vansh.nyc/1QW",
+      "url": "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern%2C-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233",
       "source": "community",
       "posted": "2026-11-25"
     },
@@ -550,7 +606,7 @@
       "company": "celestica",
       "title": "Engineering AI Development Intern",
       "location": "Toronto, Canada",
-      "url": "https://go.vansh.nyc/1Jn",
+      "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-AI-Development-ON/1460691233",
       "source": "community",
       "posted": "2026-11-25"
     },
@@ -558,7 +614,7 @@
       "company": "celestica",
       "title": "Engineering Data Analytics Intern",
       "location": "Toronto, Canada",
-      "url": "https://go.vansh.nyc/1Jm",
+      "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-Data-Analytics-ON/1460684533",
       "source": "community",
       "posted": "2026-11-25"
     },
@@ -566,7 +622,7 @@
       "company": "celestica",
       "title": "Salesforce Developer 1 Intern",
       "location": "Toronto, Canada",
-      "url": "https://go.vansh.nyc/1FT",
+      "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Salesforce-Developer-1-ON/1458172833",
       "source": "community",
       "posted": "2026-11-21"
     },
@@ -574,7 +630,7 @@
       "company": "celestica",
       "title": "Student Intern, Analytics Centre of Excellence",
       "location": "Toronto, Canada",
-      "url": "https://go.vansh.nyc/1Qw",
+      "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Analytics-Centre-of-Excellence-ON/1456506333",
       "source": "community",
       "posted": "2026-11-11"
     },
@@ -740,11 +796,51 @@
     },
     {
       "company": "deloitte",
+      "title": "Analyst Intern, Analytic Insights",
+      "location": "Toronto, Canada",
+      "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Analytic-Insights-Summer-2027-Toronto-ON-M5H-0A9/136289-en_US/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-25"
+    },
+    {
+      "company": "deloitte",
+      "title": "Analyst Intern, Financial Engineering & Modeling",
+      "location": "Toronto, Canada",
+      "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Financial-Engineering-&-Modeling-Summer-2027-Toronto-ON-M5H-0A9/136327-en_US/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-25"
+    },
+    {
+      "company": "deloitte",
       "title": "Analyst Intern, Software Engineering, Innovation CoE",
       "location": "Toronto, Canada",
       "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Software-Engineering,-Innovation-CoE-2027-Toronto-ON-M5H-0A9/136237-en_US/",
       "source": "community",
       "posted": "2026-12-11"
+    },
+    {
+      "company": "deloitte",
+      "title": "Tech & Transformation Co-op, Engineering",
+      "location": "Montreal, Canada, Toronto, Canada",
+      "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/136551-en_US/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-25"
+    },
+    {
+      "company": "deloitte",
+      "title": "Tech & Transformation Intern, AI & Data, Data Modernization & Migration",
+      "location": "Montreal, Canada",
+      "url": "https://careers.deloitte.ca/job/Montreal,-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/136420-en_US/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-25"
+    },
+    {
+      "company": "deloitte",
+      "title": "Technology and Transformation Intern, AI and Data, Data Modernization and Migration",
+      "location": "Montreal, Canada",
+      "url": "https://careers.deloitte.ca/job/Montr%C3%A9al,-QC-Tech-et-Transformation-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Stage-2027-Montr%C3%A9al-QC-H3B-4T9/136420-fr_CA/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-25"
     },
     {
       "company": "dfx5",
@@ -1115,6 +1211,14 @@
       "posted": "2026-12-07"
     },
     {
+      "company": "lincoln electric",
+      "title": "Software Engineer Intern",
+      "location": "Hamilton, Canada",
+      "url": "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-26"
+    },
+    {
       "company": "lockheed martin",
       "title": "Software Development Co-op, Technical I",
       "location": "Calgary, Canada",
@@ -1249,30 +1353,6 @@
       "url": "https://magna.wd3.myworkdayjobs.com/magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
       "source": "community",
       "posted": "2026-12-01"
-    },
-    {
-      "company": "manulife",
-      "title": "Summer Intern 2027 - GDE Digital Strategy & Transformation",
-      "location": "Toronto, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---GDE-Digital-Strategy---Transformation_JR26080666",
-      "source": "workday",
-      "posted": "Posted 21 Days Ago"
-    },
-    {
-      "company": "manulife",
-      "title": "Summer Intern 2027 - Media & Brand Marketing Coordinator",
-      "location": "Toronto, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Media---Brand-Marketing-Coordinator_JR26111470",
-      "source": "workday",
-      "posted": "Posted 21 Days Ago"
-    },
-    {
-      "company": "manulife",
-      "title": "Summer Intern 2027 - Meeting & Event Management",
-      "location": "Toronto, Ontario",
-      "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Meeting---Event-Management_JR26081286",
-      "source": "workday",
-      "posted": "Posted 8 Days Ago"
     },
     {
       "company": "marvell",
@@ -1593,6 +1673,14 @@
       "url": "https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=34005",
       "source": "community",
       "posted": "2026-12-21"
+    },
+    {
+      "company": "precision drilling corporation",
+      "title": "Rig Automation Software Engineer Intern",
+      "location": "Nisku, Canada",
+      "url": "https://jobs.precisiondrilling.com/job/Nisku-Software-Engineering-Intern-AB-T9E-7Z4/1458747500/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-26"
     },
     {
       "company": "precision drilling corporation",
