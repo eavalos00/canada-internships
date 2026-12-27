@@ -109,7 +109,11 @@
   ],
   [
     "workday",
-    "cibc"
+    "manulife"
+  ],
+  [
+    "workday",
+    "sunlife"
   ],
   [
     "workday",
@@ -133,7 +137,7 @@
   ],
   [
     "workday",
-    "mastercard"
+    "thomsonreuters"
   ],
   [
     "workday",
@@ -145,18 +149,6 @@
   ],
   [
     "workday",
-    "morganstanley"
-  ],
-  [
-    "workday",
-    "statestreet"
-  ],
-  [
-    "workday",
-    "cadence"
-  ],
-  [
-    "workday",
-    "pwc"
+    "citi"
   ]
 ]

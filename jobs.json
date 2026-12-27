@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26 17:19 UTC",
-  "count": 327,
+  "updated": "2026-12-27 17:52 UTC",
+  "count": 330,
   "jobs": [
     {
       "company": "abb",
@@ -593,6 +593,14 @@
       "url": "https://carfaxcanada.bamboohr.com/careers",
       "source": "community",
       "posted": "2026-11-27"
+    },
+    {
+      "company": "cdpq",
+      "title": "Quantitative Finance Intern",
+      "location": "Montreal, Canada",
+      "url": "https://cdpq.wd10.myworkdayjobs.com/CDPQ-recrutement-universitaire/job/Montreal/Bassin-de-stages---Finance-quantitative--ds-septembre-2027-_R05235",
+      "source": "community",
+      "posted": "2026-12-15"
     },
     {
       "company": "celestica",
@@ -2555,12 +2563,28 @@
       "posted": "2026-10-15"
     },
     {
+      "company": "tower research capital",
+      "title": "Software Developer Intern",
+      "location": "Montreal, Canada",
+      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
+      "source": "community",
+      "posted": "2026-09-17"
+    },
+    {
       "company": "trane technologies",
       "title": "BrainBox AI Intern",
       "location": "Montreal, Canada",
       "url": "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-BrainBox-AI-Intern_JR-7608-1",
       "source": "community",
       "posted": "2026-12-01"
+    },
+    {
+      "company": "trench group",
+      "title": "AI & ML Intern",
+      "location": "Scarborough, Canada",
+      "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
+      "source": "community",
+      "posted": "2026-12-26"
     },
     {
       "company": "uber",
