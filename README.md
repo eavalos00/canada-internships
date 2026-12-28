@@ -2,7 +2,7 @@
 
 Pulled automatically from public company job boards by [Campus Talent](https://campustalent.ca), plus Canadian roles from the community list [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) (MIT licence). Updated daily.
 
-**330 open roles** · last updated 2026-12-27 17:52 UTC
+**333 open roles** · last updated 2026-12-28 22:00 UTC
 
 | Company | Role | Location |
 |---|---|---|
@@ -31,6 +31,9 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | aptiv | [HVP Certification Engineer Intern](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/HVP-Cert--Engineer-Intern_J000704378) | Kanata, Canada |
 | aptiv | [Linux Engineering Intern](https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371) | Kanata, Canada |
 | aptiv | [Linux Intern](https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370) | Kanata, Canada |
+| arc resources | [Data Services Co-op](https://careers.arcresources.com/job/Calgary-Data-Services-Co-op-Student-Albe/606239017/?ats=successfactors) | Calgary, Canada |
+| arc resources | [Enablement and Reporting Intern](https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors) | Calgary, Canada |
+| arc resources | [Information Management Intern](https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors) | Calgary, Canada |
 | arlo technologies | [Firmware Developer Co-op](https://arlo.wd12.myworkdayjobs.com/External_Careers/job/Richmond-BC-Canada/Firmware-Developer-Co-op_JR100445) | Richmond, Canada |
 | asana | [Software Engineer Intern](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | Vancouver, BC |
 | astera labs | [Design Verification Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4731392005) | Toronto, Canada |
@@ -91,10 +94,10 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | ciena | [Embedded Software Developer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) | Ottawa |
 | ciena | [Embedded Software Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175) | Ottawa |
 | ciena | [Optical Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146) | Ottawa |
+| ciena | [Photonic Card Software Developer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379) | Ottawa |
 | ciena | [Services Academy Intern](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302) | Ottawa |
 | ciena | [Software Developer Co-op](https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046) | Quebec, Canada, Canada |
 | ciena | [Solutions Engineering & Introduction - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118) | Ottawa |
-| citi | [Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380) | Mississauga Ontario Canada |
 | clarius mobile health | [Software Development Co-op](https://www.comeet.com/jobs/clarius/D7.009/software-development-coop/A7.578) | Vancouver, Canada |
 | clio | [Software Developer Co-op](https://clio.wd3.myworkdayjobs.com/ClioCareerSite/job/Toronto/Software-Developer--Co-op_REQ-1577) | Toronto, Canada, Vancouver, Canada, Calgary, Canada |
 | co-operators | [Full-Stack Developer Co-op](https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e) | Kitchener, Canada |
@@ -160,7 +163,6 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | kpmg | [Cybersecurity Incident Response Intern](https://go.vansh.nyc/1TZ) | Montreal, Canada, Quebec City, Canada |
 | lincoln electric | [Software Engineer Intern](https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors) | Hamilton, Canada |
 | lockheed martin | [Software Development Co-op, Technical I](https://lockheedmartin.eightfold.ai/careers/job/996477136451) | Calgary, Canada |
-| lyft | [Business Systems Engineer Intern, Finance Technology (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002) | Toronto, Canada |
 | lyft | [Content Design Intern (Summer 2027)](https://app.careerpuck.com/job-board/lyft/job/8817900002?gh_jid=8817900002) | Toronto, Canada |
 | lyft | [Data Engineer Intern](https://app.careerpuck.com/job-board/lyft?notFound=8797376002) | Toronto, Canada |
 | lyft | [Data Science Intern, Algorithms (Summer 2027 - Toronto)](https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002) | Toronto, Canada |
@@ -325,9 +327,10 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | tmx group | [Data Analyst Intern](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758) | Toronto, Canada |
 | tmx group | [DevOps Analyst Intern](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Montreal---1190-av-des-Canadiens-de-Montreal/DevOps-Analyst-Intern_R-6724) | Montreal, Canada |
 | tmx group | [Junior Vulnerability Management Analyst Intern](https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Junior-Vulnerability-Management-Analyst-Intern_R-6742) | Toronto, Canada |
-| tower research capital | [Machine Learning Intern](http://tower-research.com/open-positions/) | Montreal, QC |
-| tower research capital | [Software Developer Intern](https://tower-research.com/open-positions/?gh_jid=8212179) | Montreal, Canada |
+| tower research capital | [Machine Learning Intern](https://tower-research.com/open-positions/?gh_jid=7077280) | Montreal, QC |
+| tower research capital | [Software Developer Intern](http://tower-research.com/open-positions/) | Montreal, Canada |
 | trane technologies | [BrainBox AI Intern](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-BrainBox-AI-Intern_JR-7608-1) | Montreal, Canada |
+| trans mountain | [IT Enablement & Innovation Intern](https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors) | Calgary, Canada |
 | trench group | [AI & ML Intern](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Scarborough, Canada |
 | uber | [Software Engineering Intern](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178) | Toronto, Canada |
 | varian | [Application Software Developer Co-op](https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/YOW-B/Application-Software-Developer-Co-Op_R-31984) | Canada |

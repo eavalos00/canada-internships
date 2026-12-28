@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27 17:52 UTC",
-  "count": 330,
+  "updated": "2026-12-28 22:00 UTC",
+  "count": 333,
   "jobs": [
     {
       "company": "abb",
@@ -201,6 +201,30 @@
       "url": "https://aptiv.wd5.myworkdayjobs.com/en-US/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370",
       "source": "community",
       "posted": "2026-10-22"
+    },
+    {
+      "company": "arc resources",
+      "title": "Data Services Co-op",
+      "location": "Calgary, Canada",
+      "url": "https://careers.arcresources.com/job/Calgary-Data-Services-Co-op-Student-Albe/606239017/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-28"
+    },
+    {
+      "company": "arc resources",
+      "title": "Enablement and Reporting Intern",
+      "location": "Calgary, Canada",
+      "url": "https://careers.arcresources.com/job/Calgary-Enablement-and-Reporting-Summer-Student-Albe/606242117/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-28"
+    },
+    {
+      "company": "arc resources",
+      "title": "Information Management Intern",
+      "location": "Calgary, Canada",
+      "url": "https://careers.arcresources.com/job/Calgary-Information-Management-Summer-Student-Albe/606071117/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-28"
     },
     {
       "company": "arlo technologies",
@@ -684,11 +708,19 @@
     },
     {
       "company": "ciena",
+      "title": "Photonic Card Software Developer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
+      "source": "workday",
+      "posted": "Posted 18 Days Ago"
+    },
+    {
+      "company": "ciena",
       "title": "Services Academy Intern",
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302",
       "source": "workday",
-      "posted": "Posted 10 Days Ago"
+      "posted": "Posted 13 Days Ago"
     },
     {
       "company": "ciena",
@@ -703,14 +735,6 @@
       "title": "Solutions Engineering & Introduction - New Grad",
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
-    },
-    {
-      "company": "citi",
-      "title": "Functions - Internal Audit, Summer Analyst - Mississauga, ON 2027",
-      "location": "Mississauga Ontario Canada",
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Functions---Internal-Audit--Summer-Analyst---Mississauga--ON-2027_26951380",
       "source": "workday",
       "posted": "Posted 30+ Days Ago"
     },
@@ -1233,14 +1257,6 @@
       "url": "https://lockheedmartin.eightfold.ai/careers/job/996477136451",
       "source": "community",
       "posted": "2026-10-18"
-    },
-    {
-      "company": "lyft",
-      "title": "Business Systems Engineer Intern, Finance Technology (Summer 2027)",
-      "location": "Toronto, Canada",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002",
-      "source": "greenhouse",
-      "posted": "2026-12-14T03:55:18-05:00"
     },
     {
       "company": "lyft",
@@ -2558,7 +2574,7 @@
       "company": "tower research capital",
       "title": "Machine Learning Intern",
       "location": "Montreal, QC",
-      "url": "http://tower-research.com/open-positions/",
+      "url": "https://tower-research.com/open-positions/?gh_jid=7077280",
       "source": "community",
       "posted": "2026-10-15"
     },
@@ -2566,7 +2582,7 @@
       "company": "tower research capital",
       "title": "Software Developer Intern",
       "location": "Montreal, Canada",
-      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
+      "url": "http://tower-research.com/open-positions/",
       "source": "community",
       "posted": "2026-09-17"
     },
@@ -2577,6 +2593,14 @@
       "url": "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-BrainBox-AI-Intern_JR-7608-1",
       "source": "community",
       "posted": "2026-12-01"
+    },
+    {
+      "company": "trans mountain",
+      "title": "IT Enablement & Innovation Intern",
+      "location": "Calgary, Canada",
+      "url": "https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors",
+      "source": "community",
+      "posted": "2026-12-28"
     },
     {
       "company": "trench group",

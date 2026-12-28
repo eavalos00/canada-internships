@@ -109,11 +109,7 @@
   ],
   [
     "workday",
-    "manulife"
-  ],
-  [
-    "workday",
-    "sunlife"
+    "blackberry"
   ],
   [
     "workday",
@@ -121,23 +117,11 @@
   ],
   [
     "workday",
-    "intel"
-  ],
-  [
-    "workday",
     "amd"
   ],
   [
     "workday",
-    "adobe"
-  ],
-  [
-    "workday",
-    "autodesk"
-  ],
-  [
-    "workday",
-    "thomsonreuters"
+    "mastercard"
   ],
   [
     "workday",
@@ -145,10 +129,6 @@
   ],
   [
     "workday",
-    "ciena"
-  ],
-  [
-    "workday",
-    "citi"
+    "pwc"
   ]
 ]
