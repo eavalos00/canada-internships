@@ -2,7 +2,7 @@
 
 Pulled automatically from public company job boards by [Campus Talent](https://campustalent.ca), plus Canadian roles from the community list [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) (MIT licence). Updated daily.
 
-**367 open roles** · last updated 2026-12-29 19:22 UTC
+**368 open roles** · last updated 2026-12-30 18:58 UTC
 
 | Company | Role | Location |
 |---|---|---|
@@ -181,7 +181,6 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | hitachi | [ITV Automation Specialist Intern](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/ITV-Automation-Specialist-Intern--Winter-2027--12months-_R0147187) | Toronto, ON |
 | horizon trading solutions | [Java Developer Intern](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101) | Montreal, Canada |
 | igm financial | [AI Intern](https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438) | Canada |
-| intel | [Compiler Engineering Graduate Intern](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933) | Canada, Toronto |
 | intel | [High Speed SerDes Logic Design Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | Toronto, Canada |
 | intercept | [Analytics & Intelligence Co-op](https://intercept.bamboohr.com/careers/50) | Toronto, Canada |
 | john deere | [Data Analytics Student Intern](https://johndeere.eightfold.ai/careers/job/137484575742) | Waterloo, IA |
@@ -237,6 +236,8 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | nvidia | [Software Engineering Intern, AI Inference Systems](https://jobs.nvidia.com/careers/job/893398919683) | Toronto, Canada |
 | opusclip | [Customer Experience Test Automation Intern](https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818) | Burnaby, Canada |
 | pason & iws career | [Software Developer Intern, Datahub](https://recruiting.ultipro.ca/pas5000pason/jobboard/736c1025-c469-4ece-a487-4884545272a7/opportunitydetail?opportunityid=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8) | Calgary, Canada |
+| pcl construction | [Data Science Intern](https://careers.pcl.com/job/Edmonton-Data-Science-Student-AB/1461612700) | Edmonton, Canada |
+| pcl construction | [Software Developer Intern](https://careers.pcl.com/job/Edmonton-Software-Developer-Student-AB/1461584400) | Edmonton, Canada |
 | pcl construction | [Student AI Developer Intern](https://careers.pcl.com/job/Edmonton-Student-AI-Developer-AB/1460986200) | Edmonton, Canada |
 | peripheral | [Embedded Systems Engineering Intern, Capture Systems](https://jobs.dover.com/peripheral/7682c7e9-33ad-4975-8c29-a21e0cb62693) | Toronto, Canada |
 | peripheral | [ML Engineering Intern, Infrastructure](https://jobs.dover.com/peripheral/4e75327c-7674-4d46-b1d5-81b6b417f8b0) | Toronto, Canada |

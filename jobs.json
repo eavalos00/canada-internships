@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29 19:22 UTC",
-  "count": 367,
+  "updated": "2026-12-30 18:58 UTC",
+  "count": 368,
   "jobs": [
     {
       "company": "abb",
@@ -968,7 +968,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
       "source": "workday",
-      "posted": "Posted 19 Days Ago"
+      "posted": "Posted 20 Days Ago"
     },
     {
       "company": "ciena",
@@ -976,7 +976,7 @@
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302",
       "source": "workday",
-      "posted": "Posted 14 Days Ago"
+      "posted": "Posted 15 Days Ago"
     },
     {
       "company": "ciena",
@@ -1401,14 +1401,6 @@
       "url": "https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438",
       "source": "community",
       "posted": "2026-12-17"
-    },
-    {
-      "company": "intel",
-      "title": "Compiler Engineering Graduate Intern",
-      "location": "Canada, Toronto",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
     },
     {
       "company": "intel",
@@ -1849,6 +1841,22 @@
       "url": "https://recruiting.ultipro.ca/pas5000pason/jobboard/736c1025-c469-4ece-a487-4884545272a7/opportunitydetail?opportunityid=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8",
       "source": "community",
       "posted": "2026-11-14"
+    },
+    {
+      "company": "pcl construction",
+      "title": "Data Science Intern",
+      "location": "Edmonton, Canada",
+      "url": "https://careers.pcl.com/job/Edmonton-Data-Science-Student-AB/1461612700",
+      "source": "community",
+      "posted": "2026-12-29"
+    },
+    {
+      "company": "pcl construction",
+      "title": "Software Developer Intern",
+      "location": "Edmonton, Canada",
+      "url": "https://careers.pcl.com/job/Edmonton-Software-Developer-Student-AB/1461584400",
+      "source": "community",
+      "posted": "2026-12-29"
     },
     {
       "company": "pcl construction",
