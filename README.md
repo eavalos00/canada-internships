@@ -2,12 +2,14 @@
 
 Pulled automatically from public company job boards by [Campus Talent](https://campustalent.ca), plus Canadian roles from the community list [vanshb03/Summer2027-Internships](https://github.com/vanshb03/Summer2027-Internships) (MIT licence). Updated daily.
 
-**368 open roles** · last updated 2026-12-30 18:58 UTC
+**352 open roles** · last updated 2026-12-31 19:19 UTC
 
 | Company | Role | Location |
 |---|---|---|
 | abb | [Software Intern](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791) | Dorval, Canada |
 | acceldata | [Software Engineering Co-op](https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4) | Kitchener, Canada |
+| activision blizzard | [Data Analytics Co-op](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406) | Vancouver, Canada |
+| activision blizzard | [Software Engineering Co-op](https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404) | Vancouver, Canada |
 | aerospace corporation | [AI Intern](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/127878) | Kanata, Canada |
 | aerospace corporation | [Intern Bachelors Embedded Eng](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/127880) | Kanata, Canada |
 | aim defence | [Computer Vision Engineering Intern](https://aimdefenceinc.applytojobs.ca/engineering/48307) | Vancouver, Canada |
@@ -60,39 +62,21 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | block | [Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)](http://block.xyz/careers/jobs/5108009008?gh_jid=5108009008) | Toronto, Ontario , Canada |
 | bmo | [Actuarial Analyst, Pricing, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Actuarial-Analyst--Pricing--Summer-2027--Co-op-Internship----4-months_R260034410) | Toronto, ON, CAN |
 | bmo | [Business Analyst, Summer 2027 (Co-op/Internship) - 12 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----12-Months_R260031604) | Toronto, ON, CAN |
-| bmo | [Business Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031543-1) | Toronto, ON, CAN |
-| bmo | [Business Analyst, Summer 2027 (Co-op/Internship) - 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Business-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031559-1) | Toronto, ON, CAN |
-| bmo | [Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621-1) | Toronto, ON, CAN |
-| bmo | [Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1) | Toronto, ON, CAN |
-| bmo | [Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1) | Toronto, ON, CAN |
 | bmo | [Database Analyst Co-op](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-1) | Toronto, Canada |
-| bmo | [Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-2) | Toronto, ON, CAN |
 | bmo | [Junior Cybersecurity Intern](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Cybersecurity-Intern--Summer-2027--Co-op-Internship----4-Months_R260031623-1) | Toronto, Canada |
-| bmo | [Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1) | Toronto, ON, CAN |
 | bmo | [Junior Software Developer Co-op](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565) | Toronto, Canada |
-| bmo | [Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1) | Toronto, ON, CAN |
-| bmo | [Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1) | Toronto, ON, CAN |
+| bmo | [Legal and Regulatory Compliance, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Legal-and-Regulatory-Compliance--Summer-2027--Co-op-Internship----4-Months_R260035186) | Toronto, ON, CAN |
 | bmo | [Private Wealth Administrative Assistant - Calgary, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Calgary-AB-CAN/Private-Wealth-Administrative-Assistant---Calgary--Summer-2027--Co-op-Internship----4-months_R260032710-2) | Calgary, AB, CAN |
 | bmo | [Private Wealth Administrative Assistant - Edmonton AB, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Edmonton-AB-CAN/Private-Wealth-Administrative-Assistant---Edmonton-AB--Summer-2027--Co-op-Internship----4-months_R260034781-1) | Edmonton, AB, CAN |
-| bmo | [Private Wealth Administrative Assistant - Halifax, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Halifax-NS-CAN/Private-Wealth-Administrative-Assistant---Halifax--Summer-2027--Co-op-Internship----4-months_R260032709-1) | Halifax, NS, CAN |
 | bmo | [Private Wealth Administrative Assistant - Kamloops BC, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Kamloops-BC-CAN/Private-Wealth-Administrative-Assistant---Kamloops-BC--Summer-2027--Co-op-Internship----4-months_R260034409) | Kamloops, BC, CAN |
 | bmo | [Private Wealth Administrative Assistant - Kelowna BC, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Kelowna-BC-CAN/Private-Wealth-Administrative-Assistant---Kelowna-BC--Summer-2027--Co-op-Internship----4-months_R260034408) | Kelowna, BC, CAN |
-| bmo | [Private Wealth Administrative Assistant - Oakville, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Oakville-ON-CAN/Private-Wealth-Administrative-Assistant---Oakville--Summer-2027--Co-op-Internship----4-months_R260032711-1) | Oakville, ON, CAN |
 | bmo | [Private Wealth Administrative Assistant - Regina, SK, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Regina-SK-CAN/Private-Wealth-Administrative-Assistant---Regina--SK--Summer-2027--Co-op-Internship----4-months_R260035120) | Regina, SK, CAN |
 | bmo | [Private Wealth Administrative Assistant - Vancouver, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Vancouver-BC-CAN/Private-Wealth-Administrative-Assistant---Vancouver--Summer-2027--Co-op-Internship----4-months_R260032712-3) | Vancouver, BC, CAN |
-| bmo | [Private Wealth Administrative Assistant - Winnipeg MB, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Winnipeg-MB-CAN/Private-Wealth-Administrative-Assistant---Winnipeg-MB--Summer-2027--Co-op-Internship----4-months_R260034422) | Winnipeg, MB, CAN |
-| bmo | [Private Wealth Administrative Assistant, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Private-Wealth-Administrative-Assistant--Summer-2027--Co-op-Internship----4-months_R260032820-1) | Toronto, ON, CAN |
-| bmo | [Process Analyst, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Process-Analyst--Summer-2027--Co-op-Internship----4-months_R260033116) | Toronto, ON, CAN |
-| bmo | [Product Control Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-Control-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031607-1) | Toronto, ON, CAN |
-| bmo | [Product and Strategy Intern, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601) | Toronto, ON, CAN |
 | bmo | [Risk Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Risk-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032965-1) | Toronto, ON, CAN |
 | bmo | [Software Developer Co-op](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602) | Toronto, Canada |
 | bmo | [Software Developer, Summer 2027 (Co-op/Internship) - 12 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602-1) | Toronto, ON, CAN |
 | bmo | [Software Developer, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1) | Toronto, ON, CAN |
 | bmo | [Software Developer, Summer 2027 (Co-op/Internship) - 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1) | Toronto, ON, CAN |
-| bmo | [Trade Desk Support Analyst, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Trade-Desk-Support-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031609-1) | Toronto, ON, CAN |
-| bmo | [Trade Desk Support Analyst, Summer 2027 (Co-op/Internship) - 8 Months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Trade-Desk-Support-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031614-1) | Toronto, ON, CAN |
-| bmo | [Wealth Digital First Analyst, Summer 2027 (Co-op/Internship) - 4 months](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Wealth-Digital-First-Analyst--Summer-2027--Co-op-Internship----4-months_R260034411) | Toronto, ON, CAN |
 | botpress technologies | [Software Developer Intern](https://apply.workable.com/j/9B3CB646E8) | Montreal, Canada |
 | cae | [Data Specialist Intern](https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Spcialiste-de-donnes_123901) | Montreal, Canada |
 | cae | [Full Stack Developer Intern, Training Center Operations Experience](https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1) | Montreal, Canada |
@@ -126,7 +110,6 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | ciena | [Embedded Software Developer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147) | Ottawa |
 | ciena | [Embedded Software Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175) | Ottawa |
 | ciena | [Optical Engineer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146) | Ottawa |
-| ciena | [Photonic Card Software Developer - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379) | Ottawa |
 | ciena | [Services Academy Intern](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302) | Ottawa |
 | ciena | [Software Developer Co-op](https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046) | Quebec, Canada, Canada |
 | ciena | [Solutions Engineering & Introduction - New Grad](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118) | Ottawa |
@@ -181,6 +164,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | hitachi | [ITV Automation Specialist Intern](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/ITV-Automation-Specialist-Intern--Winter-2027--12months-_R0147187) | Toronto, ON |
 | horizon trading solutions | [Java Developer Intern](https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101) | Montreal, Canada |
 | igm financial | [AI Intern](https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438) | Canada |
+| intel | [Compiler Engineering Graduate Intern](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933) | Canada, Toronto |
 | intel | [High Speed SerDes Logic Design Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | Toronto, Canada |
 | intercept | [Analytics & Intelligence Co-op](https://intercept.bamboohr.com/careers/50) | Toronto, Canada |
 | john deere | [Data Analytics Student Intern](https://johndeere.eightfold.ai/careers/job/137484575742) | Waterloo, IA |
@@ -210,6 +194,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | mackenzie investments | [Data Science Intern](https://go.vansh.nyc/1Xp) | Toronto, Canada |
 | mackenzie investments | [Quantitative Developer Intern, Investment Management Fixed Income Platform Engineering](https://go.vansh.nyc/1Xq) | Canada |
 | magna | [AI Vision & Machine Learning Co-op](https://magna.wd3.myworkdayjobs.com/magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147) | Brampton, Canada |
+| marvell | [Digital IC Design Co-op](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Ottawa-Canada/Digital-IC-Design-Intern----BS-MS--Co-Op-2027_2605648) | Ottawa, Canada |
 | marvell | [Firmware Engineer Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ottawa-Canada/Firmware-Engineer-Intern---Winter-2027_2604738) | Ottawa, Canada |
 | mastercard | [Software Engineer Intern](https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620) | Vancouver, Canada |
 | mawer investment management | [AI Engineer Student Intern](https://recruiting.ultipro.ca/MAW5000MAIM/JobBoard/3f78f9b9-d39a-d361-1db7-d1d2ab5df39b/OpportunityDetail?opportunityId=09d2702a-9b47-440c-be30-f0a46e32a199) | Calgary, Canada |
@@ -231,6 +216,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | nvidia | [Deep Learning Software Engineer Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1) | Toronto, Canada, Canada |
 | nvidia | [Developer Technology Intern](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178) | Canada |
 | nvidia | [Industrial Automation and Simulation Intern, Omniverse Product Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Industrial-Automation-and-Simulation-Intern--Omniverse-Product-Management---Summer-2027_JR2030977) | Canada |
+| nvidia | [PhD Research Intern, Quantum and AI for Chemistry - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/PhD-Research-Intern--Quantum-and-AI-for-Chemistry---2027_JR2024997) | Canada, Toronto |
 | nvidia | [Software Engineer Intern, AI Inference Systems](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447) | Canada |
 | nvidia | [Software Engineer Intern, Simulation Technology](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531) | Canada |
 | nvidia | [Software Engineering Intern, AI Inference Systems](https://jobs.nvidia.com/careers/job/893398919683) | Toronto, Canada |
@@ -347,7 +333,6 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | techinsights | [Junior Data Analyst Co-op](https://techinsights.applytojob.com/apply/bhcd7JN3Lw/Junior-Data-Analyst-Coop-Winter-2027) | Ottawa, Canada |
 | techinsights | [QA Test Automation Co-op](https://techinsights.applytojob.com/apply/ZJYFqNjcVl/QA-Test-Automation-Coop-Student-Winter-2027) | Ottawa, Canada |
 | tecsys | [Developer Intern](https://apply.workable.com/j/D61D5FB9AB) | Montreal, Canada |
-| telus digital | [Software Engineering Co-op](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application) | Vancouver, Canada |
 | tenstorrent | [AI Software Intern](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007) | Toronto, Canada |
 | tenstorrent | [AI Software Intern, Cloud, Infrastructure & Data Centre Deployment](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007) | Toronto, Canada |
 | tenstorrent | [Hardware Intern, AI HW & System on a Chip](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256568007) | Toronto, Canada, Ottawa, Canada |
@@ -361,8 +346,7 @@ Pulled automatically from public company job boards by [Campus Talent](https://c
 | tmx group | [Data Analyst Intern](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758) | Toronto, Canada |
 | tmx group | [DevOps Analyst Intern](https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Montreal---1190-av-des-Canadiens-de-Montreal/DevOps-Analyst-Intern_R-6724) | Montreal, Canada |
 | tmx group | [Junior Vulnerability Management Analyst Intern](https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Junior-Vulnerability-Management-Analyst-Intern_R-6742) | Toronto, Canada |
-| tower research capital | [Machine Learning Intern](https://tower-research.com/open-positions/?gh_jid=7077280) | Montreal, QC |
-| tower research capital | [Software Developer Intern](https://tower-research.com/open-positions/?gh_jid=8212179) | Montreal, Canada |
+| tower research capital | [Machine Learning Intern](http://tower-research.com/open-positions/) | Montreal, QC |
 | trane technologies | [BrainBox AI Intern](https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-BrainBox-AI-Intern_JR-7608-1) | Montreal, Canada |
 | trans mountain | [IT Enablement & Innovation Intern](https://careers.transmountain.com/job/Calgary-IT-Enablement-&-Innovation,-Summer-Student-Albe/1291874447/?ats=successfactors) | Calgary, Canada |
 | trench group | [AI & ML Intern](https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench) | Scarborough, Canada |
