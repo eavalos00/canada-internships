@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01 19:20 UTC",
-  "count": 332,
+  "updated": "2027-01-02 17:54 UTC",
+  "count": 337,
   "jobs": [
     {
       "company": "abb",
@@ -692,6 +692,14 @@
     },
     {
       "company": "ciena",
+      "title": "Analog and Mixed-Signal Modelling Architect (Masters or PhD New Grad)",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Analog-and-Mixed-Signal-Modelling-Architect--Masters-or-PhD-New-Grad-_R031915",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
+      "company": "ciena",
       "title": "Automation Engineer Intern, Global Technical Support",
       "location": "Ottawa, Canada",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186",
@@ -700,11 +708,43 @@
     },
     {
       "company": "ciena",
+      "title": "Embedded Software Developer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Developer---New-Grad_R032147",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Embedded Software Engineer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Embedded-Software-Engineer---New-Grad_R032175",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Optical Engineer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Optical-Engineer---New-Grad_R032146",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
+    },
+    {
+      "company": "ciena",
+      "title": "Photonic Card Software Developer - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Experienced-Photonic-Card-Software-Developer_R031379",
+      "source": "workday",
+      "posted": "Posted 23 Days Ago"
+    },
+    {
+      "company": "ciena",
       "title": "Services Academy Intern",
       "location": "Ottawa",
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Services-Academy-Intern_R032302",
       "source": "workday",
-      "posted": "Posted 17 Days Ago"
+      "posted": "Posted 18 Days Ago"
     },
     {
       "company": "ciena",
@@ -713,6 +753,14 @@
       "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
       "source": "community",
       "posted": "2026-11-03"
+    },
+    {
+      "company": "ciena",
+      "title": "Solutions Engineering & Introduction - New Grad",
+      "location": "Ottawa",
+      "url": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Solutions-Engineering---Introduction---New-Grad_R032118",
+      "source": "workday",
+      "posted": "Posted 30+ Days Ago"
     },
     {
       "company": "clarius mobile health",
@@ -1121,14 +1169,6 @@
       "url": "https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438",
       "source": "community",
       "posted": "2026-12-17"
-    },
-    {
-      "company": "intel",
-      "title": "Compiler Engineering Graduate Intern",
-      "location": "Canada, Toronto",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
-      "source": "workday",
-      "posted": "Posted 30+ Days Ago"
     },
     {
       "company": "intel",
@@ -2566,7 +2606,7 @@
       "company": "tower research capital",
       "title": "Software Developer Intern",
       "location": "Montreal, Canada",
-      "url": "https://tower-research.com/open-positions/?gh_jid=8212179",
+      "url": "http://tower-research.com/open-positions/",
       "source": "community",
       "posted": "2026-09-17"
     },
